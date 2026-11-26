@@ -1,0 +1,172 @@
+{
+  "logreg__A_reduced.joblib": {
+    "family": "logreg",
+    "variant": "A_reduced",
+    "feature_version": "1.1.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed",
+      "time__hour_sin",
+      "time__hour_cos"
+    ],
+    "best_params": {
+      "C": 0.1
+    },
+    "cv_pr_auc": 0.8135,
+    "val_pr_auc": 0.7347,
+    "val_f1_at_0.5": 0.6722,
+    "trained_on": "train split, 1800 legs (all)",
+    "sha256": "df6c65a9fc25473882e5f2853cbe9675b297e84f11a7af738f81fa3ea32f38fa",
+    "size_kb": 3.0
+  },
+  "random_forest__A_reduced.joblib": {
+    "family": "random_forest",
+    "variant": "A_reduced",
+    "feature_version": "1.1.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed"
+    ],
+    "best_params": {
+      "max_depth": 8,
+      "min_samples_leaf": 5
+    },
+    "cv_pr_auc": 0.8323,
+    "val_pr_auc": 0.7764,
+    "val_f1_at_0.5": 0.8061,
+    "trained_on": "train split, 1800 legs (all)",
+    "sha256": "66b3c5b95b9036f80d4c14a240127d6af431b8bbc525b789ff53e3e44b736663",
+    "size_kb": 623.8
+  },
+  "grad_boosting__A_reduced.joblib": {
+    "family": "grad_boosting",
+    "variant": "A_reduced",
+    "feature_version": "1.1.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed"
+    ],
+    "best_params": {
+      "learning_rate": 0.03,
+      "max_depth": 5
+    },
+    "cv_pr_auc": 0.8359,
+    "val_pr_auc": 0.7754,
+    "val_f1_at_0.5": 0.7921,
+    "trained_on": "train split, 1800 legs (all)",
+    "sha256": "d7e596ec477cef0e281f67277d7398a65ff6c94edb75871b99f405d431aa4908",
+    "size_kb": 74.6
+  },
+  "logreg__C_extreme_excluded.joblib": {
+    "family": "logreg",
+    "variant": "C_extreme_excluded",
+    "feature_version": "1.1.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed",
+      "time__hour_sin",
+      "time__hour_cos"
+    ],
+    "best_params": {
+      "C": 0.01
+    },
+    "cv_pr_auc": 0.0967,
+    "val_pr_auc": 0.0718,
+    "val_f1_at_0.5": 0.0898,
+    "trained_on": "train split, 1481 legs (non-extreme only)",
+    "sha256": "68158dd988ab298ba9b9cbf256157069da37917e693b8615dcdfca175451af1c",
+    "size_kb": 3.0
+  },
+  "random_forest__C_extreme_excluded.joblib": {
+    "family": "random_forest",
+    "variant": "C_extreme_excluded",
+    "feature_version": "1.1.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed"
+    ],
+    "best_params": {
+      "max_depth": 6,
+      "min_samples_leaf": 5
+    },
+    "cv_pr_auc": 0.1436,
+    "val_pr_auc": 0.0644,
+    "val_f1_at_0.5": 0.0816,
+    "trained_on": "train split, 1481 legs (non-extreme only)",
+    "sha256": "2ede11d291f83d25c2faafaf6b7d766bb33011c35474fc525c225e493add56d9",
+    "size_kb": 321.4
+  },
+  "grad_boosting__C_extreme_excluded.joblib": {
+    "family": "grad_boosting",
+    "variant": "C_extreme_excluded",
+    "feature_version": "1.1.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed"
+    ],
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 5
+    },
+    "cv_pr_auc": 0.1139,
+    "val_pr_auc": 0.0479,
+    "val_f1_at_0.5": 0.0412,
+    "trained_on": "train split, 1481 legs (non-extreme only)",
+    "sha256": "dcc938b07f60a021a2ace8b7092e9b3da8a603dcb3a240f8f9282a387dbf847b",
+    "size_kb": 21.9
+  }
+}

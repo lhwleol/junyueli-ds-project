@@ -1,0 +1,7 @@
+family,variant,best_params,cv_pr_auc,train_pr_auc_refit,val_pr_auc,val_roc_auc,val_precision,val_recall,val_f1,val_nonextreme_pr_auc,val_nonextreme_roc_auc,val_nonextreme_precision,val_nonextreme_recall,val_nonextreme_f1
+logreg,A_reduced,"{""C"": 0.1}",0.8135,0.8181,0.7347,0.8559,0.5912,0.7788,0.6722,0.073,0.483,0.0816,0.1538,0.1067
+random_forest,A_reduced,"{""max_depth"": 8, ""min_samples_leaf"": 5}",0.8323,0.9306,0.7764,0.851,0.8587,0.7596,0.8061,0.0787,0.4424,0.2222,0.0769,0.1143
+grad_boosting,A_reduced,"{""learning_rate"": 0.03, ""max_depth"": 5}",0.8359,0.9245,0.7754,0.8657,0.8163,0.7692,0.7921,0.0966,0.4994,0.1538,0.0769,0.1026
+logreg,C_extreme_excluded,"{""C"": 0.01}",0.0967,0.1615,0.0718,0.469,0.0502,0.4231,0.0898,0.0718,0.469,0.0502,0.4231,0.0898
+random_forest,C_extreme_excluded,"{""max_depth"": 6, ""min_samples_leaf"": 5}",0.1436,0.7507,0.0644,0.4092,0.0556,0.1538,0.0816,0.0644,0.4092,0.0556,0.1538,0.0816
+grad_boosting,C_extreme_excluded,"{""learning_rate"": 0.1, ""max_depth"": 5}",0.1139,0.7263,0.0479,0.4204,0.0282,0.0769,0.0412,0.0479,0.4204,0.0282,0.0769,0.0412

@@ -18,6 +18,8 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 3 | Feature candidates & leakage audit | [docs/week3/feature_leakage_audit.md](docs/week3/feature_leakage_audit.md) · [per-column table](docs/week3/feature_leakage_table.csv) · [scripts/leakage_audit.py](scripts/leakage_audit.py) |
 | 3 | Feature engineering pipeline (v1.1.0) | [docs/week3/feature_pipeline.md](docs/week3/feature_pipeline.md) · [scripts/build_features.py](scripts/build_features.py) · [scripts/features.py](scripts/features.py) · [tests/](tests/test_features.py) |
 | 3 | Feature importance & redundancy | [docs/week3/feature_selection.md](docs/week3/feature_selection.md) · [scripts/feature_importance.py](scripts/feature_importance.py) · [chart](docs/week3/figures/permutation_importance_main.png) |
+| 4 | Model families & train/val/test split design | [docs/week4/model_and_split_design.md](docs/week4/model_and_split_design.md) · [scripts/make_splits.py](scripts/make_splits.py) |
+| 4 | First model training & debugging (experiment log, 6 model artifacts) | [docs/week4/training_log.md](docs/week4/training_log.md) · [scripts/train_models.py](scripts/train_models.py) · [models/](models/model_registry.json) |
 
 ## Structure
 
@@ -25,6 +27,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 - `scripts/` – reproducible Python scripts
 - `notebooks/` – Jupyter notebooks
 - `tests/` – pytest tests for the feature pipeline
+- `models/` – fitted model pipelines (joblib) + `model_registry.json`
 - `data/` – local dataset (**not tracked in git**)
 
 ## Setup
@@ -44,7 +47,9 @@ python scripts/baselines.py            # week 2 baseline scorecard
 python scripts/leakage_audit.py        # week 3 leakage audit
 python scripts/build_features.py       # week 3 feature pipeline (one command) -> data/processed/
 python scripts/feature_importance.py   # week 3 importance & redundancy (~10 min)
+python scripts/make_splits.py          # week 4 60/20/20 split -> data/processed/splits_v1.csv
+python scripts/train_models.py         # week 4 training + debugging (~2 min) -> models/, docs/week4/
 python -m pytest tests -q              # tests
 ```
 
-The holdout file is sealed until week 4 and is not used by any code in this repo.
+The holdout file is the test set (week 4 design). Only `make_splits.py` touches it, and only to count rows; it is scored once, for the final model.
