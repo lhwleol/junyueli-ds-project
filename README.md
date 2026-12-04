@@ -20,6 +20,8 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 3 | Feature importance & redundancy | [docs/week3/feature_selection.md](docs/week3/feature_selection.md) · [scripts/feature_importance.py](scripts/feature_importance.py) · [chart](docs/week3/figures/permutation_importance_main.png) |
 | 4 | Model families & train/val/test split design | [docs/week4/model_and_split_design.md](docs/week4/model_and_split_design.md) · [scripts/make_splits.py](scripts/make_splits.py) |
 | 4 | First model training & debugging (experiment log, 6 model artifacts) | [docs/week4/training_log.md](docs/week4/training_log.md) · [scripts/train_models.py](scripts/train_models.py) · [models/](models/model_registry.json) |
+| 4 | Validation comparison & model selection (**selected: gradient boosting**) | [docs/week4/model_selection_memo.md](docs/week4/model_selection_memo.md) · [scripts/compare_models.py](scripts/compare_models.py) · [comparison table](docs/week4/model_comparison.csv) |
+| 5 | Temporal patterns & lag-feature design | [docs/week5/temporal_feature_spec.md](docs/week5/temporal_feature_spec.md) · [scripts/temporal_features.py](scripts/temporal_features.py) · [tests](tests/test_temporal_features.py) |
 
 ## Structure
 
@@ -49,6 +51,9 @@ python scripts/build_features.py       # week 3 feature pipeline (one command) -
 python scripts/feature_importance.py   # week 3 importance & redundancy (~10 min)
 python scripts/make_splits.py          # week 4 60/20/20 split -> data/processed/splits_v1.csv
 python scripts/train_models.py         # week 4 training + debugging (~2 min) -> models/, docs/week4/
+python scripts/compare_models.py       # week 4 validation comparison & selection (~2 min)
+python scripts/temporal_patterns.py    # week 5 temporal patterns in the current data
+python scripts/temporal_alignment_diagram.py  # week 5 alignment diagram
 python -m pytest tests -q              # tests
 ```
 

@@ -1,0 +1,101 @@
+pattern,value,legs,late,late_rate,ci_low,ci_high
+hour (all legs),0.0,33,2,0.0606,0.0168,0.1961
+hour (all legs),1.0,69,0,0.0,0.0,0.0527
+hour (all legs),2.0,67,3,0.0448,0.0153,0.1236
+hour (all legs),3.0,57,0,0.0,0.0,0.0631
+hour (all legs),4.0,60,2,0.0333,0.0092,0.1136
+hour (all legs),5.0,61,2,0.0328,0.009,0.1119
+hour (all legs),6.0,62,4,0.0645,0.0254,0.1545
+hour (all legs),7.0,67,0,0.0,0.0,0.0542
+hour (all legs),8.0,58,2,0.0345,0.0095,0.1173
+hour (all legs),9.0,76,2,0.0263,0.0072,0.091
+hour (all legs),10.0,68,6,0.0882,0.0411,0.1794
+hour (all legs),11.0,71,14,0.1972,0.1213,0.3042
+hour (all legs),12.0,66,6,0.0909,0.0423,0.1845
+hour (all legs),13.0,79,15,0.1899,0.1186,0.2899
+hour (all legs),14.0,61,15,0.2459,0.1551,0.3668
+hour (all legs),15.0,59,10,0.1695,0.0948,0.2846
+hour (all legs),16.0,78,12,0.1538,0.0903,0.2499
+hour (all legs),17.0,87,16,0.1839,0.1165,0.2781
+hour (all legs),18.0,65,14,0.2154,0.1329,0.3297
+hour (all legs),19.0,72,12,0.1667,0.098,0.2691
+hour (all legs),20.0,72,13,0.1806,0.1087,0.2848
+hour (all legs),21.0,84,11,0.131,0.0747,0.2195
+hour (all legs),22.0,84,16,0.1905,0.1208,0.2872
+hour (all legs),23.0,131,104,0.7939,0.7167,0.8543
+hour (non-extreme),0.0,32,2,0.0625,0.0173,0.2015
+hour (non-extreme),1.0,64,0,0.0,0.0,0.0566
+hour (non-extreme),2.0,66,3,0.0455,0.0156,0.1253
+hour (non-extreme),3.0,55,0,0.0,0.0,0.0653
+hour (non-extreme),4.0,55,2,0.0364,0.01,0.1232
+hour (non-extreme),5.0,60,2,0.0333,0.0092,0.1136
+hour (non-extreme),6.0,59,4,0.0678,0.0267,0.1618
+hour (non-extreme),7.0,63,0,0.0,-0.0,0.0575
+hour (non-extreme),8.0,57,2,0.0351,0.0097,0.1192
+hour (non-extreme),9.0,73,1,0.0137,0.0024,0.0736
+hour (non-extreme),10.0,60,2,0.0333,0.0092,0.1136
+hour (non-extreme),11.0,60,5,0.0833,0.0361,0.1807
+hour (non-extreme),12.0,61,2,0.0328,0.009,0.1119
+hour (non-extreme),13.0,67,4,0.0597,0.0235,0.1437
+hour (non-extreme),14.0,50,4,0.08,0.0315,0.1884
+hour (non-extreme),15.0,50,4,0.08,0.0315,0.1884
+hour (non-extreme),16.0,72,7,0.0972,0.0479,0.1874
+hour (non-extreme),17.0,75,6,0.08,0.0372,0.1637
+hour (non-extreme),18.0,49,1,0.0204,0.0036,0.1069
+hour (non-extreme),19.0,64,4,0.0625,0.0246,0.15
+hour (non-extreme),20.0,61,3,0.0492,0.0169,0.1349
+hour (non-extreme),21.0,74,4,0.0541,0.0212,0.1309
+hour (non-extreme),22.0,67,1,0.0149,0.0026,0.0798
+stop position (all legs),1.0,36,1,0.0278,0.0049,0.1417
+stop position (all legs),2.0,87,5,0.0575,0.0248,0.1276
+stop position (all legs),3.0,79,0,0.0,-0.0,0.0464
+stop position (all legs),4.0,64,4,0.0625,0.0246,0.15
+stop position (all legs),5.0,68,1,0.0147,0.0026,0.0787
+stop position (all legs),6.0,73,5,0.0685,0.0296,0.1505
+stop position (all legs),7.0,64,1,0.0156,0.0028,0.0833
+stop position (all legs),8.0,64,3,0.0469,0.0161,0.129
+stop position (all legs),9.0,67,4,0.0597,0.0235,0.1437
+stop position (all legs),10.0,70,1,0.0143,0.0025,0.0766
+stop position (all legs),11.0,84,12,0.1429,0.0836,0.2333
+stop position (all legs),12.0,82,12,0.1463,0.0857,0.2386
+stop position (all legs),13.0,84,14,0.1667,0.102,0.2605
+stop position (all legs),14.0,82,18,0.2195,0.1436,0.3205
+stop position (all legs),15.0,77,13,0.1688,0.1014,0.2677
+stop position (all legs),16.0,87,15,0.1724,0.1074,0.2652
+stop position (all legs),17.0,76,16,0.2105,0.134,0.315
+stop position (all legs),18.0,83,15,0.1807,0.1127,0.277
+stop position (all legs),19.0,64,11,0.1719,0.0988,0.2821
+stop position (all legs),20.0,65,16,0.2462,0.1576,0.3631
+stop position (all legs),21.0,76,17,0.2237,0.1446,0.3293
+stop position (all legs),22.0,145,103,0.7103,0.6318,0.778
+stop position (non-extreme),1.0,36,1,0.0278,0.0049,0.1417
+stop position (non-extreme),2.0,84,5,0.0595,0.0257,0.1319
+stop position (non-extreme),3.0,77,0,0.0,0.0,0.0475
+stop position (non-extreme),4.0,63,4,0.0635,0.025,0.1522
+stop position (non-extreme),5.0,65,1,0.0154,0.0027,0.0821
+stop position (non-extreme),6.0,71,4,0.0563,0.0221,0.1361
+stop position (non-extreme),7.0,64,1,0.0156,0.0028,0.0833
+stop position (non-extreme),8.0,61,3,0.0492,0.0169,0.1349
+stop position (non-extreme),9.0,66,4,0.0606,0.0238,0.1457
+stop position (non-extreme),10.0,70,1,0.0143,0.0025,0.0766
+stop position (non-extreme),11.0,71,1,0.0141,0.0025,0.0756
+stop position (non-extreme),12.0,72,4,0.0556,0.0218,0.1343
+stop position (non-extreme),13.0,71,4,0.0563,0.0221,0.1361
+stop position (non-extreme),14.0,70,9,0.1286,0.0691,0.2266
+stop position (non-extreme),15.0,69,6,0.087,0.0405,0.177
+stop position (non-extreme),16.0,75,5,0.0667,0.0288,0.1468
+stop position (non-extreme),17.0,62,4,0.0645,0.0254,0.1545
+stop position (non-extreme),18.0,71,5,0.0704,0.0305,0.1545
+stop position (non-extreme),19.0,54,2,0.037,0.0102,0.1254
+stop position (non-extreme),20.0,44,0,0.0,0.0,0.0803
+stop position (non-extreme),21.0,61,4,0.0656,0.0258,0.1568
+leg_id decile,0.0,180,25,0.1389,,
+leg_id decile,1.0,180,32,0.1778,,
+leg_id decile,2.0,180,25,0.1389,,
+leg_id decile,3.0,180,32,0.1778,,
+leg_id decile,4.0,180,28,0.1556,,
+leg_id decile,5.0,180,34,0.1889,,
+leg_id decile,6.0,180,38,0.2111,,
+leg_id decile,7.0,180,34,0.1889,,
+leg_id decile,8.0,180,28,0.1556,,
+leg_id decile,9.0,180,35,0.1944,,
