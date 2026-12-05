@@ -25,7 +25,7 @@
     "val_pr_auc": 0.7347,
     "val_f1_at_0.5": 0.6722,
     "trained_on": "train split, 1800 legs (all)",
-    "sha256": "df6c65a9fc25473882e5f2853cbe9675b297e84f11a7af738f81fa3ea32f38fa",
+    "sha256": "e1da4628445daaaf1d1753d714061225cc268924bc8efcb9e4f416e8aa7a279b",
     "size_kb": 3.0
   },
   "random_forest__A_reduced.joblib": {
@@ -53,8 +53,8 @@
     "val_pr_auc": 0.7764,
     "val_f1_at_0.5": 0.8061,
     "trained_on": "train split, 1800 legs (all)",
-    "sha256": "66b3c5b95b9036f80d4c14a240127d6af431b8bbc525b789ff53e3e44b736663",
-    "size_kb": 623.8
+    "sha256": "05d0b3b650b8e426413aa3aab0fd4cbce702d9c6d81f8c1db1e3d9216a077bf9",
+    "size_kb": 613.1
   },
   "grad_boosting__A_reduced.joblib": {
     "family": "grad_boosting",
@@ -81,8 +81,8 @@
     "val_pr_auc": 0.7754,
     "val_f1_at_0.5": 0.7921,
     "trained_on": "train split, 1800 legs (all)",
-    "sha256": "d7e596ec477cef0e281f67277d7398a65ff6c94edb75871b99f405d431aa4908",
-    "size_kb": 74.6
+    "sha256": "7d4d821a2ef20d9b82f03fe0dfb8fcb2a1ad1d8d92355077a6d31f6b80f457eb",
+    "size_kb": 73.5
   },
   "logreg__C_extreme_excluded.joblib": {
     "family": "logreg",
@@ -110,7 +110,7 @@
     "val_pr_auc": 0.0718,
     "val_f1_at_0.5": 0.0898,
     "trained_on": "train split, 1481 legs (non-extreme only)",
-    "sha256": "68158dd988ab298ba9b9cbf256157069da37917e693b8615dcdfca175451af1c",
+    "sha256": "787ce039b1120d608b46d0329f376e5fd4bb5b031b0389c45d6b417bd69812a4",
     "size_kb": 3.0
   },
   "random_forest__C_extreme_excluded.joblib": {
@@ -138,8 +138,8 @@
     "val_pr_auc": 0.0644,
     "val_f1_at_0.5": 0.0816,
     "trained_on": "train split, 1481 legs (non-extreme only)",
-    "sha256": "2ede11d291f83d25c2faafaf6b7d766bb33011c35474fc525c225e493add56d9",
-    "size_kb": 321.4
+    "sha256": "86c9e352aadecfc7979b5d706eb46c2d0b0b37f2164e401c70503e8a543e0b19",
+    "size_kb": 316.7
   },
   "grad_boosting__C_extreme_excluded.joblib": {
     "family": "grad_boosting",
@@ -166,7 +166,40 @@
     "val_pr_auc": 0.0479,
     "val_f1_at_0.5": 0.0412,
     "trained_on": "train split, 1481 legs (non-extreme only)",
-    "sha256": "dcc938b07f60a021a2ace8b7092e9b3da8a603dcb3a240f8f9282a387dbf847b",
-    "size_kb": 21.9
+    "sha256": "0b817609834f05b2fcf385a3d613054f626b52f507ee8792916d6564d0633d75",
+    "size_kb": 21.7
+  },
+  "grad_boosting__walkforward_final_fold.joblib": {
+    "family": "grad_boosting",
+    "variant": "A_reduced",
+    "feature_version": "1.1.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed"
+    ],
+    "best_params": {
+      "learning_rate": 0.03,
+      "max_depth": 5
+    },
+    "trained_on": "walk-forward fold 6: 2136 legs (train+validation splits, leg_id <= 2136)",
+    "boosting_iterations": 132,
+    "threshold": 0.6868,
+    "fold_test": {
+      "pr_auc": 0.8389,
+      "precision": 0.8684,
+      "recall": 0.75,
+      "f1": 0.8049
+    },
+    "sha256": "18685314ef41372430e011ddccc9e77b6436c3e3210e3d0a18af9ddc5c264098",
+    "size_kb": 86.1
   }
 }

@@ -1,0 +1,4 @@
+scheme,pr_auc_mean,f1_mean,precision_mean,recall_mean,brier_mean,nonextreme_pr_auc_mean,pr_auc_std,f1_std
+"Walk-forward, 6 expanding folds (leg_id deciles)",0.8232,0.8264,0.8906,0.7716,0.0722,0.1448,0.0408,0.0266
+"Random stratified 5-fold CV (same 2,400 legs)",0.8106,0.8114,0.891,0.747,0.0707,0.1848,0.0175,0.0213
+Static split: week 4 validation (single 600-leg set),0.7754,0.8083,0.8764,0.75,0.0741,,,

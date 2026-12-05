@@ -1,0 +1,12 @@
+feature,importance_mean,importance_std,week3_importance
+veh__early_speed_kmh,0.2061,0.0414,0.0312
+route__window_min,0.1155,0.0278,0.0068
+route__leg_distance_km,0.1002,0.041,0.0233
+time__departure_hour,0.0747,0.0171,0.0071
+route__stop_position,0.0621,0.0209,0.0091
+wx__severity,0.0395,0.0114,0.0037
+veh__class,0.0115,0.0101,0.0075
+wx__bad_weather_x_heavy,0.0016,0.0051,0.0025
+miss__early_speed,0.0,0.0,0.0
+time__is_night,-0.0001,0.0001,0.001
+wx__condition,-0.0002,0.0005,0.0068

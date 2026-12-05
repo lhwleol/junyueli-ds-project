@@ -4,6 +4,8 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 
 **Question:** will a delivery leg that is currently in progress arrive within the customer-committed time window?
 
+**Current honest estimate (week 5):** gradient boosting, PR-AUC ≈ **0.75** / F1 ≈ **0.80** on the late class (worst walk-forward fold / mean − 1 SD), *if* the capped values in the data are genuine. Without the capped / hour-23 rows the features have no predictive value (ROC-AUC ≈ 0.5). See [leakage_postmortem.md](docs/week5/leakage_postmortem.md).
+
 ## Progress
 
 | Week | Deliverable | Link |
@@ -22,6 +24,8 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 4 | First model training & debugging (experiment log, 6 model artifacts) | [docs/week4/training_log.md](docs/week4/training_log.md) · [scripts/train_models.py](scripts/train_models.py) · [models/](models/model_registry.json) |
 | 4 | Validation comparison & model selection (**selected: gradient boosting**) | [docs/week4/model_selection_memo.md](docs/week4/model_selection_memo.md) · [scripts/compare_models.py](scripts/compare_models.py) · [comparison table](docs/week4/model_comparison.csv) |
 | 5 | Temporal patterns & lag-feature design | [docs/week5/temporal_feature_spec.md](docs/week5/temporal_feature_spec.md) · [scripts/temporal_features.py](scripts/temporal_features.py) · [tests](tests/test_temporal_features.py) |
+| 5 | Walk-forward CV, retraining & shift stress tests | [docs/week5/walk_forward_results.md](docs/week5/walk_forward_results.md) · [scripts/walk_forward_cv.py](scripts/walk_forward_cv.py) · [tests](tests/test_walk_forward.py) |
+| 5 | Temporal leakage post-mortem & metric revision | [docs/week5/leakage_postmortem.md](docs/week5/leakage_postmortem.md) · [walk-forward results](docs/week5/walk_forward_cv_results.csv) |
 
 ## Structure
 
@@ -54,6 +58,7 @@ python scripts/train_models.py         # week 4 training + debugging (~2 min) ->
 python scripts/compare_models.py       # week 4 validation comparison & selection (~2 min)
 python scripts/temporal_patterns.py    # week 5 temporal patterns in the current data
 python scripts/temporal_alignment_diagram.py  # week 5 alignment diagram
+python scripts/walk_forward_cv.py      # week 5 walk-forward CV + stress tests (~1 min)
 python -m pytest tests -q              # tests
 ```
 
