@@ -79,13 +79,16 @@ def pipeline(cols: list[str]) -> Pipeline:
     num = [c for c in cols if reg[c][1] == F.NUMERIC]
     binr = [c for c in cols if reg[c][1] == F.BINARY]
     cat = [c for c in cols if reg[c][1] == F.CATEGORICAL]
-    ct = ColumnTransformer([
+    steps = [
         ("num", "passthrough", num),                                   # HGB handles NaN natively
         ("bin", "passthrough", binr),
         ("cat", Pipeline([("impute", SimpleImputer(strategy="constant", fill_value="missing")),
                           ("onehot", OneHotEncoder(handle_unknown="ignore", sparse_output=False))]), cat),
-        ("veh_agg", F.VehicleClassAggregates(), ["veh__class", "veh__early_speed_kmh", "route__leg_distance_km"]),
-    ], remainder="drop", verbose_feature_names_out=False)
+    ]
+    agg_in = ["veh__class", "veh__early_speed_kmh", "route__leg_distance_km"]
+    if all(c in cols for c in agg_in):                                 # dropped with its inputs in group ablations
+        steps.append(("veh_agg", F.VehicleClassAggregates(), agg_in))
+    ct = ColumnTransformer([t for t in steps if t[2]], remainder="drop", verbose_feature_names_out=False)
     ct.set_output(transform="pandas")
     clf = HistGradientBoostingClassifier(class_weight="balanced", max_iter=500, early_stopping=True,
                                          validation_fraction=0.15, n_iter_no_change=20, scoring="loss",

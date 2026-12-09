@@ -1,0 +1,13 @@
+rank,group,features,in_selected_model,lift_pr_auc_nonextreme,ne_ci95,ne_verdict,lift_roc_auc_nonextreme,lift_pr_auc_all_legs,all_ci95,lift_pr_auc_walk_forward,wf_ci95,source,freshness_at_t0,retrieval,money,live,scoring_ms_per_leg,missing_join_keys
+1.0,Weather (existing),3.0,True,0.01874979129622214,"[+0.005, +0.032]",helps,0.0067,0.017,"[-0.006, +0.042]",0.0162,"[+0.008, +0.025]",Overnight NOAA station join,~1 day (added after the leg),n/a - batch,none,NO - too slow as built; live substitute = NWS/METAR,,
+2.0,Time of day,2.0,True,0.0017624548472882369,"[-0.010, +0.013]",no detectable lift,-0.0022,0.0352,"[+0.010, +0.062]",0.0128,"[-0.000, +0.026]",Dispatch plan (internal),known before departure,~0,none,yes,,
+3.0,Vehicle & telematics,3.0,True,-0.0008318536533784273,"[-0.012, +0.010]",no detectable lift,-0.0236,0.038,"[+0.002, +0.077]",0.0112,"[-0.016, +0.038]",Telematics stream (internal),seconds-minutes,< 1 s (internal stream),none (existing),yes,,
+4.0,Route plan,3.0,True,-0.001037929785517731,"[-0.015, +0.013]",no detectable lift,-0.0377,0.0439,"[+0.004, +0.087]",0.026,"[-0.001, +0.053]",Dispatch plan (internal),known before departure,~0 (already in dispatch record),none,yes,,
+5.0,Weather crosses (wk 6),7.0,False,-0.00854410583520815,"[-0.019, +0.002]",no detectable lift,0.0068,-0.0202,"[-0.049, +0.005]",0.0045,"[-0.017, +0.026]",Derived from existing weather,same as weather input,same as weather input,none,NO - inherits overnight join,0.0183,
+,NWS / METAR latest observations,,,not measurable (cannot join),,,,,,,,external,<= ~60 min,"~0.2-1 s per call, cacheable per station",free,yes,,depot lat/lon (station)
+,NWS gridpoint forecast,,,not measurable (cannot join),,,,,,,,external,forecast cycle (hours),"~0.5-2 s (2 calls), cacheable per grid cell",free,"yes, with caching",,"destination lat/lon, times"
+,TomTom Traffic Flow,,,not measurable (cannot join),,,,,,,,external,~1 min,~0.1-0.5 s per segment x many segments,commercial licence,BORDERLINE,,"route geometry, timestamp"
+,NOAA GHCNh (historical),,,not measurable (cannot join),,,,,,,,external,1+ day,batch download,free,NO - training/backfill only,,station + date
+,FHWA NPMRDS (historical),,,not measurable (cannot join),,,,,,,,external,~1 month,batch (monthly release),licence (RITIS),NO - training/profiles only,,TMC segment + date
+,TomTom Traffic Index,,,not measurable (cannot join),,,,,,,,external,~1 year,static table,agreement,yes (static profile),,"city, weekday"
+,Temporal lag features (wk 5),,,not measurable (cannot join),,,,,,,,external,would be minutes,in-memory,none,"yes, if timestamps existed",,"departure/close-out timestamps, vehicle_id"

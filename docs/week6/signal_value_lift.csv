@@ -1,0 +1,31 @@
+group,setting,metric,lift,ci95_low,ci95_high,verdict
+Route plan,all legs (static validation),pr_auc,0.0439,0.0043,0.0865,helps
+Route plan,all legs (static validation),roc_auc,0.015,-0.0103,0.0426,no detectable lift
+Time of day,all legs (static validation),pr_auc,0.0352,0.0103,0.0622,helps
+Time of day,all legs (static validation),roc_auc,0.0099,-0.0099,0.0286,no detectable lift
+Vehicle & telematics,all legs (static validation),pr_auc,0.038,0.0015,0.0769,helps
+Vehicle & telematics,all legs (static validation),roc_auc,0.0262,0.0008,0.0534,helps
+Weather (existing),all legs (static validation),pr_auc,0.017,-0.0063,0.0422,no detectable lift
+Weather (existing),all legs (static validation),roc_auc,0.0183,-0.0023,0.0398,no detectable lift
+Weather crosses (wk 6),all legs (static validation),pr_auc,-0.0202,-0.0492,0.0052,no detectable lift
+Weather crosses (wk 6),all legs (static validation),roc_auc,-0.0058,-0.0234,0.0121,no detectable lift
+Route plan,non-extreme legs (5x5 CV),pr_auc,-0.001,-0.0152,0.0131,no detectable lift
+Route plan,non-extreme legs (5x5 CV),roc_auc,-0.0377,-0.0656,-0.0098,hurts
+Time of day,non-extreme legs (5x5 CV),pr_auc,0.0018,-0.0096,0.0132,no detectable lift
+Time of day,non-extreme legs (5x5 CV),roc_auc,-0.0022,-0.0148,0.0105,no detectable lift
+Vehicle & telematics,non-extreme legs (5x5 CV),pr_auc,-0.0008,-0.0116,0.0099,no detectable lift
+Vehicle & telematics,non-extreme legs (5x5 CV),roc_auc,-0.0236,-0.0424,-0.0047,hurts
+Weather (existing),non-extreme legs (5x5 CV),pr_auc,0.0187,0.005,0.0325,helps
+Weather (existing),non-extreme legs (5x5 CV),roc_auc,0.0067,-0.0094,0.0227,no detectable lift
+Weather crosses (wk 6),non-extreme legs (5x5 CV),pr_auc,-0.0085,-0.0193,0.0022,no detectable lift
+Weather crosses (wk 6),non-extreme legs (5x5 CV),roc_auc,0.0068,-0.0167,0.0302,no detectable lift
+Route plan,walk-forward (all legs),pr_auc,0.026,-0.0014,0.0533,no detectable lift
+Route plan,walk-forward (all legs),roc_auc,-0.0059,-0.0169,0.0051,no detectable lift
+Time of day,walk-forward (all legs),pr_auc,0.0128,-0.0002,0.0258,no detectable lift
+Time of day,walk-forward (all legs),roc_auc,0.0071,-0.0013,0.0156,no detectable lift
+Vehicle & telematics,walk-forward (all legs),pr_auc,0.0112,-0.0155,0.0379,no detectable lift
+Vehicle & telematics,walk-forward (all legs),roc_auc,0.0033,-0.0142,0.0209,no detectable lift
+Weather (existing),walk-forward (all legs),pr_auc,0.0162,0.0078,0.0246,helps
+Weather (existing),walk-forward (all legs),roc_auc,-0.0033,-0.0154,0.0088,no detectable lift
+Weather crosses (wk 6),walk-forward (all legs),pr_auc,0.0045,-0.0166,0.0257,no detectable lift
+Weather crosses (wk 6),walk-forward (all legs),roc_auc,0.0065,-0.0038,0.0169,no detectable lift
