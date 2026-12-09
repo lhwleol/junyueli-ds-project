@@ -27,6 +27,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 5 | Walk-forward CV, retraining & shift stress tests | [docs/week5/walk_forward_results.md](docs/week5/walk_forward_results.md) · [scripts/walk_forward_cv.py](scripts/walk_forward_cv.py) · [tests](tests/test_walk_forward.py) |
 | 5 | Temporal leakage post-mortem & metric revision | [docs/week5/leakage_postmortem.md](docs/week5/leakage_postmortem.md) · [walk-forward results](docs/week5/walk_forward_cv_results.csv) |
 | 6 | External data scoping & join feasibility | [docs/week6/external_data_scoping.md](docs/week6/external_data_scoping.md) · [join-key map](docs/week6/figures/join_key_map.png) |
+| 6 | Weather feature integration & retraining (before/after) | [docs/week6/weather_feature_experiment.md](docs/week6/weather_feature_experiment.md) · [experiment log](docs/week6/experiment_log.csv) · `python scripts/retrain_weather.py` |
 
 ## Structure
 

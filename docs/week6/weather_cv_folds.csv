@@ -1,0 +1,186 @@
+setting,fold,feature_set,n_eval,n_late,pr_auc,roc_auc
+"S3 non-extreme model, 5x5 CV",1,NO_WX,396,20,0.0682,0.4998
+"S3 non-extreme model, 5x5 CV",1,BEFORE,396,20,0.0731,0.5213
+"S3 non-extreme model, 5x5 CV",1,+REGION_X,396,20,0.078,0.5077
+"S3 non-extreme model, 5x5 CV",1,+DISTANCE_X,396,20,0.0549,0.498
+"S3 non-extreme model, 5x5 CV",1,AFTER,396,20,0.0545,0.4801
+"S3 non-extreme model, 5x5 CV",2,NO_WX,395,20,0.0593,0.4673
+"S3 non-extreme model, 5x5 CV",2,BEFORE,395,20,0.0803,0.4834
+"S3 non-extreme model, 5x5 CV",2,+REGION_X,395,20,0.0874,0.4778
+"S3 non-extreme model, 5x5 CV",2,+DISTANCE_X,395,20,0.0691,0.5483
+"S3 non-extreme model, 5x5 CV",2,AFTER,395,20,0.0678,0.5163
+"S3 non-extreme model, 5x5 CV",3,NO_WX,395,20,0.0684,0.4709
+"S3 non-extreme model, 5x5 CV",3,BEFORE,395,20,0.1625,0.4767
+"S3 non-extreme model, 5x5 CV",3,+REGION_X,395,20,0.1688,0.4769
+"S3 non-extreme model, 5x5 CV",3,+DISTANCE_X,395,20,0.1374,0.5365
+"S3 non-extreme model, 5x5 CV",3,AFTER,395,20,0.1342,0.5544
+"S3 non-extreme model, 5x5 CV",4,NO_WX,395,20,0.0619,0.5046
+"S3 non-extreme model, 5x5 CV",4,BEFORE,395,20,0.07,0.5029
+"S3 non-extreme model, 5x5 CV",4,+REGION_X,395,20,0.0764,0.5015
+"S3 non-extreme model, 5x5 CV",4,+DISTANCE_X,395,20,0.0785,0.4947
+"S3 non-extreme model, 5x5 CV",4,AFTER,395,20,0.0793,0.5005
+"S3 non-extreme model, 5x5 CV",5,NO_WX,395,20,0.1172,0.4845
+"S3 non-extreme model, 5x5 CV",5,BEFORE,395,20,0.0544,0.4599
+"S3 non-extreme model, 5x5 CV",5,+REGION_X,395,20,0.0532,0.4748
+"S3 non-extreme model, 5x5 CV",5,+DISTANCE_X,395,20,0.0699,0.5747
+"S3 non-extreme model, 5x5 CV",5,AFTER,395,20,0.0709,0.5843
+"S3 non-extreme model, 5x5 CV",6,NO_WX,396,20,0.0577,0.4495
+"S3 non-extreme model, 5x5 CV",6,BEFORE,396,20,0.1133,0.5517
+"S3 non-extreme model, 5x5 CV",6,+REGION_X,396,20,0.0902,0.5027
+"S3 non-extreme model, 5x5 CV",6,+DISTANCE_X,396,20,0.126,0.5333
+"S3 non-extreme model, 5x5 CV",6,AFTER,396,20,0.0884,0.5112
+"S3 non-extreme model, 5x5 CV",7,NO_WX,395,20,0.0952,0.6535
+"S3 non-extreme model, 5x5 CV",7,BEFORE,395,20,0.0687,0.565
+"S3 non-extreme model, 5x5 CV",7,+REGION_X,395,20,0.0695,0.5532
+"S3 non-extreme model, 5x5 CV",7,+DISTANCE_X,395,20,0.0942,0.6636
+"S3 non-extreme model, 5x5 CV",7,AFTER,395,20,0.0949,0.6521
+"S3 non-extreme model, 5x5 CV",8,NO_WX,395,20,0.1127,0.6076
+"S3 non-extreme model, 5x5 CV",8,BEFORE,395,20,0.1643,0.6023
+"S3 non-extreme model, 5x5 CV",8,+REGION_X,395,20,0.1624,0.5878
+"S3 non-extreme model, 5x5 CV",8,+DISTANCE_X,395,20,0.0837,0.5465
+"S3 non-extreme model, 5x5 CV",8,AFTER,395,20,0.0846,0.5434
+"S3 non-extreme model, 5x5 CV",9,NO_WX,395,20,0.1014,0.5793
+"S3 non-extreme model, 5x5 CV",9,BEFORE,395,20,0.1083,0.5926
+"S3 non-extreme model, 5x5 CV",9,+REGION_X,395,20,0.1045,0.5971
+"S3 non-extreme model, 5x5 CV",9,+DISTANCE_X,395,20,0.1112,0.5881
+"S3 non-extreme model, 5x5 CV",9,AFTER,395,20,0.1112,0.5881
+"S3 non-extreme model, 5x5 CV",10,NO_WX,395,20,0.0462,0.4557
+"S3 non-extreme model, 5x5 CV",10,BEFORE,395,20,0.0799,0.5046
+"S3 non-extreme model, 5x5 CV",10,+REGION_X,395,20,0.0759,0.4821
+"S3 non-extreme model, 5x5 CV",10,+DISTANCE_X,395,20,0.0673,0.5314
+"S3 non-extreme model, 5x5 CV",10,AFTER,395,20,0.0673,0.5314
+"S3 non-extreme model, 5x5 CV",11,NO_WX,396,20,0.0528,0.4648
+"S3 non-extreme model, 5x5 CV",11,BEFORE,396,20,0.0917,0.5364
+"S3 non-extreme model, 5x5 CV",11,+REGION_X,396,20,0.0917,0.5364
+"S3 non-extreme model, 5x5 CV",11,+DISTANCE_X,396,20,0.1054,0.4702
+"S3 non-extreme model, 5x5 CV",11,AFTER,396,20,0.1272,0.4628
+"S3 non-extreme model, 5x5 CV",12,NO_WX,395,20,0.061,0.4517
+"S3 non-extreme model, 5x5 CV",12,BEFORE,395,20,0.101,0.5093
+"S3 non-extreme model, 5x5 CV",12,+REGION_X,395,20,0.1063,0.4615
+"S3 non-extreme model, 5x5 CV",12,+DISTANCE_X,395,20,0.0486,0.4756
+"S3 non-extreme model, 5x5 CV",12,AFTER,395,20,0.0417,0.4091
+"S3 non-extreme model, 5x5 CV",13,NO_WX,395,20,0.0528,0.4531
+"S3 non-extreme model, 5x5 CV",13,BEFORE,395,20,0.0636,0.442
+"S3 non-extreme model, 5x5 CV",13,+REGION_X,395,20,0.0761,0.4322
+"S3 non-extreme model, 5x5 CV",13,+DISTANCE_X,395,20,0.0549,0.4202
+"S3 non-extreme model, 5x5 CV",13,AFTER,395,20,0.0545,0.4112
+"S3 non-extreme model, 5x5 CV",14,NO_WX,395,20,0.0552,0.501
+"S3 non-extreme model, 5x5 CV",14,BEFORE,395,20,0.0541,0.5037
+"S3 non-extreme model, 5x5 CV",14,+REGION_X,395,20,0.0549,0.5137
+"S3 non-extreme model, 5x5 CV",14,+DISTANCE_X,395,20,0.0552,0.495
+"S3 non-extreme model, 5x5 CV",14,AFTER,395,20,0.0528,0.4955
+"S3 non-extreme model, 5x5 CV",15,NO_WX,395,20,0.0676,0.5351
+"S3 non-extreme model, 5x5 CV",15,BEFORE,395,20,0.1262,0.5211
+"S3 non-extreme model, 5x5 CV",15,+REGION_X,395,20,0.1555,0.5311
+"S3 non-extreme model, 5x5 CV",15,+DISTANCE_X,395,20,0.1211,0.4894
+"S3 non-extreme model, 5x5 CV",15,AFTER,395,20,0.1211,0.4894
+"S3 non-extreme model, 5x5 CV",16,NO_WX,396,20,0.1393,0.5654
+"S3 non-extreme model, 5x5 CV",16,BEFORE,396,20,0.1359,0.5388
+"S3 non-extreme model, 5x5 CV",16,+REGION_X,396,20,0.1114,0.5402
+"S3 non-extreme model, 5x5 CV",16,+DISTANCE_X,396,20,0.1072,0.5648
+"S3 non-extreme model, 5x5 CV",16,AFTER,396,20,0.1128,0.5757
+"S3 non-extreme model, 5x5 CV",17,NO_WX,395,20,0.1298,0.5459
+"S3 non-extreme model, 5x5 CV",17,BEFORE,395,20,0.128,0.5393
+"S3 non-extreme model, 5x5 CV",17,+REGION_X,395,20,0.1434,0.5415
+"S3 non-extreme model, 5x5 CV",17,+DISTANCE_X,395,20,0.1139,0.577
+"S3 non-extreme model, 5x5 CV",17,AFTER,395,20,0.1169,0.5591
+"S3 non-extreme model, 5x5 CV",18,NO_WX,395,20,0.072,0.4572
+"S3 non-extreme model, 5x5 CV",18,BEFORE,395,20,0.0995,0.4451
+"S3 non-extreme model, 5x5 CV",18,+REGION_X,395,20,0.1007,0.4387
+"S3 non-extreme model, 5x5 CV",18,+DISTANCE_X,395,20,0.0851,0.5719
+"S3 non-extreme model, 5x5 CV",18,AFTER,395,20,0.0919,0.5785
+"S3 non-extreme model, 5x5 CV",19,NO_WX,395,20,0.0496,0.4019
+"S3 non-extreme model, 5x5 CV",19,BEFORE,395,20,0.0728,0.4389
+"S3 non-extreme model, 5x5 CV",19,+REGION_X,395,20,0.0562,0.4459
+"S3 non-extreme model, 5x5 CV",19,+DISTANCE_X,395,20,0.0652,0.3995
+"S3 non-extreme model, 5x5 CV",19,AFTER,395,20,0.0652,0.3993
+"S3 non-extreme model, 5x5 CV",20,NO_WX,395,20,0.0787,0.5205
+"S3 non-extreme model, 5x5 CV",20,BEFORE,395,20,0.1567,0.5661
+"S3 non-extreme model, 5x5 CV",20,+REGION_X,395,20,0.1434,0.5681
+"S3 non-extreme model, 5x5 CV",20,+DISTANCE_X,395,20,0.1789,0.5931
+"S3 non-extreme model, 5x5 CV",20,AFTER,395,20,0.1696,0.5769
+"S3 non-extreme model, 5x5 CV",21,NO_WX,396,20,0.0871,0.3481
+"S3 non-extreme model, 5x5 CV",21,BEFORE,396,20,0.0872,0.3483
+"S3 non-extreme model, 5x5 CV",21,+REGION_X,396,20,0.0617,0.3517
+"S3 non-extreme model, 5x5 CV",21,+DISTANCE_X,396,20,0.0396,0.3678
+"S3 non-extreme model, 5x5 CV",21,AFTER,396,20,0.0394,0.3672
+"S3 non-extreme model, 5x5 CV",22,NO_WX,395,20,0.0596,0.4987
+"S3 non-extreme model, 5x5 CV",22,BEFORE,395,20,0.0491,0.4751
+"S3 non-extreme model, 5x5 CV",22,+REGION_X,395,20,0.0507,0.4784
+"S3 non-extreme model, 5x5 CV",22,+DISTANCE_X,395,20,0.0492,0.4736
+"S3 non-extreme model, 5x5 CV",22,AFTER,395,20,0.0497,0.4759
+"S3 non-extreme model, 5x5 CV",23,NO_WX,395,20,0.0608,0.5177
+"S3 non-extreme model, 5x5 CV",23,BEFORE,395,20,0.0746,0.4989
+"S3 non-extreme model, 5x5 CV",23,+REGION_X,395,20,0.0771,0.5013
+"S3 non-extreme model, 5x5 CV",23,+DISTANCE_X,395,20,0.0694,0.5231
+"S3 non-extreme model, 5x5 CV",23,AFTER,395,20,0.0941,0.5395
+"S3 non-extreme model, 5x5 CV",24,NO_WX,395,20,0.0798,0.6111
+"S3 non-extreme model, 5x5 CV",24,BEFORE,395,20,0.0884,0.6195
+"S3 non-extreme model, 5x5 CV",24,+REGION_X,395,20,0.0755,0.6055
+"S3 non-extreme model, 5x5 CV",24,+DISTANCE_X,395,20,0.0901,0.6111
+"S3 non-extreme model, 5x5 CV",24,AFTER,395,20,0.0917,0.6194
+"S3 non-extreme model, 5x5 CV",25,NO_WX,395,20,0.0891,0.5883
+"S3 non-extreme model, 5x5 CV",25,BEFORE,395,20,0.0886,0.5569
+"S3 non-extreme model, 5x5 CV",25,+REGION_X,395,20,0.0886,0.5569
+"S3 non-extreme model, 5x5 CV",25,+DISTANCE_X,395,20,0.1053,0.5603
+"S3 non-extreme model, 5x5 CV",25,AFTER,395,20,0.0971,0.5485
+"S4 walk-forward, all legs",1,NO_WX,240,44,0.7995,0.9101
+"S4 walk-forward, all legs",1,BEFORE,240,44,0.8216,0.8901
+"S4 walk-forward, all legs",1,+REGION_X,240,44,0.8064,0.8913
+"S4 walk-forward, all legs",1,+DISTANCE_X,240,44,0.8497,0.9002
+"S4 walk-forward, all legs",1,AFTER,240,44,0.8501,0.8968
+"S4 walk-forward, all legs",2,NO_WX,240,44,0.8351,0.9188
+"S4 walk-forward, all legs",2,BEFORE,240,44,0.8639,0.9125
+"S4 walk-forward, all legs",2,+REGION_X,240,44,0.8636,0.9133
+"S4 walk-forward, all legs",2,+DISTANCE_X,240,44,0.8591,0.9138
+"S4 walk-forward, all legs",2,AFTER,240,44,0.8623,0.9152
+"S4 walk-forward, all legs",3,NO_WX,240,47,0.842,0.874
+"S4 walk-forward, all legs",3,BEFORE,240,47,0.8563,0.8847
+"S4 walk-forward, all legs",3,+REGION_X,240,47,0.8592,0.893
+"S4 walk-forward, all legs",3,+DISTANCE_X,240,47,0.8673,0.9022
+"S4 walk-forward, all legs",3,AFTER,240,47,0.8694,0.906
+"S4 walk-forward, all legs",4,NO_WX,240,41,0.797,0.8386
+"S4 walk-forward, all legs",4,BEFORE,240,41,0.8064,0.8477
+"S4 walk-forward, all legs",4,+REGION_X,240,41,0.802,0.8367
+"S4 walk-forward, all legs",4,+DISTANCE_X,240,41,0.7965,0.8462
+"S4 walk-forward, all legs",4,AFTER,240,41,0.8112,0.8543
+"S4 walk-forward, all legs",5,NO_WX,240,35,0.7371,0.8825
+"S4 walk-forward, all legs",5,BEFORE,240,35,0.7523,0.8775
+"S4 walk-forward, all legs",5,+REGION_X,240,35,0.7321,0.8676
+"S4 walk-forward, all legs",5,+DISTANCE_X,240,35,0.6974,0.8599
+"S4 walk-forward, all legs",5,AFTER,240,35,0.7214,0.8686
+"S4 walk-forward, all legs",6,NO_WX,240,44,0.8313,0.9025
+"S4 walk-forward, all legs",6,BEFORE,240,44,0.8389,0.8942
+"S4 walk-forward, all legs",6,+REGION_X,240,44,0.8365,0.8967
+"S4 walk-forward, all legs",6,+DISTANCE_X,240,44,0.8636,0.9145
+"S4 walk-forward, all legs",6,AFTER,240,44,0.8524,0.9049
+"S4 walk-forward, non-extreme model",1,NO_WX,198,9,0.0425,0.4283
+"S4 walk-forward, non-extreme model",1,BEFORE,198,9,0.0447,0.4591
+"S4 walk-forward, non-extreme model",1,+REGION_X,198,9,0.0418,0.42
+"S4 walk-forward, non-extreme model",1,+DISTANCE_X,198,9,0.1116,0.5976
+"S4 walk-forward, non-extreme model",1,AFTER,198,9,0.167,0.5961
+"S4 walk-forward, non-extreme model",2,NO_WX,197,8,0.0519,0.5761
+"S4 walk-forward, non-extreme model",2,BEFORE,197,8,0.0455,0.5179
+"S4 walk-forward, non-extreme model",2,+REGION_X,197,8,0.0464,0.5063
+"S4 walk-forward, non-extreme model",2,+DISTANCE_X,197,8,0.0546,0.3902
+"S4 walk-forward, non-extreme model",2,AFTER,197,8,0.0479,0.3922
+"S4 walk-forward, non-extreme model",3,NO_WX,198,12,0.0939,0.4435
+"S4 walk-forward, non-extreme model",3,BEFORE,198,12,0.0845,0.4758
+"S4 walk-forward, non-extreme model",3,+REGION_X,198,12,0.0771,0.4803
+"S4 walk-forward, non-extreme model",3,+DISTANCE_X,198,12,0.1356,0.5273
+"S4 walk-forward, non-extreme model",3,AFTER,198,12,0.1724,0.5246
+"S4 walk-forward, non-extreme model",4,NO_WX,198,10,0.0602,0.5415
+"S4 walk-forward, non-extreme model",4,BEFORE,198,10,0.0677,0.5691
+"S4 walk-forward, non-extreme model",4,+REGION_X,198,10,0.0677,0.5691
+"S4 walk-forward, non-extreme model",4,+DISTANCE_X,198,10,0.1011,0.5973
+"S4 walk-forward, non-extreme model",4,AFTER,198,10,0.1011,0.5973
+"S4 walk-forward, non-extreme model",5,NO_WX,197,10,0.177,0.5832
+"S4 walk-forward, non-extreme model",5,BEFORE,197,10,0.1918,0.6086
+"S4 walk-forward, non-extreme model",5,+REGION_X,197,10,0.1692,0.5888
+"S4 walk-forward, non-extreme model",5,+DISTANCE_X,197,10,0.0724,0.5152
+"S4 walk-forward, non-extreme model",5,AFTER,197,10,0.072,0.5537
+"S4 walk-forward, non-extreme model",6,NO_WX,198,11,0.1627,0.4976
+"S4 walk-forward, non-extreme model",6,BEFORE,198,11,0.1562,0.5075
+"S4 walk-forward, non-extreme model",6,+REGION_X,198,11,0.1399,0.4545
+"S4 walk-forward, non-extreme model",6,+DISTANCE_X,198,11,0.0552,0.3809
+"S4 walk-forward, non-extreme model",6,AFTER,198,11,0.05,0.3748

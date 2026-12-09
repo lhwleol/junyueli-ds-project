@@ -1,0 +1,26 @@
+experiment_id,date,model,setting,feature_set,n_features,n_eval,n_late,pr_auc,roc_auc,precision,recall,f1,brier,base_rate,threshold,boosting_iterations,pr_auc_std,roc_auc_std,feature_version
+W6-01,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S1 static, all legs",NO_WX,8,600,104,0.7576,0.8479,0.9059,0.7404,0.8148,0.0754,0.1733,0.6618,115.0,,,1.1.0
+W6-02,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S2 static, non-extreme legs",NO_WX,8,495,26,0.0574,0.4323,0.3333,0.0385,0.069,0.0749,0.0525,0.6618,115.0,,,1.1.0
+W6-03,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S1 static, all legs",BEFORE,11,600,104,0.7754,0.8657,0.8764,0.75,0.8083,0.0741,0.1733,0.6558,121.0,,,1.1.0
+W6-04,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S2 static, non-extreme legs",BEFORE,11,495,26,0.0966,0.4994,0.1667,0.0385,0.0625,0.0746,0.0525,0.6558,121.0,,,1.1.0
+W6-05,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S1 static, all legs",+REGION_X,12,600,104,0.7677,0.863,0.9259,0.7212,0.8108,0.074,0.1733,0.7188,132.0,,,1.2.0
+W6-06,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S2 static, non-extreme legs",+REGION_X,12,495,26,0.0937,0.4884,0.5,0.0385,0.0714,0.0744,0.0525,0.7188,132.0,,,1.2.0
+W6-07,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S1 static, all legs",+DISTANCE_X,17,600,104,0.7533,0.8573,0.8736,0.7308,0.7958,0.0758,0.1733,0.7054,123.0,,,1.2.0
+W6-08,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S2 static, non-extreme legs",+DISTANCE_X,17,495,26,0.112,0.4683,0.2857,0.0769,0.1212,0.0759,0.0525,0.7054,123.0,,,1.2.0
+W6-09,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S1 static, all legs",AFTER,18,600,104,0.7512,0.8604,0.8929,0.7212,0.7979,0.0744,0.1733,0.7513,132.0,,,1.2.0
+W6-10,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S2 static, non-extreme legs",AFTER,18,495,26,0.113,0.4803,0.4,0.0769,0.129,0.0744,0.0525,0.7513,132.0,,,1.2.0
+W6-11,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S3 non-extreme model, 5x5 CV",NO_WX,8,1976,100,0.0769,0.5053,,,,,0.0506,,,0.0259,0.0696,1.1.0
+W6-12,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S3 non-extreme model, 5x5 CV",BEFORE,11,1976,100,0.0957,0.512,,,,,0.0506,,,0.0336,0.0598,1.1.0
+W6-13,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S3 non-extreme model, 5x5 CV",+REGION_X,12,1976,100,0.0944,0.5066,,,,,0.0506,,,0.0351,0.0581,1.2.0
+W6-14,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S3 non-extreme model, 5x5 CV",+DISTANCE_X,17,1976,100,0.0873,0.5243,,,,,0.0506,,,0.0331,0.0677,1.2.0
+W6-15,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S3 non-extreme model, 5x5 CV",AFTER,18,1976,100,0.0871,0.5188,,,,,0.0506,,,0.0321,0.0711,1.2.0
+W6-16,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, all legs",NO_WX,8,2400,415,0.807,0.8878,,,,,,,,0.0391,0.0294,1.1.0
+W6-17,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, all legs",BEFORE,11,2400,415,0.8232,0.8844,,,,,,,,0.0408,0.0215,1.1.0
+W6-18,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, all legs",+REGION_X,12,2400,415,0.8166,0.8831,,,,,,,,0.0487,0.027,1.2.0
+W6-19,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, all legs",+DISTANCE_X,17,2400,415,0.8223,0.8895,,,,,,,,0.0665,0.0291,1.2.0
+W6-20,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, all legs",AFTER,18,2400,415,0.8278,0.891,,,,,,,,0.0559,0.024,1.2.0
+W6-21,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, non-extreme model",NO_WX,8,1976,100,0.098,0.5117,,,,,,,,0.0585,0.0662,1.1.0
+W6-22,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, non-extreme model",BEFORE,11,1976,100,0.0984,0.523,,,,,,,,0.0614,0.0566,1.1.0
+W6-23,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, non-extreme model",+REGION_X,12,1976,100,0.0904,0.5032,,,,,,,,0.0522,0.0656,1.2.0
+W6-24,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, non-extreme model",+DISTANCE_X,17,1976,100,0.0884,0.5014,,,,,,,,0.033,0.0961,1.2.0
+W6-25,2026-12-09,"HGB lr0.03 depth5 balanced, early stopping","S4 walk-forward, non-extreme model",AFTER,18,1976,100,0.1017,0.5065,,,,,,,,0.0561,0.0992,1.2.0

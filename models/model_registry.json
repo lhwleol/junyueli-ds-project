@@ -201,5 +201,40 @@
     },
     "sha256": "18685314ef41372430e011ddccc9e77b6436c3e3210e3d0a18af9ddc5c264098",
     "size_kb": 86.1
+  },
+  "grad_boosting__B_weather.joblib": {
+    "family": "grad_boosting",
+    "variant": "B_weather",
+    "feature_version": "1.2.0",
+    "features": [
+      "route__leg_distance_km",
+      "route__stop_position",
+      "route__window_min",
+      "time__departure_hour",
+      "time__is_night",
+      "veh__class",
+      "veh__early_speed_kmh",
+      "wx__condition",
+      "wx__severity",
+      "wx__bad_weather_x_heavy",
+      "miss__early_speed",
+      "wx__region_condition",
+      "wx__is_adverse",
+      "wx__severity_x_distance",
+      "wx__adverse_long_leg",
+      "wx__speed_penalty",
+      "wx__expected_delay_min",
+      "wx__adj_slack_min"
+    ],
+    "best_params": {
+      "learning_rate": 0.03,
+      "max_depth": 5
+    },
+    "val_pr_auc": 0.7512,
+    "operating_threshold": 0.7513,
+    "trained_on": "train split, 1800 legs (all)",
+    "status": "candidate - not selected (see docs/week6/weather_feature_experiment.md)",
+    "sha256": "4b901f2ea7234e5c8287dc6e27366adb84033842f2e7260ba80357f69863a808",
+    "size_kb": 282.0
   }
 }

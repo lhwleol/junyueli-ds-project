@@ -1,0 +1,41 @@
+setting,comparison,metric,diff,ci95_low,ci95_high,ci_method,share_folds_positive,verdict
+"S1 static, all legs",NO_WX - BEFORE,pr_auc,-0.017,-0.0422,0.0063,paired bootstrap (2000),,no detectable change
+"S1 static, all legs",NO_WX - BEFORE,roc_auc,-0.0183,-0.0398,0.0023,paired bootstrap (2000),,no detectable change
+"S2 static, non-extreme legs",NO_WX - BEFORE,pr_auc,-0.035,-0.0908,-0.0015,paired bootstrap (2000),,worse
+"S2 static, non-extreme legs",NO_WX - BEFORE,roc_auc,-0.0684,-0.1515,0.0129,paired bootstrap (2000),,no detectable change
+"S1 static, all legs",+REGION_X - BEFORE,pr_auc,-0.0071,-0.0192,0.0021,paired bootstrap (2000),,no detectable change
+"S1 static, all legs",+REGION_X - BEFORE,roc_auc,-0.0027,-0.0086,0.0029,paired bootstrap (2000),,no detectable change
+"S2 static, non-extreme legs",+REGION_X - BEFORE,pr_auc,-0.0035,-0.0107,0.0009,paired bootstrap (2000),,no detectable change
+"S2 static, non-extreme legs",+REGION_X - BEFORE,roc_auc,-0.0113,-0.0352,0.0124,paired bootstrap (2000),,no detectable change
+"S1 static, all legs",+DISTANCE_X - BEFORE,pr_auc,-0.0198,-0.05,0.0058,paired bootstrap (2000),,no detectable change
+"S1 static, all legs",+DISTANCE_X - BEFORE,roc_auc,-0.0087,-0.0243,0.006,paired bootstrap (2000),,no detectable change
+"S2 static, non-extreme legs",+DISTANCE_X - BEFORE,pr_auc,0.0167,-0.0102,0.0748,paired bootstrap (2000),,no detectable change
+"S2 static, non-extreme legs",+DISTANCE_X - BEFORE,roc_auc,-0.0317,-0.0951,0.0305,paired bootstrap (2000),,no detectable change
+"S1 static, all legs",AFTER - BEFORE,pr_auc,-0.0202,-0.0492,0.0052,paired bootstrap (2000),,no detectable change
+"S1 static, all legs",AFTER - BEFORE,roc_auc,-0.0058,-0.0234,0.0121,paired bootstrap (2000),,no detectable change
+"S2 static, non-extreme legs",AFTER - BEFORE,pr_auc,0.0177,-0.0091,0.0745,paired bootstrap (2000),,no detectable change
+"S2 static, non-extreme legs",AFTER - BEFORE,roc_auc,-0.0203,-0.0907,0.0526,paired bootstrap (2000),,no detectable change
+"S3 non-extreme model, 5x5 CV",NO_WX - BEFORE,pr_auc,-0.0187,-0.0325,-0.005,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.28,worse
+"S3 non-extreme model, 5x5 CV",NO_WX - BEFORE,roc_auc,-0.0067,-0.0227,0.0094,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.48,no detectable change
+"S3 non-extreme model, 5x5 CV",+REGION_X - BEFORE,pr_auc,-0.0013,-0.0065,0.0039,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.52,no detectable change
+"S3 non-extreme model, 5x5 CV",+REGION_X - BEFORE,roc_auc,-0.0054,-0.0119,0.0011,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.48,no detectable change
+"S3 non-extreme model, 5x5 CV",+DISTANCE_X - BEFORE,pr_auc,-0.0084,-0.0186,0.0017,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.44,no detectable change
+"S3 non-extreme model, 5x5 CV",+DISTANCE_X - BEFORE,roc_auc,0.0123,-0.0084,0.033,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.48,no detectable change
+"S3 non-extreme model, 5x5 CV",AFTER - BEFORE,pr_auc,-0.0085,-0.0193,0.0022,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.4,no detectable change
+"S3 non-extreme model, 5x5 CV",AFTER - BEFORE,roc_auc,0.0068,-0.0167,0.0302,"paired folds, t-interval (25 folds; optimistic: folds overlap)",0.48,no detectable change
+"S4 walk-forward, all legs",NO_WX - BEFORE,pr_auc,-0.0162,-0.0246,-0.0078,"paired folds, t-interval (6 folds)",0.0,worse
+"S4 walk-forward, all legs",NO_WX - BEFORE,roc_auc,0.0033,-0.0088,0.0154,"paired folds, t-interval (6 folds)",0.6667,no detectable change
+"S4 walk-forward, all legs",+REGION_X - BEFORE,pr_auc,-0.0066,-0.0162,0.0029,"paired folds, t-interval (6 folds)",0.1667,no detectable change
+"S4 walk-forward, all legs",+REGION_X - BEFORE,roc_auc,-0.0013,-0.0092,0.0066,"paired folds, t-interval (6 folds)",0.6667,no detectable change
+"S4 walk-forward, all legs",+DISTANCE_X - BEFORE,pr_auc,-0.001,-0.033,0.031,"paired folds, t-interval (6 folds)",0.5,no detectable change
+"S4 walk-forward, all legs",+DISTANCE_X - BEFORE,roc_auc,0.005,-0.0097,0.0197,"paired folds, t-interval (6 folds)",0.6667,no detectable change
+"S4 walk-forward, all legs",AFTER - BEFORE,pr_auc,0.0045,-0.0166,0.0257,"paired folds, t-interval (6 folds)",0.6667,no detectable change
+"S4 walk-forward, all legs",AFTER - BEFORE,roc_auc,0.0065,-0.0038,0.0169,"paired folds, t-interval (6 folds)",0.8333,no detectable change
+"S4 walk-forward, non-extreme model",NO_WX - BEFORE,pr_auc,-0.0004,-0.0104,0.0096,"paired folds, t-interval (6 folds)",0.5,no detectable change
+"S4 walk-forward, non-extreme model",NO_WX - BEFORE,roc_auc,-0.0113,-0.048,0.0254,"paired folds, t-interval (6 folds)",0.1667,no detectable change
+"S4 walk-forward, non-extreme model",+REGION_X - BEFORE,pr_auc,-0.008,-0.018,0.0019,"paired folds, t-interval (6 folds)",0.1667,no detectable change
+"S4 walk-forward, non-extreme model",+REGION_X - BEFORE,roc_auc,-0.0198,-0.0434,0.0037,"paired folds, t-interval (6 folds)",0.1667,no detectable change
+"S4 walk-forward, non-extreme model",+DISTANCE_X - BEFORE,pr_auc,-0.01,-0.0941,0.0742,"paired folds, t-interval (6 folds)",0.6667,no detectable change
+"S4 walk-forward, non-extreme model",+DISTANCE_X - BEFORE,roc_auc,-0.0216,-0.1374,0.0942,"paired folds, t-interval (6 folds)",0.5,no detectable change
+"S4 walk-forward, non-extreme model",AFTER - BEFORE,pr_auc,0.0033,-0.1009,0.1076,"paired folds, t-interval (6 folds)",0.6667,no detectable change
+"S4 walk-forward, non-extreme model",AFTER - BEFORE,roc_auc,-0.0165,-0.1283,0.0952,"paired folds, t-interval (6 folds)",0.5,no detectable change
