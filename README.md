@@ -4,7 +4,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 
 **Question:** will a delivery leg that is currently in progress arrive within the customer-committed time window?
 
-**Current honest estimate (week 5):** gradient boosting, PR-AUC ≈ **0.75** / F1 ≈ **0.80** on the late class (worst walk-forward fold / mean − 1 SD), *if* the capped values in the data are genuine. Without the capped / hour-23 rows the features have no predictive value (ROC-AUC ≈ 0.5). See [leakage_postmortem.md](docs/week5/leakage_postmortem.md).
+**Current honest estimate (week 5):** the capped values in the data are treated as a pipeline artifact, and **outside that cap cluster the model shows no real skill yet** (ROC-AUC ≈ 0.5, PR-AUC ≈ the 5% base rate). Only if the caps turned out to be valid would gradient boosting reach PR-AUC ≈ 0.75 / F1 ≈ 0.80. Timestamps and vehicle IDs are not available (fixed constraint), so the time-aware lag features are specified, tested and disabled. See [leakage_postmortem.md](docs/week5/leakage_postmortem.md).
 
 ## Progress
 
@@ -26,6 +26,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 5 | Temporal patterns & lag-feature design | [docs/week5/temporal_feature_spec.md](docs/week5/temporal_feature_spec.md) · [scripts/temporal_features.py](scripts/temporal_features.py) · [tests](tests/test_temporal_features.py) |
 | 5 | Walk-forward CV, retraining & shift stress tests | [docs/week5/walk_forward_results.md](docs/week5/walk_forward_results.md) · [scripts/walk_forward_cv.py](scripts/walk_forward_cv.py) · [tests](tests/test_walk_forward.py) |
 | 5 | Temporal leakage post-mortem & metric revision | [docs/week5/leakage_postmortem.md](docs/week5/leakage_postmortem.md) · [walk-forward results](docs/week5/walk_forward_cv_results.csv) |
+| 6 | External data scoping & join feasibility | [docs/week6/external_data_scoping.md](docs/week6/external_data_scoping.md) · [join-key map](docs/week6/figures/join_key_map.png) |
 
 ## Structure
 
