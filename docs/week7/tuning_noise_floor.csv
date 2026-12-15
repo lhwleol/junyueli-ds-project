@@ -1,0 +1,21 @@
+data,cv_seed,cv_pr_auc
+"train, all legs",0,0.8295
+"train, all legs",1,0.8263
+"train, all legs",2,0.8362
+"train, all legs",3,0.8336
+"train, all legs",4,0.8281
+"train, all legs",5,0.8319
+"train, all legs",6,0.8256
+"train, all legs",7,0.8334
+"train, all legs",8,0.8232
+"train, all legs",9,0.838
+"train, non-extreme legs",0,0.0798
+"train, non-extreme legs",1,0.0713
+"train, non-extreme legs",2,0.0789
+"train, non-extreme legs",3,0.114
+"train, non-extreme legs",4,0.0964
+"train, non-extreme legs",5,0.0672
+"train, non-extreme legs",6,0.0988
+"train, non-extreme legs",7,0.1119
+"train, non-extreme legs",8,0.0832
+"train, non-extreme legs",9,0.0678

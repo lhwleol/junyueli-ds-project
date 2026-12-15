@@ -29,6 +29,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 6 | External data scoping & join feasibility | [docs/week6/external_data_scoping.md](docs/week6/external_data_scoping.md) · [join-key map](docs/week6/figures/join_key_map.png) |
 | 6 | Weather feature integration & retraining (before/after) | [docs/week6/weather_feature_experiment.md](docs/week6/weather_feature_experiment.md) · [experiment log](docs/week6/experiment_log.csv) · `python scripts/retrain_weather.py` |
 | 6 | Signal value attribution & integration trade-off | [docs/week6/signal_value_report.md](docs/week6/signal_value_report.md) · `python scripts/signal_value.py` |
+| 7 | Hyperparameter search space & compute budget plan | [docs/week7/tuning_plan.md](docs/week7/tuning_plan.md) · [search_space.json](docs/week7/search_space.json) · `python scripts/tuning_budget.py` |
 
 ## Structure
 

@@ -1,0 +1,9 @@
+data,rows,late,config,fit_seconds_median,fit_seconds_max,boosting_iterations
+"train, all legs",1800,311,"baseline (lr 0.03, depth 5)",0.434,0.557,121
+"train, all legs",1800,311,"slow corner (lr 0.01, depth 8)",1.145,1.159,287
+"train, all legs",1800,311,"fast corner (lr 0.3, depth 2)",0.328,0.361,53
+"train, all legs",1800,311,"mid (lr 0.1, depth 4)",0.364,0.398,63
+"train, non-extreme legs",1481,74,"baseline (lr 0.03, depth 5)",0.349,0.366,20
+"train, non-extreme legs",1481,74,"slow corner (lr 0.01, depth 8)",0.42,0.442,35
+"train, non-extreme legs",1481,74,"fast corner (lr 0.3, depth 2)",0.31,0.317,20
+"train, non-extreme legs",1481,74,"mid (lr 0.1, depth 4)",0.319,0.337,20
