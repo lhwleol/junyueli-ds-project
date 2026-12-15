@@ -236,5 +236,27 @@
     "status": "candidate - not selected (see docs/week6/weather_feature_experiment.md)",
     "sha256": "4b901f2ea7234e5c8287dc6e27366adb84033842f2e7260ba80357f69863a808",
     "size_kb": 282.0
+  },
+  "grad_boosting__tuned_A_nonextreme.joblib": {
+    "family": "grad_boosting",
+    "variant": "tuned_A_nonextreme",
+    "feature_version": "1.2.0",
+    "best_params": {
+      "class_weight": null,
+      "feature_set": "v1.2.0",
+      "l2_regularization": 1.9900278622838656,
+      "learning_rate": 0.016696601720072264,
+      "max_depth": 4,
+      "max_features": 0.4305629572798979,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 29,
+      "n_iter_no_change": 50,
+      "validation_fraction": 0.2
+    },
+    "trained_on": "train split, non-extreme legs only (1481 legs)",
+    "validation_pr_auc_nonextreme": 0.0894,
+    "status": "week 7 tuned candidate (track A); see docs/week7/tuning_report.md",
+    "sha256": "d1a05d69e7bda68f0833d3015d8a42a5be3d62e17612e011da5ddaf832e5a76c",
+    "size_kb": 79.1
   }
 }

@@ -30,6 +30,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 6 | Weather feature integration & retraining (before/after) | [docs/week6/weather_feature_experiment.md](docs/week6/weather_feature_experiment.md) · [experiment log](docs/week6/experiment_log.csv) · `python scripts/retrain_weather.py` |
 | 6 | Signal value attribution & integration trade-off | [docs/week6/signal_value_report.md](docs/week6/signal_value_report.md) · `python scripts/signal_value.py` |
 | 7 | Hyperparameter search space & compute budget plan | [docs/week7/tuning_plan.md](docs/week7/tuning_plan.md) · [search_space.json](docs/week7/search_space.json) · `python scripts/tuning_budget.py` |
+| 7 | Tuning run, regularisation & learning curves | [docs/week7/tuning_report.md](docs/week7/tuning_report.md) · [tuning log](docs/week7/tuning_trials.csv) · `python scripts/tune_model.py` |
 
 ## Structure
 

@@ -147,6 +147,8 @@ A tuned configuration **replaces the baseline only if all three hold**:
 2. The mean gain is **larger than the noise floor**: > 0.005 on all legs, > 0.017 on non-extreme legs.
 3. In stage 3, the validation paired-bootstrap gain is **not negative**, meaning its CI upper bound is > 0. The validation split is small (26 non-extreme late legs), so it is a sanity check, not a second significance test.
 
+**Amendment A1 (added 15 Dec, before the search was run).** The week 7 build task also asks to close the train–validation gap. So a second route to replacing the baseline is allowed: **"less overfit"**. The stage 2 paired gain must have a CI lower bound above **−noise floor** (not meaningfully worse), **and** the train − CV gap must be **≤ 50% of the baseline's gap**. Stage 3 applies unchanged. A "better" config takes priority over a "less overfit" one.
+
 If the rule fails, **the baseline is kept**, and that counts as a valid outcome. The report will still show the stage 1 ranking and which hyperparameters mattered (a sensitivity plot per dimension), because knowing that tuning doesn't help is useful for the final evaluation.
 
 ## 7. Outputs planned for task 2
