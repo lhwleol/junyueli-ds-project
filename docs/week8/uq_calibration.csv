@@ -1,0 +1,16 @@
+method,segment,legs,late,observed_late_rate,mean_predicted,ece,brier,log_loss,roc_auc
+raw (class_weight=balanced),all legs,600,104.0,0.1733,0.2792,0.1059,0.0741,0.2871,0.8657
+raw (class_weight=balanced),extreme (capped) legs,105,78.0,0.7429,0.7878,0.1099,0.0721,0.2859,0.8901
+raw (class_weight=balanced),non-extreme legs,495,26.0,0.0525,0.1713,0.1218,0.0746,0.2874,0.4994
+Platt (sigmoid),all legs,600,104.0,0.1733,0.1692,0.0269,0.0564,0.2317,0.8657
+Platt (sigmoid),extreme (capped) legs,105,78.0,0.7429,0.6893,0.1156,0.0755,0.2829,0.8901
+Platt (sigmoid),non-extreme legs,495,26.0,0.0525,0.0589,0.0446,0.0523,0.2209,0.4994
+isotonic,all legs,600,104.0,0.1733,0.1698,0.0078,0.0536,0.2156,0.884
+isotonic,extreme (capped) legs,105,78.0,0.7429,0.7327,0.0805,0.0648,0.2533,0.8981
+isotonic,non-extreme legs,495,26.0,0.0525,0.0504,0.0021,0.0512,0.2076,0.5672
+Venn-Abers (merged),all legs,600,104.0,0.1733,0.1691,0.0154,0.0539,0.2161,0.8702
+Venn-Abers (merged),extreme (capped) legs,105,78.0,0.7429,0.718,0.0875,0.0667,0.2549,0.892
+Venn-Abers (merged),non-extreme legs,495,26.0,0.0525,0.0526,0.0248,0.0512,0.2078,0.5158
+Venn-Abers interval width (p1 - p0),all legs,600,,,0.0083,,,,
+Venn-Abers interval width (p1 - p0),extreme (capped) legs,105,,,0.0284,,,,
+Venn-Abers interval width (p1 - p0),non-extreme legs,495,,,0.004,,,,

@@ -1,0 +1,4 @@
+segment,legs,mean_prob_sd,median_prob_sd,p90_prob_sd,spearman_sd_vs_abs_error
+all legs,600,0.0755,0.0607,0.1553,0.828
+extreme (capped) legs,105,0.0762,0.0383,0.2078,0.8042
+non-extreme legs,495,0.0754,0.0619,0.1464,0.8251

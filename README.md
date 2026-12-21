@@ -4,7 +4,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 
 **Question:** will a delivery leg that is currently in progress arrive within the customer-committed time window?
 
-**Current honest estimate (week 5):** the capped values in the data are treated as a pipeline artifact, and **outside that cap cluster the model shows no real skill yet** (ROC-AUC ≈ 0.5, PR-AUC ≈ the 5% base rate). Only if the caps turned out to be valid would gradient boosting reach PR-AUC ≈ 0.75 / F1 ≈ 0.80. Timestamps and vehicle IDs are not available (fixed constraint), so the time-aware lag features are specified, tested and disabled. See [leakage_postmortem.md](docs/week5/leakage_postmortem.md).
+**Final test result (week 7, sealed test set scored once):** the capped values are treated as a pipeline artifact, and **outside that cap cluster no model has real skill** (tuned model: test PR-AUC 0.070 vs 5.3% base rate, ROC-AUC 0.50; hyperparameter tuning gain +0.018, CI includes 0). Only if the caps turned out to be valid does the week 4 gradient-boosting model reach test PR-AUC 0.777 / F1 0.796 (validation 0.775). Timestamps and vehicle IDs are not available (fixed constraint). See [docs/week7/final_test_scorecard.md](docs/week7/final_test_scorecard.md).
 
 ## Progress
 
@@ -31,6 +31,8 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 6 | Signal value attribution & integration trade-off | [docs/week6/signal_value_report.md](docs/week6/signal_value_report.md) · `python scripts/signal_value.py` |
 | 7 | Hyperparameter search space & compute budget plan | [docs/week7/tuning_plan.md](docs/week7/tuning_plan.md) · [search_space.json](docs/week7/search_space.json) · `python scripts/tuning_budget.py` |
 | 7 | Tuning run, regularisation & learning curves | [docs/week7/tuning_report.md](docs/week7/tuning_report.md) · [tuning log](docs/week7/tuning_trials.csv) · `python scripts/tune_model.py` |
+| 7 | **Final test evaluation** (single use) & overfitting risk assessment | [docs/week7/final_test_scorecard.md](docs/week7/final_test_scorecard.md) · [declaration](docs/week7/test_evaluation_declaration.json) · `python scripts/final_test_eval.py` |
+| 8 | Uncertainty quantification method selection | [docs/week8/uq_method_selection.md](docs/week8/uq_method_selection.md) · `python scripts/uq_diagnostics.py` |
 
 ## Structure
 
