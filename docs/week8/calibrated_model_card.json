@@ -1,0 +1,18 @@
+{
+  "artifact": "models/calibrated_late_risk_v1.joblib",
+  "base_model": "models/grad_boosting__A_reduced.joblib",
+  "calibration_data": "train split, 5-fold OOF scores (1,800 legs)",
+  "held_out": "validation split (600 legs)",
+  "conformal_groups": {
+    "extreme|on-time": 82,
+    "extreme|late": 237,
+    "non-extreme|on-time": 1407,
+    "non-extreme|late": 74
+  },
+  "default_alpha": 0.1,
+  "decision_counts_validation": {
+    "unsure: standard monitoring": 503,
+    "alert": 64,
+    "no alert": 33
+  }
+}

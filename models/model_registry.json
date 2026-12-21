@@ -258,5 +258,22 @@
     "status": "week 7 tuned candidate (track A); see docs/week7/tuning_report.md",
     "sha256": "d1a05d69e7bda68f0833d3015d8a42a5be3d62e17612e011da5ddaf832e5a76c",
     "size_kb": 79.1
+  },
+  "calibrated_late_risk_v1.joblib": {
+    "family": "calibrated wrapper",
+    "base_model": "grad_boosting__A_reduced.joblib",
+    "calibration": "Venn-Abers (isotonic) + Mondrian conformal (segment x class)",
+    "calibration_data": "train split 5-fold OOF scores",
+    "default_alpha": 0.1,
+    "alert_min_prob": 0.5,
+    "validation": {
+      "ece": 0.0154,
+      "coverage_90": 0.917,
+      "alert_precision": 0.859,
+      "alert_recall": 0.529
+    },
+    "status": "week 8 calibrated inference model",
+    "sha256": "4b2fd8f69561d1845149ede85301e2040889d8959a49b0deb2fd6f8f79e05dac",
+    "size_kb": 288.7
   }
 }

@@ -33,6 +33,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 7 | Tuning run, regularisation & learning curves | [docs/week7/tuning_report.md](docs/week7/tuning_report.md) · [tuning log](docs/week7/tuning_trials.csv) · `python scripts/tune_model.py` |
 | 7 | **Final test evaluation** (single use) & overfitting risk assessment | [docs/week7/final_test_scorecard.md](docs/week7/final_test_scorecard.md) · [declaration](docs/week7/test_evaluation_declaration.json) · `python scripts/final_test_eval.py` |
 | 8 | Uncertainty quantification method selection | [docs/week8/uq_method_selection.md](docs/week8/uq_method_selection.md) · `python scripts/uq_diagnostics.py` |
+| 8 | Calibrated model, prediction sets & coverage | [docs/week8/calibration_report.md](docs/week8/calibration_report.md) · `python scripts/calibrate_model.py` · inference: `python scripts/predict.py --input legs.csv --output pred.csv` |
 
 ## Structure
 

@@ -1,0 +1,601 @@
+leg_id,segment,late_probability,late_prob_low,late_prob_high,p_value_late,p_value_ontime,point_prediction,confidence,credibility,prediction_set_90,decision,base_score,is_late
+TR-00001,non-extreme,0.04861,0.04644,0.04872,0.77333,0.08452,on-time,0.95139,0.77333,{late},unsure: standard monitoring,0.33401,0
+TR-00005,non-extreme,0.04861,0.04644,0.04872,0.74667,0.10582,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.30607,1
+TR-00006,non-extreme,0.0382,0.03689,0.03825,0.2,0.82173,on-time,0.9618,0.82173,"{late, on-time}",unsure: standard monitoring,0.06182,1
+TR-00012,non-extreme,0.0382,0.03689,0.03825,0.17333,0.85085,on-time,0.9618,0.85085,"{late, on-time}",unsure: standard monitoring,0.05607,0
+TR-00015,non-extreme,0.04861,0.04644,0.04872,0.66667,0.19176,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22263,0
+TR-00017,non-extreme,0.04783,0.04644,0.0479,0.46667,0.41974,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13376,0
+TR-00018,non-extreme,0.0382,0.03689,0.03825,0.36,0.56179,on-time,0.9618,0.56179,"{late, on-time}",unsure: standard monitoring,0.1065,0
+TR-00019,extreme,0.96719,0.96694,0.97452,0.83193,0.0241,late,0.96719,0.83193,{late},alert,0.97773,1
+TR-00034,extreme,0.04783,0.04644,0.0479,0.0042,0.77108,on-time,0.95217,0.77108,{on-time},no alert,0.14215,0
+TR-00038,non-extreme,0.0382,0.03689,0.03825,0.2,0.82173,on-time,0.9618,0.82173,"{late, on-time}",unsure: standard monitoring,0.06193,0
+TR-00041,non-extreme,0.04783,0.04644,0.0479,0.46667,0.41974,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13409,0
+TR-00049,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36577,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14888,0
+TR-00050,non-extreme,0.0382,0.03689,0.03825,0.33333,0.61861,on-time,0.9618,0.61861,"{late, on-time}",unsure: standard monitoring,0.0962,0
+TR-00055,non-extreme,0.04861,0.04644,0.04872,0.6,0.24929,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.19161,0
+TR-00058,non-extreme,0.0382,0.03689,0.03825,0.36,0.58452,on-time,0.9618,0.58452,"{late, on-time}",unsure: standard monitoring,0.10205,0
+TR-00061,non-extreme,0.04783,0.04644,0.0479,0.44,0.4375,on-time,0.95217,0.44,"{late, on-time}",unsure: standard monitoring,0.12961,0
+TR-00062,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36293,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.1496,0
+TR-00063,non-extreme,0.04861,0.04644,0.04872,0.69333,0.17401,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.23377,1
+TR-00064,extreme,0.86446,0.85714,0.91111,0.15126,0.12048,late,0.86446,0.15126,"{late, on-time}",unsure: standard monitoring,0.88785,1
+TR-00066,extreme,0.04783,0.04644,0.0479,0.0042,0.77108,on-time,0.95217,0.77108,{on-time},no alert,0.14429,0
+TR-00068,extreme,0.04861,0.04644,0.04872,0.0042,0.59036,on-time,0.95139,0.59036,{on-time},no alert,0.24364,0
+TR-00070,non-extreme,0.04783,0.04644,0.0479,0.50667,0.35938,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.15075,0
+TR-00072,non-extreme,0.04783,0.04644,0.0479,0.44,0.43466,on-time,0.95217,0.44,"{late, on-time}",unsure: standard monitoring,0.13045,0
+TR-00075,non-extreme,0.04861,0.04644,0.04872,0.77333,0.07955,on-time,0.95139,0.77333,{late},unsure: standard monitoring,0.34168,0
+TR-00081,non-extreme,0.04783,0.04644,0.0479,0.44,0.44105,on-time,0.95217,0.44105,"{late, on-time}",unsure: standard monitoring,0.12893,0
+TR-00084,non-extreme,0.04861,0.04644,0.04872,0.74667,0.11861,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.28041,0
+TR-00085,non-extreme,0.04861,0.04644,0.04872,0.66667,0.18466,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22527,0
+TR-00090,non-extreme,0.04861,0.04644,0.04872,0.70667,0.14134,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25595,0
+TR-00091,non-extreme,0.5,0.46667,0.53333,0.82667,0.00852,late,0.5,0.82667,{late},alert,0.65829,0
+TR-00092,non-extreme,0.04861,0.04644,0.04872,0.69333,0.16832,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.23906,0
+TR-00093,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38281,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14384,0
+TR-00097,non-extreme,0.0382,0.03689,0.03825,0.36,0.55682,on-time,0.9618,0.55682,"{late, on-time}",unsure: standard monitoring,0.10731,0
+TR-00102,non-extreme,0.0382,0.03689,0.03825,0.2,0.8196,on-time,0.9618,0.8196,"{late, on-time}",unsure: standard monitoring,0.06245,0
+TR-00114,non-extreme,0.04861,0.04644,0.04872,0.70667,0.15625,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24559,0
+TR-00115,non-extreme,0.0382,0.03689,0.03825,0.29333,0.73793,on-time,0.9618,0.73793,"{late, on-time}",unsure: standard monitoring,0.07702,1
+TR-00122,non-extreme,0.3,0.22222,0.33333,0.81333,0.01136,on-time,0.7,0.81333,{late},unsure: standard monitoring,0.61307,0
+TR-00125,non-extreme,0.04861,0.04644,0.04872,0.70667,0.15412,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24723,0
+TR-00129,extreme,0.04861,0.04644,0.04872,0.0084,0.49398,on-time,0.95139,0.49398,{on-time},no alert,0.33361,0
+TR-00131,non-extreme,0.04783,0.04644,0.0479,0.48,0.39062,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.1411,0
+TR-00134,non-extreme,0.0382,0.03689,0.03825,0.38667,0.51207,on-time,0.9618,0.51207,"{late, on-time}",unsure: standard monitoring,0.11608,0
+TR-00139,non-extreme,0.0382,0.03689,0.03825,0.36,0.60156,on-time,0.9618,0.60156,"{late, on-time}",unsure: standard monitoring,0.09944,0
+TR-00142,non-extreme,0.04783,0.04644,0.0479,0.42667,0.45384,on-time,0.95217,0.45384,"{late, on-time}",unsure: standard monitoring,0.12719,0
+TR-00143,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12571,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.27231,0
+TR-00154,non-extreme,0.04861,0.04644,0.04872,0.64,0.21378,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.20854,0
+TR-00157,non-extreme,0.04861,0.04644,0.04872,0.6,0.26065,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18722,0
+TR-00160,extreme,0.04861,0.04644,0.04872,0.0042,0.68675,on-time,0.95139,0.68675,{on-time},no alert,0.19318,0
+TR-00161,non-extreme,0.56,0.5,0.63636,0.88,0.00497,late,0.56,0.88,{late},alert,0.71847,0
+TR-00164,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32031,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16302,0
+TR-00167,non-extreme,0.04686,0.03689,0.04735,0.38667,0.46875,on-time,0.95314,0.46875,"{late, on-time}",unsure: standard monitoring,0.12411,0
+TR-00173,non-extreme,0.04783,0.04644,0.0479,0.42667,0.45384,on-time,0.95217,0.45384,"{late, on-time}",unsure: standard monitoring,0.12719,0
+TR-00185,non-extreme,0.0382,0.03689,0.03825,0.22667,0.78551,on-time,0.9618,0.78551,"{late, on-time}",unsure: standard monitoring,0.06825,0
+TR-00196,non-extreme,0.04783,0.04644,0.0479,0.57333,0.28693,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17428,0
+TR-00199,non-extreme,0.0382,0.03689,0.03825,0.22667,0.79688,on-time,0.9618,0.79688,"{late, on-time}",unsure: standard monitoring,0.06675,0
+TR-00207,non-extreme,0.0382,0.03689,0.03825,0.25333,0.7706,on-time,0.9618,0.7706,"{late, on-time}",unsure: standard monitoring,0.07121,0
+TR-00217,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32031,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16299,0
+TR-00218,extreme,0.04861,0.04644,0.04872,0.0084,0.51807,on-time,0.95139,0.51807,{on-time},no alert,0.30474,0
+TR-00223,non-extreme,0.04861,0.04644,0.04872,0.6,0.24929,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.19155,0
+TR-00226,extreme,0.96657,0.96629,0.97452,0.63025,0.04819,late,0.96657,0.63025,{late},alert,0.96391,0
+TR-00227,non-extreme,0.0382,0.03689,0.03825,0.32,0.68821,on-time,0.9618,0.68821,"{late, on-time}",unsure: standard monitoring,0.08463,0
+TR-00231,non-extreme,0.0382,0.03689,0.03825,0.38667,0.48509,on-time,0.9618,0.48509,"{late, on-time}",unsure: standard monitoring,0.12095,0
+TR-00234,extreme,0.96657,0.96629,0.97452,0.53782,0.06024,late,0.96657,0.53782,{late},alert,0.95587,1
+TR-00237,non-extreme,0.04692,0.03689,0.04741,0.38667,0.46804,on-time,0.95308,0.46804,"{late, on-time}",unsure: standard monitoring,0.12436,0
+TR-00240,non-extreme,0.0382,0.03689,0.03825,0.37333,0.52486,on-time,0.9618,0.52486,"{late, on-time}",unsure: standard monitoring,0.11349,0
+TR-00241,extreme,0.96835,0.96815,0.97452,0.87395,0.0241,late,0.96835,0.87395,{late},alert,0.98076,1
+TR-00244,non-extreme,0.04783,0.04644,0.0479,0.57333,0.2919,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17245,0
+TR-00245,non-extreme,0.0382,0.03689,0.03825,0.36,0.58665,on-time,0.9618,0.58665,"{late, on-time}",unsure: standard monitoring,0.10161,0
+TR-00251,non-extreme,0.0382,0.03689,0.03825,0.32,0.67045,on-time,0.9618,0.67045,"{late, on-time}",unsure: standard monitoring,0.08845,0
+TR-00254,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42116,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13348,0
+TR-00256,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12926,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.26789,0
+TR-00261,non-extreme,0.04861,0.04644,0.04872,0.64,0.23651,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.19614,0
+TR-00268,extreme,0.04861,0.04644,0.04872,0.0042,0.6747,on-time,0.95139,0.6747,{on-time},no alert,0.2051,0
+TR-00270,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32031,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16296,0
+TR-00274,non-extreme,0.04783,0.04644,0.0479,0.54667,0.34233,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15577,0
+TR-00275,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38068,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14412,0
+TR-00278,non-extreme,0.0382,0.03689,0.03825,0.36,0.58026,on-time,0.9618,0.58026,"{late, on-time}",unsure: standard monitoring,0.10336,0
+TR-00279,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12926,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.26805,0
+TR-00286,non-extreme,0.04861,0.04644,0.04872,0.65333,0.20099,on-time,0.95139,0.65333,"{late, on-time}",unsure: standard monitoring,0.21913,0
+TR-00287,non-extreme,0.0382,0.03689,0.03825,0.12,0.88139,on-time,0.9618,0.88139,"{late, on-time}",unsure: standard monitoring,0.04781,0
+TR-00293,non-extreme,0.0382,0.03689,0.03825,0.36,0.59091,on-time,0.9618,0.59091,"{late, on-time}",unsure: standard monitoring,0.10103,0
+TR-00294,non-extreme,0.04783,0.04644,0.0479,0.48,0.39418,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13978,0
+TR-00296,non-extreme,0.0382,0.03689,0.03825,0.36,0.59162,on-time,0.9618,0.59162,"{late, on-time}",unsure: standard monitoring,0.101,0
+TR-00303,non-extreme,0.04783,0.04644,0.0479,0.54667,0.34375,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15502,0
+TR-00304,extreme,0.80959,0.78571,0.91111,0.13866,0.12048,late,0.80959,0.13866,"{late, on-time}",unsure: standard monitoring,0.87816,1
+TR-00315,non-extreme,0.0382,0.03689,0.03825,0.29333,0.74006,on-time,0.9618,0.74006,"{late, on-time}",unsure: standard monitoring,0.07672,0
+TR-00323,non-extreme,0.0382,0.03689,0.03825,0.36,0.55469,on-time,0.9618,0.55469,"{late, on-time}",unsure: standard monitoring,0.10758,0
+TR-00324,non-extreme,0.0382,0.03689,0.03825,0.29333,0.72443,on-time,0.9618,0.72443,"{late, on-time}",unsure: standard monitoring,0.0789,0
+TR-00329,non-extreme,0.0382,0.03689,0.03825,0.32,0.64418,on-time,0.9618,0.64418,"{late, on-time}",unsure: standard monitoring,0.09178,0
+TR-00338,non-extreme,0.0382,0.03689,0.03825,0.36,0.57244,on-time,0.9618,0.57244,"{late, on-time}",unsure: standard monitoring,0.10485,0
+TR-00339,non-extreme,0.04861,0.04644,0.04872,0.69333,0.15625,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.2451,0
+TR-00342,non-extreme,0.04861,0.04644,0.04872,0.69333,0.1733,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.23414,0
+TR-00347,non-extreme,0.04861,0.04644,0.04872,0.70667,0.14205,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25557,0
+TR-00352,non-extreme,0.0382,0.03689,0.03825,0.22667,0.79901,on-time,0.9618,0.79901,"{late, on-time}",unsure: standard monitoring,0.06639,0
+TR-00357,non-extreme,0.04861,0.04644,0.04872,0.64,0.22585,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.19966,0
+TR-00361,non-extreme,0.0382,0.03689,0.03825,0.26667,0.7571,on-time,0.9618,0.7571,"{late, on-time}",unsure: standard monitoring,0.07364,0
+TR-00366,non-extreme,0.04861,0.04644,0.04872,0.74667,0.09943,on-time,0.95139,0.74667,{late},unsure: standard monitoring,0.31521,0
+TR-00368,non-extreme,0.0382,0.03689,0.03825,0.21333,0.80114,on-time,0.9618,0.80114,"{late, on-time}",unsure: standard monitoring,0.06596,0
+TR-00369,non-extreme,0.0382,0.03689,0.03825,0.36,0.57315,on-time,0.9618,0.57315,"{late, on-time}",unsure: standard monitoring,0.10469,0
+TR-00378,non-extreme,0.0382,0.03689,0.03825,0.2,0.82031,on-time,0.9618,0.82031,"{late, on-time}",unsure: standard monitoring,0.06204,0
+TR-00383,extreme,0.96657,0.96629,0.97452,0.58824,0.06024,late,0.96657,0.58824,{late},alert,0.95888,1
+TR-00384,non-extreme,0.04861,0.04644,0.04872,0.66667,0.1804,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22654,0
+TR-00385,non-extreme,0.0382,0.03689,0.03825,0.36,0.58452,on-time,0.9618,0.58452,"{late, on-time}",unsure: standard monitoring,0.10209,0
+TR-00387,extreme,0.04861,0.04644,0.04872,0.0042,0.66265,on-time,0.95139,0.66265,{on-time},no alert,0.20832,0
+TR-00388,non-extreme,0.04783,0.04644,0.0479,0.44,0.43679,on-time,0.95217,0.44,"{late, on-time}",unsure: standard monitoring,0.1297,0
+TR-00391,non-extreme,0.0382,0.03689,0.03825,0.32,0.67543,on-time,0.9618,0.67543,"{late, on-time}",unsure: standard monitoring,0.08747,0
+TR-00394,non-extreme,0.0382,0.03689,0.03825,0.38667,0.48224,on-time,0.9618,0.48224,"{late, on-time}",unsure: standard monitoring,0.12144,0
+TR-00395,non-extreme,0.0382,0.03689,0.03825,0.30667,0.69957,on-time,0.9618,0.69957,"{late, on-time}",unsure: standard monitoring,0.08321,0
+TR-00398,extreme,0.8913,0.88889,0.91111,0.20588,0.10843,late,0.8913,0.20588,"{late, on-time}",unsure: standard monitoring,0.9202,1
+TR-00399,non-extreme,0.0382,0.03689,0.03825,0.29333,0.71449,on-time,0.9618,0.71449,"{late, on-time}",unsure: standard monitoring,0.08062,0
+TR-00400,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32244,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16215,0
+TR-00407,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38423,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14362,0
+TR-00411,extreme,0.96693,0.96667,0.97452,0.82773,0.03614,late,0.96693,0.82773,{late},alert,0.97603,1
+TR-00417,non-extreme,0.04861,0.04644,0.04872,0.6,0.25568,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.1892,0
+TR-00420,extreme,0.96657,0.96629,0.97452,0.68067,0.04819,late,0.96657,0.68067,{late},alert,0.96645,1
+TR-00421,extreme,0.94607,0.94444,0.97452,0.41176,0.06024,late,0.94607,0.41176,{late},alert,0.94779,1
+TR-00422,non-extreme,0.04861,0.04644,0.04872,0.64,0.2294,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.1985,0
+TR-00431,non-extreme,0.0382,0.03689,0.03825,0.29333,0.72017,on-time,0.9618,0.72017,"{late, on-time}",unsure: standard monitoring,0.07947,0
+TR-00432,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49716,on-time,0.9618,0.49716,"{late, on-time}",unsure: standard monitoring,0.11946,0
+TR-00433,non-extreme,0.04861,0.04644,0.04872,0.68,0.17685,on-time,0.95139,0.68,"{late, on-time}",unsure: standard monitoring,0.23003,0
+TR-00434,non-extreme,0.0382,0.03689,0.03825,0.36,0.57315,on-time,0.9618,0.57315,"{late, on-time}",unsure: standard monitoring,0.10462,0
+TR-00437,non-extreme,0.04861,0.04644,0.04872,0.8,0.03835,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.46863,0
+TR-00445,non-extreme,0.04861,0.04644,0.04872,0.70667,0.14276,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25529,0
+TR-00447,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53338,on-time,0.9618,0.53338,"{late, on-time}",unsure: standard monitoring,0.11245,0
+TR-00452,non-extreme,0.04861,0.04644,0.04872,0.78667,0.06108,on-time,0.95139,0.78667,{late},unsure: standard monitoring,0.38753,0
+TR-00453,extreme,0.96719,0.96694,0.97452,0.83193,0.0241,late,0.96719,0.83193,{late},alert,0.97775,1
+TR-00454,non-extreme,0.0382,0.03689,0.03825,0.38667,0.50426,on-time,0.9618,0.50426,"{late, on-time}",unsure: standard monitoring,0.1182,0
+TR-00455,non-extreme,0.0382,0.03689,0.03825,0.32,0.67898,on-time,0.9618,0.67898,"{late, on-time}",unsure: standard monitoring,0.08683,0
+TR-00459,non-extreme,0.0382,0.03689,0.03825,0.36,0.6108,on-time,0.9618,0.6108,"{late, on-time}",unsure: standard monitoring,0.09769,0
+TR-00466,non-extreme,0.0382,0.03689,0.03825,0.32,0.64489,on-time,0.9618,0.64489,"{late, on-time}",unsure: standard monitoring,0.09165,0
+TR-00468,non-extreme,0.0382,0.03689,0.03825,0.36,0.60866,on-time,0.9618,0.60866,"{late, on-time}",unsure: standard monitoring,0.09845,0
+TR-00474,non-extreme,0.0382,0.03689,0.03825,0.36,0.55469,on-time,0.9618,0.55469,"{late, on-time}",unsure: standard monitoring,0.10761,0
+TR-00476,non-extreme,0.04783,0.04644,0.0479,0.52,0.34375,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15419,0
+TR-00480,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49077,on-time,0.9618,0.49077,"{late, on-time}",unsure: standard monitoring,0.11996,0
+TR-00481,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38778,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.1428,1
+TR-00499,non-extreme,0.0382,0.03689,0.03825,0.32,0.66122,on-time,0.9618,0.66122,"{late, on-time}",unsure: standard monitoring,0.08955,0
+TR-00503,non-extreme,0.04783,0.04644,0.0479,0.44,0.43892,on-time,0.95217,0.44,"{late, on-time}",unsure: standard monitoring,0.12919,0
+TR-00504,non-extreme,0.04783,0.04644,0.0479,0.57333,0.31818,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16342,1
+TR-00509,non-extreme,0.04783,0.04644,0.0479,0.57333,0.31605,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16418,0
+TR-00513,non-extreme,0.04783,0.04644,0.0479,0.48,0.3892,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.14193,0
+TR-00530,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49006,on-time,0.9618,0.49006,"{late, on-time}",unsure: standard monitoring,0.12007,0
+TR-00538,non-extreme,0.04861,0.04644,0.04872,0.6,0.26847,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.1813,0
+TR-00543,non-extreme,0.0382,0.03689,0.03825,0.32,0.67685,on-time,0.9618,0.67685,"{late, on-time}",unsure: standard monitoring,0.0873,0
+TR-00549,extreme,0.90832,0.90164,0.97452,0.35294,0.06024,late,0.90832,0.35294,{late},alert,0.945,1
+TR-00550,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36719,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14848,0
+TR-00553,non-extreme,0.0382,0.03689,0.03825,0.32,0.67401,on-time,0.9618,0.67401,"{late, on-time}",unsure: standard monitoring,0.08782,0
+TR-00557,extreme,0.6,0.57143,0.64286,0.05462,0.20482,late,0.6,0.20482,{on-time},no alert,0.74826,1
+TR-00562,non-extreme,0.62921,0.60714,0.66667,0.96,0.00213,late,0.62921,0.96,{late},alert,0.81876,1
+TR-00563,non-extreme,0.04783,0.04644,0.0479,0.48,0.39702,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13928,1
+TR-00567,non-extreme,0.04861,0.04644,0.04872,0.64,0.2223,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.20235,0
+TR-00570,non-extreme,0.04861,0.04644,0.04872,0.6,0.26562,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18295,0
+TR-00571,non-extreme,0.04783,0.04644,0.0479,0.44,0.4375,on-time,0.95217,0.44,"{late, on-time}",unsure: standard monitoring,0.1296,0
+TR-00575,non-extreme,0.04783,0.04644,0.0479,0.50667,0.37216,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14674,0
+TR-00579,non-extreme,0.04861,0.04644,0.04872,0.66667,0.19176,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22265,0
+TR-00586,extreme,0.96796,0.96774,0.97452,0.84454,0.0241,late,0.96796,0.84454,{late},alert,0.97806,1
+TR-00588,extreme,0.04861,0.04644,0.04872,0.0084,0.49398,on-time,0.95139,0.49398,{on-time},no alert,0.35413,0
+TR-00590,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49077,on-time,0.9618,0.49077,"{late, on-time}",unsure: standard monitoring,0.11999,0
+TR-00596,non-extreme,0.04783,0.04644,0.0479,0.54667,0.34233,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15573,0
+TR-00600,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36577,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14895,0
+TR-00602,non-extreme,0.04861,0.04644,0.04872,0.69333,0.15625,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.24451,0
+TR-00604,non-extreme,0.04783,0.04644,0.0479,0.57333,0.30824,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16679,1
+TR-00613,non-extreme,0.04861,0.04644,0.04872,0.70667,0.1456,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25047,0
+TR-00619,non-extreme,0.0382,0.03689,0.03825,0.32,0.67472,on-time,0.9618,0.67472,"{late, on-time}",unsure: standard monitoring,0.08761,0
+TR-00620,non-extreme,0.04861,0.04644,0.04872,0.78667,0.05753,on-time,0.95139,0.78667,{late},unsure: standard monitoring,0.39723,0
+TR-00624,extreme,0.27885,0.13793,0.33333,0.02521,0.28916,on-time,0.72115,0.28916,{on-time},no alert,0.61282,0
+TR-00630,extreme,0.62921,0.60714,0.66667,0.08403,0.16867,late,0.62921,0.16867,{on-time},no alert,0.80091,1
+TR-00632,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53835,on-time,0.9618,0.53835,"{late, on-time}",unsure: standard monitoring,0.11115,0
+TR-00633,non-extreme,0.0382,0.03689,0.03825,0.36,0.59162,on-time,0.9618,0.59162,"{late, on-time}",unsure: standard monitoring,0.10093,0
+TR-00634,non-extreme,0.04783,0.04644,0.0479,0.54667,0.3402,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15639,0
+TR-00635,non-extreme,0.0382,0.03689,0.03825,0.36,0.57884,on-time,0.9618,0.57884,"{late, on-time}",unsure: standard monitoring,0.10367,0
+TR-00636,non-extreme,0.04861,0.04644,0.04872,0.62667,0.24219,on-time,0.95139,0.62667,"{late, on-time}",unsure: standard monitoring,0.19383,0
+TR-00637,non-extreme,0.04783,0.04644,0.0479,0.48,0.39062,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.14095,0
+TR-00653,non-extreme,0.0382,0.03689,0.03825,0.32,0.63139,on-time,0.9618,0.63139,"{late, on-time}",unsure: standard monitoring,0.09374,0
+TR-00659,non-extreme,0.04861,0.04644,0.04872,0.74667,0.11222,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.29613,0
+TR-00667,extreme,0.56,0.5,0.63636,0.04622,0.21687,late,0.56,0.21687,{on-time},no alert,0.72664,1
+TR-00674,non-extreme,0.0382,0.03689,0.03825,0.38667,0.51705,on-time,0.9618,0.51705,"{late, on-time}",unsure: standard monitoring,0.11506,0
+TR-00675,extreme,0.96657,0.96629,0.97452,0.63445,0.04819,late,0.96657,0.63445,{late},alert,0.96395,1
+TR-00682,non-extreme,0.04861,0.04644,0.04872,0.6,0.26705,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18249,0
+TR-00686,non-extreme,0.04783,0.04644,0.0479,0.57333,0.31108,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16616,0
+TR-00690,non-extreme,0.0382,0.03689,0.03825,0.37333,0.54261,on-time,0.9618,0.54261,"{late, on-time}",unsure: standard monitoring,0.10964,0
+TR-00691,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32599,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16036,0
+TR-00697,extreme,0.96657,0.96629,0.97452,0.60084,0.06024,late,0.96657,0.60084,{late},alert,0.96183,1
+TR-00698,extreme,0.96657,0.96629,0.97452,0.59244,0.06024,late,0.96657,0.59244,{late},alert,0.9603,1
+TR-00702,non-extreme,0.04783,0.04644,0.0479,0.57333,0.29332,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17178,0
+TR-00708,extreme,0.96657,0.96629,0.97452,0.70168,0.03614,late,0.96657,0.70168,{late},alert,0.96801,1
+TR-00709,non-extreme,0.16667,0.13793,0.17241,0.8,0.02202,on-time,0.83333,0.8,{late},unsure: standard monitoring,0.56202,0
+TR-00710,non-extreme,0.04783,0.04644,0.0479,0.57333,0.33736,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.15772,0
+TR-00716,non-extreme,0.04783,0.04644,0.0479,0.50667,0.37429,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14618,0
+TR-00717,non-extreme,0.04861,0.04644,0.04872,0.64,0.23295,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.19703,0
+TR-00718,non-extreme,0.04861,0.04644,0.04872,0.70667,0.15128,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24907,0
+TR-00720,non-extreme,0.04783,0.04644,0.0479,0.52,0.35298,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15248,0
+TR-00723,non-extreme,0.0382,0.03689,0.03825,0.36,0.56534,on-time,0.9618,0.56534,"{late, on-time}",unsure: standard monitoring,0.10613,0
+TR-00743,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53835,on-time,0.9618,0.53835,"{late, on-time}",unsure: standard monitoring,0.11113,0
+TR-00744,extreme,0.0382,0.03689,0.03825,0.0042,0.89157,on-time,0.9618,0.89157,{on-time},no alert,0.09871,0
+TR-00746,non-extreme,0.04861,0.04644,0.04872,0.64,0.23935,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.19468,0
+TR-00748,extreme,0.61111,0.59091,0.64286,0.07143,0.19277,late,0.61111,0.19277,{on-time},no alert,0.77509,1
+TR-00755,non-extreme,0.04861,0.04644,0.04872,0.6,0.25497,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18936,0
+TR-00758,non-extreme,0.04783,0.04644,0.0479,0.54667,0.34091,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15621,0
+TR-00763,extreme,0.90551,0.89831,0.97452,0.34454,0.06024,late,0.90551,0.34454,{late},alert,0.94356,1
+TR-00767,non-extreme,0.04861,0.04644,0.04872,0.8,0.05114,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.42199,0
+TR-00770,non-extreme,0.0382,0.03689,0.03825,0.30667,0.70099,on-time,0.9618,0.70099,"{late, on-time}",unsure: standard monitoring,0.08299,0
+TR-00773,non-extreme,0.04861,0.04644,0.04872,0.76,0.09872,on-time,0.95139,0.76,{late},unsure: standard monitoring,0.31616,0
+TR-00779,non-extreme,0.0382,0.03689,0.03825,0.36,0.60085,on-time,0.9618,0.60085,"{late, on-time}",unsure: standard monitoring,0.09948,0
+TR-00783,extreme,0.9512,0.95,0.97452,0.42017,0.06024,late,0.9512,0.42017,{late},alert,0.9483,1
+TR-00786,non-extreme,0.04861,0.04644,0.04872,0.76,0.09233,on-time,0.95139,0.76,{late},unsure: standard monitoring,0.32625,0
+TR-00796,non-extreme,0.04783,0.04644,0.0479,0.57333,0.27841,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17744,0
+TR-00797,non-extreme,0.04861,0.04644,0.04872,0.64,0.2223,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.20235,0
+TR-00799,non-extreme,0.04783,0.04644,0.0479,0.57333,0.31108,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16598,0
+TR-00801,non-extreme,0.0382,0.03689,0.03825,0.38667,0.48153,on-time,0.9618,0.48153,"{late, on-time}",unsure: standard monitoring,0.12206,0
+TR-00806,extreme,0.96657,0.96629,0.97452,0.68908,0.04819,late,0.96657,0.68908,{late},alert,0.96701,1
+TR-00811,extreme,0.96657,0.96629,0.97452,0.53782,0.06024,late,0.96657,0.53782,{late},alert,0.95571,1
+TR-00821,non-extreme,0.0382,0.03689,0.03825,0.18667,0.8473,on-time,0.9618,0.8473,"{late, on-time}",unsure: standard monitoring,0.05707,1
+TR-00825,non-extreme,0.04861,0.04644,0.04872,0.73333,0.11932,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.27884,0
+TR-00828,non-extreme,0.0382,0.03689,0.03825,0.36,0.55398,on-time,0.9618,0.55398,"{late, on-time}",unsure: standard monitoring,0.1079,0
+TR-00829,non-extreme,0.04692,0.03689,0.04741,0.38667,0.46804,on-time,0.95308,0.46804,"{late, on-time}",unsure: standard monitoring,0.1243,0
+TR-00830,extreme,0.96693,0.96667,0.97452,0.71429,0.03614,late,0.96693,0.71429,{late},alert,0.96903,1
+TR-00831,non-extreme,0.04783,0.04644,0.0479,0.48,0.3892,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.14215,0
+TR-00833,non-extreme,0.0382,0.03689,0.03825,0.36,0.58381,on-time,0.9618,0.58381,"{late, on-time}",unsure: standard monitoring,0.10223,0
+TR-00845,non-extreme,0.04783,0.04644,0.0479,0.57333,0.31463,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16495,0
+TR-00848,non-extreme,0.0382,0.03689,0.03825,0.2,0.81676,on-time,0.9618,0.81676,"{late, on-time}",unsure: standard monitoring,0.06293,0
+TR-00853,extreme,0.04861,0.04644,0.04872,0.0084,0.54217,on-time,0.95139,0.54217,{on-time},no alert,0.29126,0
+TR-00856,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36151,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14992,0
+TR-00862,non-extreme,0.5,0.46667,0.53333,0.86667,0.00639,late,0.5,0.86667,{late},alert,0.68162,0
+TR-00867,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53622,on-time,0.9618,0.53622,"{late, on-time}",unsure: standard monitoring,0.11165,0
+TR-00868,extreme,0.96835,0.96815,0.97452,0.87395,0.0241,late,0.96835,0.87395,{late},alert,0.98056,1
+TR-00869,extreme,0.6756,0.60714,0.81818,0.10084,0.14458,late,0.6756,0.14458,"{late, on-time}",unsure: standard monitoring,0.82592,1
+TR-00873,non-extreme,0.04861,0.04644,0.04872,0.72,0.1321,on-time,0.95139,0.72,"{late, on-time}",unsure: standard monitoring,0.26509,0
+TR-00879,non-extreme,0.0382,0.03689,0.03825,0.32,0.6456,on-time,0.9618,0.6456,"{late, on-time}",unsure: standard monitoring,0.09147,0
+TR-00884,extreme,0.96657,0.96629,0.97452,0.53782,0.06024,late,0.96657,0.53782,{late},alert,0.9557,1
+TR-00890,non-extreme,0.04783,0.04644,0.0479,0.50667,0.37429,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14626,0
+TR-00891,extreme,0.95341,0.95238,0.97452,0.42437,0.06024,late,0.95341,0.42437,{late},alert,0.94839,1
+TR-00895,extreme,0.04861,0.04644,0.04872,0.0084,0.49398,on-time,0.95139,0.49398,{on-time},no alert,0.3506,0
+TR-00898,non-extreme,0.04861,0.04644,0.04872,0.64,0.2152,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.2057,0
+TR-00905,non-extreme,0.04629,0.03689,0.04674,0.38667,0.47514,on-time,0.95371,0.47514,"{late, on-time}",unsure: standard monitoring,0.12334,0
+TR-00906,non-extreme,0.04629,0.03689,0.04674,0.38667,0.47514,on-time,0.95371,0.47514,"{late, on-time}",unsure: standard monitoring,0.12334,0
+TR-00913,extreme,0.96657,0.96629,0.97452,0.53361,0.06024,late,0.96657,0.53361,{late},alert,0.95566,1
+TR-00915,non-extreme,0.04861,0.04644,0.04872,0.72,0.13565,on-time,0.95139,0.72,"{late, on-time}",unsure: standard monitoring,0.25973,0
+TR-00917,non-extreme,0.0382,0.03689,0.03825,0.28,0.75639,on-time,0.9618,0.75639,"{late, on-time}",unsure: standard monitoring,0.07381,0
+TR-00918,extreme,0.96465,0.96429,0.97452,0.45378,0.06024,late,0.96465,0.45378,{late},alert,0.9503,1
+TR-00931,extreme,0.61111,0.59091,0.64286,0.06303,0.19277,late,0.61111,0.19277,{on-time},no alert,0.76475,1
+TR-00942,non-extreme,0.0382,0.03689,0.03825,0.21333,0.81534,on-time,0.9618,0.81534,"{late, on-time}",unsure: standard monitoring,0.06334,0
+TR-00943,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42827,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13196,1
+TR-00945,non-extreme,0.04861,0.04644,0.04872,0.66667,0.18537,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22482,0
+TR-00951,extreme,0.8913,0.88889,0.91111,0.20588,0.10843,late,0.8913,0.20588,"{late, on-time}",unsure: standard monitoring,0.91995,1
+TR-00953,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42614,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.1326,1
+TR-00954,non-extreme,0.0382,0.03689,0.03825,0.13333,0.86932,on-time,0.9618,0.86932,"{late, on-time}",unsure: standard monitoring,0.05084,0
+TR-00962,non-extreme,0.04861,0.04644,0.04872,0.74667,0.11577,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.28918,0
+TR-00964,extreme,0.96835,0.96815,0.97452,0.86134,0.0241,late,0.96835,0.86134,{late},alert,0.97916,1
+TR-00966,extreme,0.96693,0.96667,0.97452,0.73109,0.03614,late,0.96693,0.73109,{late},alert,0.97071,1
+TR-00967,non-extreme,0.0382,0.03689,0.03825,0.22667,0.79403,on-time,0.9618,0.79403,"{late, on-time}",unsure: standard monitoring,0.06725,0
+TR-00974,non-extreme,0.0382,0.03689,0.03825,0.25333,0.76989,on-time,0.9618,0.76989,"{late, on-time}",unsure: standard monitoring,0.07126,0
+TR-00977,extreme,0.61111,0.59091,0.64286,0.05882,0.20482,late,0.61111,0.20482,{on-time},no alert,0.75215,0
+TR-00983,non-extreme,0.04861,0.04644,0.04872,0.66667,0.18111,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22616,0
+TR-00991,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38423,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14358,0
+TR-00998,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12145,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.27585,0
+TR-01002,non-extreme,0.04861,0.04644,0.04872,0.74667,0.10511,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.30639,0
+TR-01004,extreme,0.96693,0.96667,0.97452,0.72689,0.03614,late,0.96693,0.72689,{late},alert,0.97061,1
+TR-01011,non-extreme,0.04783,0.04644,0.0479,0.48,0.38991,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.14139,0
+TR-01013,extreme,0.62921,0.60714,0.66667,0.09664,0.15663,late,0.62921,0.15663,{on-time},no alert,0.81608,1
+TR-01015,non-extreme,0.04861,0.04644,0.04872,0.69333,0.16051,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.24214,0
+TR-01016,non-extreme,0.04783,0.04644,0.0479,0.44,0.4375,on-time,0.95217,0.44,"{late, on-time}",unsure: standard monitoring,0.12953,0
+TR-01021,non-extreme,0.04861,0.04644,0.04872,0.6,0.26705,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18206,0
+TR-01024,extreme,0.96835,0.96815,0.97452,0.86975,0.0241,late,0.96835,0.86975,{late},alert,0.97994,1
+TR-01027,non-extreme,0.04861,0.04644,0.04872,0.69333,0.17259,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.23468,0
+TR-01028,extreme,0.96693,0.96667,0.97452,0.81933,0.03614,late,0.96693,0.81933,{late},alert,0.97543,1
+TR-01029,non-extreme,0.0382,0.03689,0.03825,0.32,0.65625,on-time,0.9618,0.65625,"{late, on-time}",unsure: standard monitoring,0.08993,0
+TR-01031,non-extreme,0.0382,0.03689,0.03825,0.29333,0.71662,on-time,0.9618,0.71662,"{late, on-time}",unsure: standard monitoring,0.08027,0
+TR-01035,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38068,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14416,0
+TR-01048,non-extreme,0.0382,0.03689,0.03825,0.32,0.63565,on-time,0.9618,0.63565,"{late, on-time}",unsure: standard monitoring,0.09301,0
+TR-01049,extreme,0.93597,0.93333,0.97452,0.39916,0.06024,late,0.93597,0.39916,{late},alert,0.94702,1
+TR-01053,non-extreme,0.04861,0.04644,0.04872,0.69333,0.15625,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.24397,0
+TR-01057,non-extreme,0.04861,0.04644,0.04872,0.70667,0.14276,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25447,0
+TR-01058,non-extreme,0.04861,0.04644,0.04872,0.70667,0.14418,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25109,0
+TR-01059,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49929,on-time,0.9618,0.49929,"{late, on-time}",unsure: standard monitoring,0.11917,0
+TR-01060,non-extreme,0.04861,0.04644,0.04872,0.6,0.26847,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18097,0
+TR-01071,non-extreme,0.0382,0.03689,0.03825,0.2,0.81747,on-time,0.9618,0.81747,"{late, on-time}",unsure: standard monitoring,0.06276,0
+TR-01075,extreme,0.0382,0.03689,0.03825,0.0042,0.96386,on-time,0.9618,0.96386,{on-time},no alert,0.07483,0
+TR-01083,non-extreme,0.0382,0.03689,0.03825,0.26667,0.76065,on-time,0.9618,0.76065,"{late, on-time}",unsure: standard monitoring,0.07303,0
+TR-01085,extreme,0.90551,0.89831,0.97452,0.34454,0.06024,late,0.90551,0.34454,{late},alert,0.94388,1
+TR-01088,extreme,0.90694,0.9,0.97452,0.34874,0.06024,late,0.90694,0.34874,{late},alert,0.94406,1
+TR-01097,non-extreme,0.0382,0.03689,0.03825,0.24,0.77699,on-time,0.9618,0.77699,"{late, on-time}",unsure: standard monitoring,0.06957,0
+TR-01099,extreme,0.96657,0.96629,0.97452,0.69748,0.04819,late,0.96657,0.69748,{late},alert,0.96774,1
+TR-01102,extreme,0.3,0.22222,0.33333,0.02941,0.27711,on-time,0.7,0.27711,{on-time},no alert,0.62275,1
+TR-01103,extreme,0.96657,0.96629,0.97452,0.46639,0.06024,late,0.96657,0.46639,{late},alert,0.95132,1
+TR-01104,non-extreme,0.04783,0.04644,0.0479,0.57333,0.33878,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.15752,0
+TR-01105,non-extreme,0.04861,0.04644,0.04872,0.8,0.04901,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.42862,0
+TR-01107,non-extreme,0.0382,0.03689,0.03825,0.32,0.66832,on-time,0.9618,0.66832,"{late, on-time}",unsure: standard monitoring,0.08876,0
+TR-01108,non-extreme,0.0382,0.03689,0.03825,0.38667,0.51207,on-time,0.9618,0.51207,"{late, on-time}",unsure: standard monitoring,0.11617,0
+TR-01109,non-extreme,0.0382,0.03689,0.03825,0.22667,0.79901,on-time,0.9618,0.79901,"{late, on-time}",unsure: standard monitoring,0.0663,0
+TR-01112,non-extreme,0.0382,0.03689,0.03825,0.38667,0.4858,on-time,0.9618,0.4858,"{late, on-time}",unsure: standard monitoring,0.1207,0
+TR-01118,non-extreme,0.04861,0.04644,0.04872,0.8,0.04545,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.43561,0
+TR-01122,non-extreme,0.04783,0.04644,0.0479,0.46667,0.43253,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.1309,0
+TR-01140,extreme,0.87234,0.86667,0.91111,0.15966,0.12048,late,0.87234,0.15966,"{late, on-time}",unsure: standard monitoring,0.89969,1
+TR-01143,extreme,0.96693,0.96667,0.97452,0.7479,0.03614,late,0.96693,0.7479,{late},alert,0.97167,1
+TR-01152,non-extreme,0.04783,0.04644,0.0479,0.57333,0.27912,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17674,0
+TR-01158,extreme,0.87234,0.86667,0.91111,0.15546,0.12048,late,0.87234,0.15546,"{late, on-time}",unsure: standard monitoring,0.89496,1
+TR-01160,non-extreme,0.04861,0.04644,0.04872,0.64,0.21875,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.20424,0
+TR-01161,extreme,0.96771,0.96748,0.97452,0.84034,0.0241,late,0.96771,0.84034,{late},alert,0.97787,1
+TR-01162,non-extreme,0.04783,0.04644,0.0479,0.48,0.3892,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.14169,0
+TR-01164,non-extreme,0.04861,0.04644,0.04872,0.70667,0.15483,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24609,0
+TR-01170,non-extreme,0.04783,0.04644,0.0479,0.48,0.40412,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13687,0
+TR-01174,non-extreme,0.04783,0.04644,0.0479,0.57333,0.28054,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17651,0
+TR-01179,non-extreme,0.10436,0.04644,0.11111,0.8,0.02912,on-time,0.89564,0.8,{late},unsure: standard monitoring,0.51601,0
+TR-01181,non-extreme,0.04861,0.04644,0.04872,0.62667,0.24361,on-time,0.95139,0.62667,"{late, on-time}",unsure: standard monitoring,0.19348,0
+TR-01186,extreme,0.96657,0.96629,0.97452,0.67647,0.04819,late,0.96657,0.67647,{late},alert,0.96596,1
+TR-01191,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32457,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.1606,0
+TR-01199,non-extreme,0.04783,0.04644,0.0479,0.48,0.41122,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13569,0
+TR-01200,non-extreme,0.0382,0.03689,0.03825,0.36,0.57173,on-time,0.9618,0.57173,"{late, on-time}",unsure: standard monitoring,0.1054,0
+TR-01203,non-extreme,0.04783,0.04644,0.0479,0.52,0.34375,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15423,0
+TR-01207,non-extreme,0.04861,0.04644,0.04872,0.58667,0.26847,on-time,0.95139,0.58667,"{late, on-time}",unsure: standard monitoring,0.18071,1
+TR-01208,extreme,0.56,0.5,0.63636,0.04622,0.21687,late,0.56,0.21687,{on-time},no alert,0.71813,1
+TR-01209,non-extreme,0.04783,0.04644,0.0479,0.44,0.44886,on-time,0.95217,0.44886,"{late, on-time}",unsure: standard monitoring,0.12794,0
+TR-01215,extreme,0.93171,0.92857,0.97452,0.39496,0.06024,late,0.93171,0.39496,{late},alert,0.94697,1
+TR-01226,non-extreme,0.04783,0.04644,0.0479,0.52,0.34375,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15436,1
+TR-01227,non-extreme,0.0382,0.03689,0.03825,0.36,0.55398,on-time,0.9618,0.55398,"{late, on-time}",unsure: standard monitoring,0.10778,0
+TR-01230,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42116,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13347,0
+TR-01231,non-extreme,0.0382,0.03689,0.03825,0.25333,0.76491,on-time,0.9618,0.76491,"{late, on-time}",unsure: standard monitoring,0.07198,0
+TR-01232,non-extreme,0.04783,0.04644,0.0479,0.57333,0.27912,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17672,0
+TR-01235,non-extreme,0.04861,0.04644,0.04872,0.65333,0.20312,on-time,0.95139,0.65333,"{late, on-time}",unsure: standard monitoring,0.21802,0
+TR-01240,non-extreme,0.04783,0.04644,0.0479,0.52,0.35511,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15163,0
+TR-01241,non-extreme,0.04861,0.04644,0.04872,0.66667,0.19318,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22217,0
+TR-01246,non-extreme,0.0382,0.03689,0.03825,0.29333,0.73864,on-time,0.9618,0.73864,"{late, on-time}",unsure: standard monitoring,0.07696,0
+TR-01248,non-extreme,0.04861,0.04644,0.04872,0.74667,0.10298,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.30939,0
+TR-01251,non-extreme,0.04861,0.04644,0.04872,0.65333,0.20241,on-time,0.95139,0.65333,"{late, on-time}",unsure: standard monitoring,0.21849,0
+TR-01252,non-extreme,0.0382,0.03689,0.03825,0.25333,0.76847,on-time,0.9618,0.76847,"{late, on-time}",unsure: standard monitoring,0.07168,0
+TR-01253,non-extreme,0.0382,0.03689,0.03825,0.36,0.55469,on-time,0.9618,0.55469,"{late, on-time}",unsure: standard monitoring,0.10768,0
+TR-01254,extreme,0.96657,0.96629,0.97452,0.4916,0.06024,late,0.96657,0.4916,{late},alert,0.95253,1
+TR-01258,non-extreme,0.0382,0.03689,0.03825,0.25333,0.76705,on-time,0.9618,0.76705,"{late, on-time}",unsure: standard monitoring,0.07179,0
+TR-01261,non-extreme,0.0382,0.03689,0.03825,0.36,0.56179,on-time,0.9618,0.56179,"{late, on-time}",unsure: standard monitoring,0.1065,0
+TR-01274,non-extreme,0.0382,0.03689,0.03825,0.32,0.68608,on-time,0.9618,0.68608,"{late, on-time}",unsure: standard monitoring,0.08547,0
+TR-01289,non-extreme,0.0382,0.03689,0.03825,0.2,0.82031,on-time,0.9618,0.82031,"{late, on-time}",unsure: standard monitoring,0.06225,0
+TR-01292,non-extreme,0.04861,0.04644,0.04872,0.69333,0.17543,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.23261,0
+TR-01296,extreme,0.8913,0.88889,0.91111,0.20588,0.10843,late,0.8913,0.20588,"{late, on-time}",unsure: standard monitoring,0.91971,1
+TR-01298,non-extreme,0.0382,0.03689,0.03825,0.21333,0.81321,on-time,0.9618,0.81321,"{late, on-time}",unsure: standard monitoring,0.06387,0
+TR-01301,non-extreme,0.04861,0.04644,0.04872,0.69333,0.16122,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.24172,0
+TR-01303,non-extreme,0.0382,0.03689,0.03825,0.38667,0.48153,on-time,0.9618,0.48153,"{late, on-time}",unsure: standard monitoring,0.122,0
+TR-01306,non-extreme,0.04783,0.04644,0.0479,0.57333,0.30114,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16873,0
+TR-01307,non-extreme,0.04724,0.03689,0.04776,0.38667,0.46449,on-time,0.95276,0.46449,"{late, on-time}",unsure: standard monitoring,0.12519,0
+TR-01328,extreme,0.04783,0.04644,0.0479,0.0042,0.68675,on-time,0.95217,0.68675,{on-time},no alert,0.17666,0
+TR-01338,non-extreme,0.04783,0.04644,0.0479,0.48,0.4027,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13715,0
+TR-01339,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36009,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.15039,0
+TR-01342,non-extreme,0.04861,0.04644,0.04872,0.72,0.13565,on-time,0.95139,0.72,"{late, on-time}",unsure: standard monitoring,0.26083,0
+TR-01347,non-extreme,0.0382,0.03689,0.03825,0.36,0.55895,on-time,0.9618,0.55895,"{late, on-time}",unsure: standard monitoring,0.10669,0
+TR-01349,extreme,0.96657,0.96629,0.97452,0.52101,0.06024,late,0.96657,0.52101,{late},alert,0.95386,1
+TR-01350,non-extreme,0.04861,0.04644,0.04872,0.70667,0.14773,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24949,0
+TR-01360,non-extreme,0.04783,0.04644,0.0479,0.52,0.35298,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15256,0
+TR-01361,non-extreme,0.0382,0.03689,0.03825,0.32,0.6456,on-time,0.9618,0.6456,"{late, on-time}",unsure: standard monitoring,0.0914,0
+TR-01364,non-extreme,0.04861,0.04644,0.04872,0.69333,0.15625,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.24546,0
+TR-01375,non-extreme,0.04783,0.04644,0.0479,0.48,0.39702,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13928,0
+TR-01378,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36151,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.15009,0
+TR-01379,extreme,0.82,0.8,0.91111,0.14286,0.12048,late,0.82,0.14286,"{late, on-time}",unsure: standard monitoring,0.87885,1
+TR-01382,non-extreme,0.04861,0.04644,0.04872,0.70667,0.15199,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24838,0
+TR-01383,non-extreme,0.0382,0.03689,0.03825,0.13333,0.87571,on-time,0.9618,0.87571,"{late, on-time}",unsure: standard monitoring,0.04955,0
+TR-01385,non-extreme,0.0382,0.03689,0.03825,0.2,0.84517,on-time,0.9618,0.84517,"{late, on-time}",unsure: standard monitoring,0.05762,0
+TR-01389,non-extreme,0.04861,0.04644,0.04872,0.73333,0.11932,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.27887,0
+TR-01390,non-extreme,0.04861,0.04644,0.04872,0.65333,0.20526,on-time,0.95139,0.65333,"{late, on-time}",unsure: standard monitoring,0.21507,0
+TR-01398,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42827,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13196,0
+TR-01399,extreme,0.96719,0.96694,0.97452,0.83193,0.0241,late,0.96719,0.83193,{late},alert,0.97765,1
+TR-01404,non-extreme,0.0382,0.03689,0.03825,0.29333,0.7358,on-time,0.9618,0.7358,"{late, on-time}",unsure: standard monitoring,0.07747,0
+TR-01407,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38281,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14382,0
+TR-01412,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38778,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14281,0
+TR-01414,non-extreme,0.04861,0.04644,0.04872,0.64,0.24006,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.19436,0
+TR-01426,extreme,0.5,0.46667,0.53333,0.03361,0.24096,late,0.5,0.24096,{on-time},no alert,0.67397,1
+TR-01428,non-extreme,0.04783,0.04644,0.0479,0.50667,0.37074,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14719,0
+TR-01430,non-extreme,0.0382,0.03689,0.03825,0.30667,0.69602,on-time,0.9618,0.69602,"{late, on-time}",unsure: standard monitoring,0.08349,0
+TR-01433,non-extreme,0.04783,0.04644,0.0479,0.54667,0.3402,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15654,0
+TR-01444,non-extreme,0.04783,0.04644,0.0479,0.57333,0.29474,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17001,0
+TR-01467,extreme,0.96657,0.96629,0.97452,0.4958,0.06024,late,0.96657,0.4958,{late},alert,0.95292,1
+TR-01472,non-extreme,0.04861,0.04644,0.04872,0.74667,0.1179,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.28261,0
+TR-01475,non-extreme,0.04783,0.04644,0.0479,0.48,0.41122,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13551,0
+TR-01490,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32955,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.15972,0
+TR-01492,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42259,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13325,0
+TR-01493,non-extreme,0.04861,0.04644,0.04872,0.6,0.26278,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18541,0
+TR-01494,non-extreme,0.16667,0.13793,0.17241,0.8,0.02131,on-time,0.83333,0.8,{late},unsure: standard monitoring,0.57499,0
+TR-01496,non-extreme,0.04861,0.04644,0.04872,0.76,0.09304,on-time,0.95139,0.76,{late},unsure: standard monitoring,0.32351,0
+TR-01499,non-extreme,0.04861,0.04644,0.04872,0.74667,0.10866,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.2997,0
+TR-01503,extreme,0.94607,0.94444,0.97452,0.41176,0.06024,late,0.94607,0.41176,{late},alert,0.94793,1
+TR-01510,non-extreme,0.0382,0.03689,0.03825,0.32,0.67898,on-time,0.9618,0.67898,"{late, on-time}",unsure: standard monitoring,0.08695,0
+TR-01511,non-extreme,0.5,0.46667,0.53333,0.88,0.00639,late,0.5,0.88,{late},alert,0.68806,0
+TR-01514,non-extreme,0.0382,0.03689,0.03825,0.16,0.85511,on-time,0.9618,0.85511,"{late, on-time}",unsure: standard monitoring,0.05525,0
+TR-01523,extreme,0.86446,0.85714,0.91111,0.15126,0.12048,late,0.86446,0.15126,"{late, on-time}",unsure: standard monitoring,0.88765,1
+TR-01526,non-extreme,0.0382,0.03689,0.03825,0.33333,0.61861,on-time,0.9618,0.61861,"{late, on-time}",unsure: standard monitoring,0.09599,0
+TR-01527,non-extreme,0.04814,0.04644,0.04822,0.57333,0.27131,on-time,0.95186,0.57333,"{late, on-time}",unsure: standard monitoring,0.17991,0
+TR-01531,extreme,0.96657,0.96629,0.97452,0.67227,0.04819,late,0.96657,0.67227,{late},alert,0.96584,1
+TR-01537,non-extreme,0.04783,0.04644,0.0479,0.57333,0.31605,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16457,0
+TR-01540,non-extreme,0.56,0.5,0.63636,0.88,0.00426,late,0.56,0.88,{late},alert,0.73902,0
+TR-01541,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42045,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13355,0
+TR-01543,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12926,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.26863,0
+TR-01544,non-extreme,0.0382,0.03689,0.03825,0.32,0.6456,on-time,0.9618,0.6456,"{late, on-time}",unsure: standard monitoring,0.09111,0
+TR-01547,non-extreme,0.0382,0.03689,0.03825,0.32,0.6456,on-time,0.9618,0.6456,"{late, on-time}",unsure: standard monitoring,0.09156,0
+TR-01548,non-extreme,0.0382,0.03689,0.03825,0.22667,0.79759,on-time,0.9618,0.79759,"{late, on-time}",unsure: standard monitoring,0.06665,0
+TR-01551,non-extreme,0.04861,0.04644,0.04872,0.66667,0.18892,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22344,0
+TR-01557,non-extreme,0.0382,0.03689,0.03825,0.36,0.55398,on-time,0.9618,0.55398,"{late, on-time}",unsure: standard monitoring,0.10783,0
+TR-01560,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12926,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.26835,0
+TR-01571,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53054,on-time,0.9618,0.53054,"{late, on-time}",unsure: standard monitoring,0.11305,0
+TR-01578,non-extreme,0.04861,0.04644,0.04872,0.8,0.04901,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.43188,0
+TR-01590,non-extreme,0.04861,0.04644,0.04872,0.65333,0.20526,on-time,0.95139,0.65333,"{late, on-time}",unsure: standard monitoring,0.21517,0
+TR-01592,extreme,0.04861,0.04644,0.04872,0.0042,0.56627,on-time,0.95139,0.56627,{on-time},no alert,0.26926,0
+TR-01595,non-extreme,0.04861,0.04644,0.04872,0.6,0.25071,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.19081,0
+TR-01604,non-extreme,0.0382,0.03689,0.03825,0.36,0.59517,on-time,0.9618,0.59517,"{late, on-time}",unsure: standard monitoring,0.10061,0
+TR-01605,non-extreme,0.04861,0.04644,0.04872,0.76,0.09801,on-time,0.95139,0.76,{late},unsure: standard monitoring,0.3167,0
+TR-01609,extreme,0.87234,0.86667,0.91111,0.17227,0.12048,late,0.87234,0.17227,"{late, on-time}",unsure: standard monitoring,0.90662,1
+TR-01614,non-extreme,0.04861,0.04644,0.04872,0.77333,0.07457,on-time,0.95139,0.77333,{late},unsure: standard monitoring,0.35052,0
+TR-01616,non-extreme,0.04861,0.04644,0.04872,0.78667,0.0625,on-time,0.95139,0.78667,{late},unsure: standard monitoring,0.38575,0
+TR-01621,non-extreme,0.04861,0.04644,0.04872,0.6,0.25213,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.19001,0
+TR-01623,non-extreme,0.0382,0.03689,0.03825,0.14667,0.86364,on-time,0.9618,0.86364,"{late, on-time}",unsure: standard monitoring,0.05231,0
+TR-01627,non-extreme,0.0382,0.03689,0.03825,0.2,0.82599,on-time,0.9618,0.82599,"{late, on-time}",unsure: standard monitoring,0.06079,0
+TR-01628,non-extreme,0.04783,0.04644,0.0479,0.57333,0.29759,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.16922,0
+TR-01631,extreme,0.96657,0.96629,0.97452,0.65966,0.04819,late,0.96657,0.65966,{late},alert,0.9648,1
+TR-01632,non-extreme,0.0382,0.03689,0.03825,0.34667,0.61719,on-time,0.9618,0.61719,"{late, on-time}",unsure: standard monitoring,0.0965,0
+TR-01633,non-extreme,0.04783,0.04644,0.0479,0.48,0.4027,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13744,1
+TR-01641,non-extreme,0.04861,0.04644,0.04872,0.66667,0.19318,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22195,0
+TR-01649,non-extreme,0.04783,0.04644,0.0479,0.50667,0.37003,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14765,0
+TR-01651,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53764,on-time,0.9618,0.53764,"{late, on-time}",unsure: standard monitoring,0.11118,0
+TR-01663,non-extreme,0.0382,0.03689,0.03825,0.29333,0.71946,on-time,0.9618,0.71946,"{late, on-time}",unsure: standard monitoring,0.07982,0
+TR-01675,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32955,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.15969,0
+TR-01682,non-extreme,0.04861,0.04644,0.04872,0.69333,0.16477,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.24016,0
+TR-01701,extreme,0.96657,0.96629,0.97452,0.65966,0.04819,late,0.96657,0.65966,{late},alert,0.9649,1
+TR-01703,non-extreme,0.04783,0.04644,0.0479,0.44,0.44247,on-time,0.95217,0.44247,"{late, on-time}",unsure: standard monitoring,0.12864,0
+TR-01705,non-extreme,0.0382,0.03689,0.03825,0.32,0.66051,on-time,0.9618,0.66051,"{late, on-time}",unsure: standard monitoring,0.08963,0
+TR-01708,non-extreme,0.0382,0.03689,0.03825,0.36,0.54901,on-time,0.9618,0.54901,"{late, on-time}",unsure: standard monitoring,0.10877,0
+TR-01711,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49574,on-time,0.9618,0.49574,"{late, on-time}",unsure: standard monitoring,0.11964,0
+TR-01717,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38565,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14322,0
+TR-01719,non-extreme,0.04783,0.04644,0.0479,0.48,0.39986,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13818,0
+TR-01720,non-extreme,0.0382,0.03689,0.03825,0.32,0.63352,on-time,0.9618,0.63352,"{late, on-time}",unsure: standard monitoring,0.09321,0
+TR-01721,non-extreme,0.04783,0.04644,0.0479,0.57333,0.31463,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.1651,0
+TR-01731,non-extreme,0.04783,0.04644,0.0479,0.48,0.3892,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.1417,0
+TR-01737,non-extreme,0.04861,0.04644,0.04872,0.77333,0.08097,on-time,0.95139,0.77333,{late},unsure: standard monitoring,0.33929,0
+TR-01740,non-extreme,0.04861,0.04644,0.04872,0.62667,0.24503,on-time,0.95139,0.62667,"{late, on-time}",unsure: standard monitoring,0.1932,0
+TR-01745,non-extreme,0.04616,0.03689,0.04661,0.38667,0.47656,on-time,0.95384,0.47656,"{late, on-time}",unsure: standard monitoring,0.12308,0
+TR-01748,non-extreme,0.04861,0.04644,0.04872,0.70667,0.1456,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25016,0
+TR-01751,non-extreme,0.0382,0.03689,0.03825,0.36,0.54972,on-time,0.9618,0.54972,"{late, on-time}",unsure: standard monitoring,0.10848,0
+TR-01754,non-extreme,0.0382,0.03689,0.03825,0.2,0.82457,on-time,0.9618,0.82457,"{late, on-time}",unsure: standard monitoring,0.06104,0
+TR-01755,non-extreme,0.0382,0.03689,0.03825,0.29333,0.72017,on-time,0.9618,0.72017,"{late, on-time}",unsure: standard monitoring,0.07976,0
+TR-01756,non-extreme,0.0382,0.03689,0.03825,0.24,0.77415,on-time,0.9618,0.77415,"{late, on-time}",unsure: standard monitoring,0.0702,1
+TR-01760,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36435,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14917,0
+TR-01764,non-extreme,0.0382,0.03689,0.03825,0.32,0.63565,on-time,0.9618,0.63565,"{late, on-time}",unsure: standard monitoring,0.0929,0
+TR-01766,non-extreme,0.0382,0.03689,0.03825,0.29333,0.72798,on-time,0.9618,0.72798,"{late, on-time}",unsure: standard monitoring,0.07861,0
+TR-01770,extreme,0.04861,0.04644,0.04872,0.0084,0.53012,on-time,0.95139,0.53012,{on-time},no alert,0.29379,0
+TR-01771,non-extreme,0.0382,0.03689,0.03825,0.32,0.66832,on-time,0.9618,0.66832,"{late, on-time}",unsure: standard monitoring,0.08874,0
+TR-01775,non-extreme,0.0382,0.03689,0.03825,0.38667,0.50284,on-time,0.9618,0.50284,"{late, on-time}",unsure: standard monitoring,0.11844,0
+TR-01779,non-extreme,0.0382,0.03689,0.03825,0.22667,0.78906,on-time,0.9618,0.78906,"{late, on-time}",unsure: standard monitoring,0.06803,0
+TR-01783,non-extreme,0.04783,0.04644,0.0479,0.50667,0.35724,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.1509,0
+TR-01786,non-extreme,0.0382,0.03689,0.03825,0.38667,0.5,on-time,0.9618,0.5,"{late, on-time}",unsure: standard monitoring,0.11909,0
+TR-01788,non-extreme,0.0382,0.03689,0.03825,0.32,0.62784,on-time,0.9618,0.62784,"{late, on-time}",unsure: standard monitoring,0.0943,0
+TR-01797,extreme,0.94607,0.94444,0.97452,0.41176,0.06024,late,0.94607,0.41176,{late},alert,0.94782,1
+TR-01802,non-extreme,0.04861,0.04644,0.04872,0.64,0.22159,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.20273,0
+TR-01803,non-extreme,0.0382,0.03689,0.03825,0.32,0.67685,on-time,0.9618,0.67685,"{late, on-time}",unsure: standard monitoring,0.08733,0
+TR-01806,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12216,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.27433,1
+TR-01808,non-extreme,0.04861,0.04644,0.04872,0.64,0.2152,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.20618,0
+TR-01810,non-extreme,0.04783,0.04644,0.0479,0.48,0.39062,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.14072,0
+TR-01811,non-extreme,0.0382,0.03689,0.03825,0.32,0.68963,on-time,0.9618,0.68963,"{late, on-time}",unsure: standard monitoring,0.08456,0
+TR-01818,non-extreme,0.0382,0.03689,0.03825,0.36,0.57173,on-time,0.9618,0.57173,"{late, on-time}",unsure: standard monitoring,0.10539,0
+TR-01819,extreme,0.96657,0.96629,0.97452,0.60924,0.06024,late,0.96657,0.60924,{late},alert,0.96292,1
+TR-01822,non-extreme,0.04861,0.04644,0.04872,0.6,0.26349,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18433,0
+TR-01824,non-extreme,0.04861,0.04644,0.04872,0.6,0.25923,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18797,0
+TR-01826,extreme,0.04861,0.04644,0.04872,0.0084,0.49398,on-time,0.95139,0.49398,{on-time},no alert,0.33151,0
+TR-01837,extreme,0.04861,0.04644,0.04872,0.0084,0.42169,on-time,0.95139,0.42169,{on-time},no alert,0.46524,0
+TR-01843,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49574,on-time,0.9618,0.49574,"{late, on-time}",unsure: standard monitoring,0.11965,0
+TR-01845,extreme,0.96657,0.96629,0.97452,0.68908,0.04819,late,0.96657,0.68908,{late},alert,0.96665,1
+TR-01849,non-extreme,0.04783,0.04644,0.0479,0.57333,0.29048,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17268,0
+TR-01851,non-extreme,0.04783,0.04644,0.0479,0.48,0.39631,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13933,0
+TR-01853,non-extreme,0.04861,0.04644,0.04872,0.73333,0.12926,on-time,0.95139,0.73333,"{late, on-time}",unsure: standard monitoring,0.26906,0
+TR-01858,non-extreme,0.0382,0.03689,0.03825,0.37333,0.54261,on-time,0.9618,0.54261,"{late, on-time}",unsure: standard monitoring,0.10959,0
+TR-01863,non-extreme,0.04861,0.04644,0.04872,0.72,0.1321,on-time,0.95139,0.72,"{late, on-time}",unsure: standard monitoring,0.26496,0
+TR-01864,non-extreme,0.0382,0.03689,0.03825,0.36,0.55895,on-time,0.9618,0.55895,"{late, on-time}",unsure: standard monitoring,0.1068,0
+TR-01866,non-extreme,0.0382,0.03689,0.03825,0.36,0.58665,on-time,0.9618,0.58665,"{late, on-time}",unsure: standard monitoring,0.10171,0
+TR-01875,non-extreme,0.0382,0.03689,0.03825,0.38667,0.50142,on-time,0.9618,0.50142,"{late, on-time}",unsure: standard monitoring,0.11884,0
+TR-01878,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53977,on-time,0.9618,0.53977,"{late, on-time}",unsure: standard monitoring,0.11025,0
+TR-01882,non-extreme,0.04861,0.04644,0.04872,0.8,0.03693,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.48027,0
+TR-01884,non-extreme,0.04861,0.04644,0.04872,0.74667,0.10511,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.30635,0
+TR-01886,non-extreme,0.04861,0.04644,0.04872,0.76,0.09304,on-time,0.95139,0.76,{late},unsure: standard monitoring,0.32562,0
+TR-01893,non-extreme,0.04783,0.04644,0.0479,0.49333,0.38565,on-time,0.95217,0.49333,"{late, on-time}",unsure: standard monitoring,0.14326,0
+TR-01894,non-extreme,0.04861,0.04644,0.04872,0.74667,0.11719,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.2836,0
+TR-01897,non-extreme,0.0382,0.03689,0.03825,0.32,0.66264,on-time,0.9618,0.66264,"{late, on-time}",unsure: standard monitoring,0.08944,1
+TR-01898,non-extreme,0.04783,0.04644,0.0479,0.4,0.46165,on-time,0.95217,0.46165,"{late, on-time}",unsure: standard monitoring,0.12573,0
+TR-01901,non-extreme,0.04861,0.04644,0.04872,0.70667,0.14347,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.25276,0
+TR-01906,non-extreme,0.04783,0.04644,0.0479,0.50667,0.35938,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.1508,0
+TR-01908,extreme,0.96657,0.96629,0.97452,0.65966,0.04819,late,0.96657,0.65966,{late},alert,0.96471,1
+TR-01910,non-extreme,0.04861,0.04644,0.04872,0.69333,0.17543,on-time,0.95139,0.69333,"{late, on-time}",unsure: standard monitoring,0.23192,0
+TR-01914,non-extreme,0.04783,0.04644,0.0479,0.41333,0.45952,on-time,0.95217,0.45952,"{late, on-time}",unsure: standard monitoring,0.12615,0
+TR-01915,non-extreme,0.0382,0.03689,0.03825,0.38667,0.51562,on-time,0.9618,0.51562,"{late, on-time}",unsure: standard monitoring,0.1154,0
+TR-01923,extreme,0.94307,0.94118,0.97452,0.40756,0.06024,late,0.94307,0.40756,{late},alert,0.94744,0
+TR-01924,non-extreme,0.04783,0.04644,0.0479,0.46667,0.43182,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13143,0
+TR-01926,non-extreme,0.04861,0.04644,0.04872,0.6,0.25923,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18847,0
+TR-01931,non-extreme,0.04861,0.04644,0.04872,0.78667,0.06108,on-time,0.95139,0.78667,{late},unsure: standard monitoring,0.38726,0
+TR-01937,non-extreme,0.0382,0.03689,0.03825,0.37333,0.52415,on-time,0.9618,0.52415,"{late, on-time}",unsure: standard monitoring,0.11374,0
+TR-01951,non-extreme,0.04861,0.04644,0.04872,0.66667,0.18821,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22378,0
+TR-01954,non-extreme,0.04861,0.04644,0.04872,0.6,0.2642,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18344,0
+TR-01956,non-extreme,0.0382,0.03689,0.03825,0.38667,0.49077,on-time,0.9618,0.49077,"{late, on-time}",unsure: standard monitoring,0.11997,0
+TR-01958,non-extreme,0.0382,0.03689,0.03825,0.37333,0.5348,on-time,0.9618,0.5348,"{late, on-time}",unsure: standard monitoring,0.11191,0
+TR-01959,non-extreme,0.0382,0.03689,0.03825,0.36,0.57884,on-time,0.9618,0.57884,"{late, on-time}",unsure: standard monitoring,0.10367,0
+TR-01964,extreme,0.04861,0.04644,0.04872,0.0084,0.54217,on-time,0.95139,0.54217,{on-time},no alert,0.28986,0
+TR-01969,non-extreme,0.0382,0.03689,0.03825,0.22667,0.79616,on-time,0.9618,0.79616,"{late, on-time}",unsure: standard monitoring,0.06702,0
+TR-01978,non-extreme,0.04783,0.04644,0.0479,0.54667,0.34375,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15482,0
+TR-01982,non-extreme,0.04861,0.04644,0.04872,0.64,0.21023,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.21057,0
+TR-01983,extreme,0.89976,0.89655,0.92857,0.33613,0.07229,late,0.89976,0.33613,{late},alert,0.94265,1
+TR-01988,non-extreme,0.0382,0.03689,0.03825,0.29333,0.73011,on-time,0.9618,0.73011,"{late, on-time}",unsure: standard monitoring,0.07849,0
+TR-01990,non-extreme,0.0382,0.03689,0.03825,0.32,0.68679,on-time,0.9618,0.68679,"{late, on-time}",unsure: standard monitoring,0.08539,0
+TR-01991,non-extreme,0.04861,0.04644,0.04872,0.6,0.24929,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.19163,0
+TR-01994,non-extreme,0.0382,0.03689,0.03825,0.32,0.67401,on-time,0.9618,0.67401,"{late, on-time}",unsure: standard monitoring,0.08767,0
+TR-01996,non-extreme,0.0382,0.03689,0.03825,0.36,0.60511,on-time,0.9618,0.60511,"{late, on-time}",unsure: standard monitoring,0.09906,0
+TR-01999,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42116,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13341,0
+TR-02001,non-extreme,0.04861,0.04644,0.04872,0.8,0.05611,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.4086,0
+TR-02002,non-extreme,0.04783,0.04644,0.0479,0.46667,0.41335,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13533,0
+TR-02010,non-extreme,0.0382,0.03689,0.03825,0.22667,0.7777,on-time,0.9618,0.7777,"{late, on-time}",unsure: standard monitoring,0.06938,0
+TR-02014,non-extreme,0.0382,0.03689,0.03825,0.36,0.57315,on-time,0.9618,0.57315,"{late, on-time}",unsure: standard monitoring,0.10451,1
+TR-02019,extreme,0.96693,0.96667,0.97452,0.82773,0.03614,late,0.96693,0.82773,{late},alert,0.97594,0
+TR-02021,non-extreme,0.04783,0.04644,0.0479,0.57333,0.33239,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.15882,0
+TR-02027,non-extreme,0.0382,0.03689,0.03825,0.2,0.83452,on-time,0.9618,0.83452,"{late, on-time}",unsure: standard monitoring,0.05888,0
+TR-02029,non-extreme,0.04861,0.04644,0.04872,0.70667,0.15341,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24761,0
+TR-02036,extreme,0.96771,0.96748,0.97452,0.84034,0.0241,late,0.96771,0.84034,{late},alert,0.97787,0
+TR-02041,non-extreme,0.0382,0.03689,0.03825,0.29333,0.73722,on-time,0.9618,0.73722,"{late, on-time}",unsure: standard monitoring,0.07716,0
+TR-02043,non-extreme,0.0382,0.03689,0.03825,0.38667,0.50852,on-time,0.9618,0.50852,"{late, on-time}",unsure: standard monitoring,0.11716,0
+TR-02049,non-extreme,0.04783,0.04644,0.0479,0.52,0.34801,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15327,0
+TR-02057,non-extreme,0.0382,0.03689,0.03825,0.36,0.56463,on-time,0.9618,0.56463,"{late, on-time}",unsure: standard monitoring,0.10615,0
+TR-02059,non-extreme,0.04861,0.04644,0.04872,0.62667,0.24503,on-time,0.95139,0.62667,"{late, on-time}",unsure: standard monitoring,0.19318,0
+TR-02063,non-extreme,0.04861,0.04644,0.04872,0.6,0.26278,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18497,0
+TR-02065,non-extreme,0.0382,0.03689,0.03825,0.2,0.83239,on-time,0.9618,0.83239,"{late, on-time}",unsure: standard monitoring,0.0598,0
+TR-02067,non-extreme,0.0382,0.03689,0.03825,0.36,0.60085,on-time,0.9618,0.60085,"{late, on-time}",unsure: standard monitoring,0.09953,0
+TR-02069,non-extreme,0.0382,0.03689,0.03825,0.32,0.65696,on-time,0.9618,0.65696,"{late, on-time}",unsure: standard monitoring,0.08989,0
+TR-02070,non-extreme,0.0382,0.03689,0.03825,0.28,0.74574,on-time,0.9618,0.74574,"{late, on-time}",unsure: standard monitoring,0.07537,0
+TR-02071,non-extreme,0.0382,0.03689,0.03825,0.36,0.60866,on-time,0.9618,0.60866,"{late, on-time}",unsure: standard monitoring,0.09842,0
+TR-02072,non-extreme,0.04783,0.04644,0.0479,0.57333,0.29332,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17161,0
+TR-02073,non-extreme,0.04861,0.04644,0.04872,0.8,0.04901,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.43218,0
+TR-02083,non-extreme,0.0382,0.03689,0.03825,0.24,0.77557,on-time,0.9618,0.77557,"{late, on-time}",unsure: standard monitoring,0.07012,0
+TR-02090,non-extreme,0.0382,0.03689,0.03825,0.29333,0.72017,on-time,0.9618,0.72017,"{late, on-time}",unsure: standard monitoring,0.07921,0
+TR-02092,non-extreme,0.04861,0.04644,0.04872,0.66667,0.18537,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22465,0
+TR-02095,non-extreme,0.0382,0.03689,0.03825,0.2,0.82031,on-time,0.9618,0.82031,"{late, on-time}",unsure: standard monitoring,0.06224,0
+TR-02098,extreme,0.8913,0.88889,0.91111,0.21429,0.10843,late,0.8913,0.21429,"{late, on-time}",unsure: standard monitoring,0.92161,1
+TR-02100,non-extreme,0.04783,0.04644,0.0479,0.53333,0.34375,on-time,0.95217,0.53333,"{late, on-time}",unsure: standard monitoring,0.15461,0
+TR-02102,non-extreme,0.27885,0.13793,0.33333,0.8,0.01136,on-time,0.72115,0.8,{late},unsure: standard monitoring,0.61231,0
+TR-02107,non-extreme,0.04861,0.04644,0.04872,0.64,0.22159,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.20272,0
+TR-02117,non-extreme,0.04861,0.04644,0.04872,0.65333,0.20881,on-time,0.95139,0.65333,"{late, on-time}",unsure: standard monitoring,0.21337,0
+TR-02119,non-extreme,0.04783,0.04644,0.0479,0.54667,0.34233,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.15576,0
+TR-02120,non-extreme,0.04783,0.04644,0.0479,0.50667,0.3608,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.15021,0
+TR-02126,non-extreme,0.0382,0.03689,0.03825,0.36,0.58239,on-time,0.9618,0.58239,"{late, on-time}",unsure: standard monitoring,0.10297,0
+TR-02133,non-extreme,0.04861,0.04644,0.04872,0.6,0.26278,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18555,0
+TR-02138,non-extreme,0.0382,0.03689,0.03825,0.38667,0.4858,on-time,0.9618,0.4858,"{late, on-time}",unsure: standard monitoring,0.12071,1
+TR-02140,non-extreme,0.04861,0.04644,0.04872,0.64,0.24219,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.19418,1
+TR-02142,non-extreme,0.04861,0.04644,0.04872,0.64,0.23295,on-time,0.95139,0.64,"{late, on-time}",unsure: standard monitoring,0.19694,0
+TR-02154,non-extreme,0.04783,0.04644,0.0479,0.57333,0.29048,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17269,0
+TR-02159,non-extreme,0.04783,0.04644,0.0479,0.42667,0.45526,on-time,0.95217,0.45526,"{late, on-time}",unsure: standard monitoring,0.12713,1
+TR-02160,extreme,0.96657,0.96629,0.97452,0.53361,0.06024,late,0.96657,0.53361,{late},alert,0.95494,1
+TR-02165,non-extreme,0.0382,0.03689,0.03825,0.36,0.58239,on-time,0.9618,0.58239,"{late, on-time}",unsure: standard monitoring,0.10265,1
+TR-02166,non-extreme,0.0382,0.03689,0.03825,0.32,0.63636,on-time,0.9618,0.63636,"{late, on-time}",unsure: standard monitoring,0.09267,0
+TR-02170,non-extreme,0.0382,0.03689,0.03825,0.32,0.65696,on-time,0.9618,0.65696,"{late, on-time}",unsure: standard monitoring,0.08985,0
+TR-02171,extreme,0.5,0.46667,0.53333,0.03782,0.22892,late,0.5,0.22892,{on-time},no alert,0.68641,0
+TR-02173,non-extreme,0.04783,0.04644,0.0479,0.54667,0.3402,on-time,0.95217,0.54667,"{late, on-time}",unsure: standard monitoring,0.1563,0
+TR-02175,non-extreme,0.04783,0.04644,0.0479,0.52,0.35653,on-time,0.95217,0.52,"{late, on-time}",unsure: standard monitoring,0.15132,0
+TR-02180,non-extreme,0.04654,0.03689,0.04701,0.38667,0.4723,on-time,0.95346,0.4723,"{late, on-time}",unsure: standard monitoring,0.12378,0
+TR-02184,non-extreme,0.0382,0.03689,0.03825,0.36,0.5973,on-time,0.9618,0.5973,"{late, on-time}",unsure: standard monitoring,0.10043,0
+TR-02188,non-extreme,0.04861,0.04644,0.04872,0.76,0.09304,on-time,0.95139,0.76,{late},unsure: standard monitoring,0.32459,0
+TR-02194,extreme,0.04861,0.04644,0.04872,0.0042,0.62651,on-time,0.95139,0.62651,{on-time},no alert,0.22728,0
+TR-02198,extreme,0.96657,0.96629,0.97452,0.61345,0.06024,late,0.96657,0.61345,{late},alert,0.96307,1
+TR-02199,non-extreme,0.0382,0.03689,0.03825,0.32,0.66264,on-time,0.9618,0.66264,"{late, on-time}",unsure: standard monitoring,0.08939,0
+TR-02200,non-extreme,0.0382,0.03689,0.03825,0.24,0.77628,on-time,0.9618,0.77628,"{late, on-time}",unsure: standard monitoring,0.06989,0
+TR-02201,non-extreme,0.0382,0.03689,0.03825,0.32,0.66264,on-time,0.9618,0.66264,"{late, on-time}",unsure: standard monitoring,0.08935,0
+TR-02207,non-extreme,0.04783,0.04644,0.0479,0.50667,0.36719,on-time,0.95217,0.50667,"{late, on-time}",unsure: standard monitoring,0.14849,0
+TR-02214,non-extreme,0.04861,0.04644,0.04872,0.65333,0.20668,on-time,0.95139,0.65333,"{late, on-time}",unsure: standard monitoring,0.21461,0
+TR-02217,non-extreme,0.0382,0.03689,0.03825,0.37333,0.52486,on-time,0.9618,0.52486,"{late, on-time}",unsure: standard monitoring,0.11347,0
+TR-02219,non-extreme,0.04861,0.04644,0.04872,0.74667,0.11506,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.29187,0
+TR-02221,non-extreme,0.04861,0.04644,0.04872,0.8,0.05398,on-time,0.95139,0.8,{late},unsure: standard monitoring,0.41724,0
+TR-02237,extreme,0.96693,0.96667,0.97452,0.70588,0.03614,late,0.96693,0.70588,{late},alert,0.96866,1
+TR-02238,non-extreme,0.04861,0.04644,0.04872,0.66667,0.18963,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22312,0
+TR-02240,non-extreme,0.04861,0.04644,0.04872,0.72,0.13423,on-time,0.95139,0.72,"{late, on-time}",unsure: standard monitoring,0.2626,0
+TR-02243,non-extreme,0.0382,0.03689,0.03825,0.37333,0.52628,on-time,0.9618,0.52628,"{late, on-time}",unsure: standard monitoring,0.11337,0
+TR-02246,non-extreme,0.04783,0.04644,0.0479,0.4,0.46165,on-time,0.95217,0.46165,"{late, on-time}",unsure: standard monitoring,0.1256,0
+TR-02248,non-extreme,0.04783,0.04644,0.0479,0.46667,0.42898,on-time,0.95217,0.46667,"{late, on-time}",unsure: standard monitoring,0.13187,0
+TR-02249,non-extreme,0.0382,0.03689,0.03825,0.36,0.58594,on-time,0.9618,0.58594,"{late, on-time}",unsure: standard monitoring,0.10194,0
+TR-02251,non-extreme,0.04861,0.04644,0.04872,0.74667,0.1044,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.30735,0
+TR-02264,non-extreme,0.04783,0.04644,0.0479,0.48,0.41264,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.13542,0
+TR-02271,non-extreme,0.04861,0.04644,0.04872,0.74667,0.11861,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.28049,0
+TR-02275,non-extreme,0.04861,0.04644,0.04872,0.6,0.26562,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.18271,0
+TR-02278,extreme,0.5,0.46667,0.53333,0.03361,0.24096,late,0.5,0.24096,{on-time},no alert,0.6757,1
+TR-02280,non-extreme,0.0382,0.03689,0.03825,0.32,0.63707,on-time,0.9618,0.63707,"{late, on-time}",unsure: standard monitoring,0.09251,0
+TR-02283,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53693,on-time,0.9618,0.53693,"{late, on-time}",unsure: standard monitoring,0.1115,0
+TR-02288,non-extreme,0.0382,0.03689,0.03825,0.32,0.66832,on-time,0.9618,0.66832,"{late, on-time}",unsure: standard monitoring,0.08868,0
+TR-02293,non-extreme,0.0382,0.03689,0.03825,0.37333,0.53693,on-time,0.9618,0.53693,"{late, on-time}",unsure: standard monitoring,0.11152,0
+TR-02299,non-extreme,0.04861,0.04644,0.04872,0.77333,0.0902,on-time,0.95139,0.77333,{late},unsure: standard monitoring,0.32904,0
+TR-02302,non-extreme,0.04783,0.04644,0.0479,0.57333,0.32599,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.15996,0
+TR-02303,non-extreme,0.0382,0.03689,0.03825,0.2,0.82315,on-time,0.9618,0.82315,"{late, on-time}",unsure: standard monitoring,0.06149,0
+TR-02311,extreme,0.87234,0.86667,0.91111,0.17227,0.12048,late,0.87234,0.17227,"{late, on-time}",unsure: standard monitoring,0.9091,1
+TR-02312,non-extreme,0.04783,0.04644,0.0479,0.48,0.39062,on-time,0.95217,0.48,"{late, on-time}",unsure: standard monitoring,0.141,0
+TR-02320,non-extreme,0.04783,0.04644,0.0479,0.44,0.44886,on-time,0.95217,0.44886,"{late, on-time}",unsure: standard monitoring,0.12796,0
+TR-02328,non-extreme,0.04705,0.03689,0.04755,0.38667,0.46662,on-time,0.95295,0.46662,"{late, on-time}",unsure: standard monitoring,0.12458,0
+TR-02333,non-extreme,0.04861,0.04644,0.04872,0.66667,0.1875,on-time,0.95139,0.66667,"{late, on-time}",unsure: standard monitoring,0.22401,0
+TR-02339,non-extreme,0.0382,0.03689,0.03825,0.37333,0.52628,on-time,0.9618,0.52628,"{late, on-time}",unsure: standard monitoring,0.11326,0
+TR-02343,non-extreme,0.04783,0.04644,0.0479,0.42667,0.45881,on-time,0.95217,0.45881,"{late, on-time}",unsure: standard monitoring,0.12623,1
+TR-02347,non-extreme,0.04861,0.04644,0.04872,0.70667,0.15483,on-time,0.95139,0.70667,"{late, on-time}",unsure: standard monitoring,0.24592,0
+TR-02349,non-extreme,0.0382,0.03689,0.03825,0.38667,0.50852,on-time,0.9618,0.50852,"{late, on-time}",unsure: standard monitoring,0.1172,0
+TR-02364,non-extreme,0.04861,0.04644,0.04872,0.74667,0.11293,on-time,0.95139,0.74667,"{late, on-time}",unsure: standard monitoring,0.29543,0
+TR-02373,non-extreme,0.3,0.22222,0.33333,0.81333,0.00994,on-time,0.7,0.81333,{late},unsure: standard monitoring,0.62808,0
+TR-02377,non-extreme,0.0382,0.03689,0.03825,0.29333,0.71662,on-time,0.9618,0.71662,"{late, on-time}",unsure: standard monitoring,0.08034,0
+TR-02381,non-extreme,0.0382,0.03689,0.03825,0.32,0.67685,on-time,0.9618,0.67685,"{late, on-time}",unsure: standard monitoring,0.08725,0
+TR-02382,non-extreme,0.0382,0.03689,0.03825,0.38667,0.50355,on-time,0.9618,0.50355,"{late, on-time}",unsure: standard monitoring,0.11838,0
+TR-02385,non-extreme,0.04783,0.04644,0.0479,0.57333,0.28693,on-time,0.95217,0.57333,"{late, on-time}",unsure: standard monitoring,0.17475,1
+TR-02389,non-extreme,0.04861,0.04644,0.04872,0.72,0.1321,on-time,0.95139,0.72,"{late, on-time}",unsure: standard monitoring,0.26523,0
+TR-02392,non-extreme,0.16667,0.13793,0.17241,0.8,0.01634,on-time,0.83333,0.8,{late},unsure: standard monitoring,0.59659,1
+TR-02395,non-extreme,0.04861,0.04644,0.04872,0.6,0.26065,on-time,0.95139,0.6,"{late, on-time}",unsure: standard monitoring,0.187,0
+TR-02398,extreme,0.87234,0.86667,0.91111,0.15966,0.12048,late,0.87234,0.15966,"{late, on-time}",unsure: standard monitoring,0.89766,1
+TR-02400,non-extreme,0.0382,0.03689,0.03825,0.24,0.77557,on-time,0.9618,0.77557,"{late, on-time}",unsure: standard monitoring,0.06999,0
