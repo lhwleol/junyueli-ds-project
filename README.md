@@ -37,6 +37,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 8 | Dispatcher confidence display: spec, mockup, usability risks & guardrails | [docs/week8/dispatcher_display_spec.md](docs/week8/dispatcher_display_spec.md) · [mockup](docs/week8/mockup/dispatcher_board.png) · `python scripts/build_dispatcher_mockup.py` |
 | 9 | Slice-based failure-mode mapping | [docs/week9/slice_failure_modes.md](docs/week9/slice_failure_modes.md) · [slice table](docs/week9/slice_metrics.csv) · `python scripts/slice_analysis.py` |
 | 9 | Robustness: temporal & distribution shift, input sensitivity | [docs/week9/robustness_report.md](docs/week9/robustness_report.md) · `python scripts/robustness.py` |
+| 9 | Fairness audit by zone & disparity risk register | [docs/week9/fairness_audit_memo.md](docs/week9/fairness_audit_memo.md) · [risk register](docs/week9/risk_register.md) · `python scripts/fairness_audit.py` |
 
 ## Structure
 

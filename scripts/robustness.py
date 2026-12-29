@@ -59,7 +59,31 @@ def safe_auc(y, s):
 
 
 # ------------------------------------------------------------------ A. pseudo-temporal
+def leg_order_evidence(y, extreme, order):
+    """Is leg_id order a usable proxy for event time? Evidence recorded with every run.
+
+    What a real time axis would show: drift in outcome rate or data mix along the order. What we find:
+      - Spearman(leg order, is_late) and Spearman(leg order, capped) are ~0 with p > 0.4 (2,400 legs);
+      - week 5 (docs/week5/walk_forward_results.md): walk-forward folds on leg_id deciles behave like random
+        folds; the extract has no departure date, timestamp or close-out time (fixed project constraint).
+    Conclusion: there is NO evidence that leg_id order approximates event time. The temporal test below can
+    only show that the ID order hides no drift; it cannot measure real temporal degradation.
+    """
+    from scipy.stats import spearmanr
+    rows = []
+    for name, v in (("is_late", y.to_numpy()), ("capped (any cap)", extreme.astype(int))):
+        rho, p = spearmanr(order.to_numpy(), v)
+        rows.append({"variable": name, "spearman_rho_with_leg_order": rho, "p_value": p})
+    ev = pd.DataFrame(rows)
+    if (ev.spearman_rho_with_leg_order.abs() > 0.1).any():
+        warnings.warn("leg_id order now correlates with outcome or cap share: revisit the time-proxy assumption",
+                      stacklevel=2)
+    return ev
+
+
 def temporal(X, y, extreme, order):
+    # leg_id order is used as pseudo-time. See leg_order_evidence(): there is no evidence it tracks event time,
+    # so this test detects hidden ordering effects only, not real temporal drift.
     idx = np.argsort(order.to_numpy(), kind="stable")
     n0, w = int(0.4 * len(idx)), 240
     tr = idx[:n0]
@@ -186,6 +210,11 @@ def perturbations(model, raw, y, ext):
     base_s = score(model, raw)
     base = {"all": safe_auc(y, base_s), "ne": safe_auc(y[~ext], base_s[~ext])}
     base_flag = base_s >= THR
+    tp0 = int((base_flag & (y == 1)).sum())
+    base["metrics"] = {"pr_auc": base["all"][1], "roc_auc": base["all"][0], "recall": tp0 / y.sum(),
+                       "precision": tp0 / base_flag.sum(), "alerts": int(base_flag.sum()),
+                       "false_alerts_on_ontime": int((base_flag & (y == 0)).sum()),
+                       "nonextreme_pr_auc": base["ne"][1]}
     sds = {c: raw[c].std() for c in NUMERIC}
     rows = []
 
@@ -235,8 +264,9 @@ def perturbations(model, raw, y, ext):
     return agg, base
 
 
-def ranking(agg):
-    """Rank features at a moderate, comparable level + worst swing over all levels."""
+def ranking(agg, baseline):
+    """Rank features at a moderate, comparable level + worst swing over all levels.
+    `baseline` = metrics of the UNPERTURBED validation legs (robustness_baseline.csv)."""
     mod = agg[((agg.perturbation.str.startswith("gaussian")) & (agg.level == 0.10)) |
               ((agg.perturbation.str.startswith("set missing")) & (agg.level == 0.10)) |
               ((agg.perturbation.str.startswith("category")) & (agg.level == 0.10))]
@@ -252,7 +282,7 @@ def ranking(agg):
                      "worst_setting": g.loc[g.d_pr_auc.idxmin(), "perturbation"] + f" @ {g.loc[g.d_pr_auc.idxmin(), 'level']}"})
     r = pd.DataFrame(rows)
     # operational swing: worst change in alert precision / recall over every setting touching the feature
-    b = agg[(agg.perturbation.str.startswith("category")) & (agg.feature == "region")].iloc[0]  # region is unused -> baseline
+    b = pd.Series(baseline)
     op = agg.groupby("feature").agg(worst_precision=("precision", "min"), worst_recall=("recall", "min"),
                                     max_false_alerts=("false_alerts_on_ontime", "max"), max_flip=("alert_flip_rate", "max"))
     op["d_precision_worst"] = op.worst_precision - b.precision
@@ -274,6 +304,9 @@ def figures(t, sc, agg, rank, base):
                     fmt="-o", color="#4c72b0", capsize=3, label="later window (trained on earliest 960 legs)")
         mu, sd = g.random_split_pr_auc_mean.iloc[0], g.random_split_pr_auc_sd.iloc[0]
         ax.axhspan(mu - 2 * sd, mu + 2 * sd, color="#dd8452", alpha=0.2, label="random-split reference (±2 sd)")
+        out = (g.pr_auc < mu - 2 * sd) | (g.pr_auc > mu + 2 * sd)
+        ax.scatter(g.legs_after_training[out], g.pr_auc[out], s=90, facecolors="none", edgecolors="#c44e52",
+                   zorder=4, label="point estimate outside band")
         ax.plot(g.legs_after_training, g.base_rate, ":", color="k", label="base rate (no skill)")
         ax.set_xlabel("legs between end of training and the window (by leg_id order)")
         ax.set_ylabel("PR-AUC"); ax.set_ylim(0, 1)
@@ -336,20 +369,22 @@ def figures(t, sc, agg, rank, base):
     ax.set_xlim(min(-0.3, r.d_precision_worst.min() - 0.1), 0.02)
     ax.set_xlabel("change in alert precision at the operating threshold (worst setting)")
     ax.set_title("Ranking metric 2: operational swing (alert precision)", fontsize=10)
-    fig.suptitle(f"Input-perturbation sensitivity of the selected model on 600 validation legs "
-                 f"(baseline PR-AUC {base['all'][1]:.3f}, precision 0.876, recall 0.750; 10 seeds)", fontsize=11)
+    bm = base["metrics"]
+    fig.suptitle(f"Input-perturbation sensitivity of the selected model on 600 validation legs (unperturbed baseline: "
+                 f"PR-AUC {bm['pr_auc']:.3f}, precision {bm['precision']:.3f}, recall {bm['recall']:.3f}; 10 seeds)", fontsize=11)
     fig.tight_layout(); fig.savefig(FIG / "perturbation_sensitivity.png", dpi=150); plt.close(fig)
 
 
 def redraw() -> None:
     figures(pd.read_csv(OUT / "robustness_temporal.csv"), pd.read_csv(OUT / "robustness_shift_scenarios.csv"),
             pd.read_csv(OUT / "robustness_perturbations.csv"), pd.read_csv(OUT / "robustness_feature_ranking.csv"),
-            {"all": (0.8657, 0.7754)})
+            {"metrics": pd.read_csv(OUT / "robustness_baseline.csv").iloc[0].to_dict()})
 
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True); FIG.mkdir(parents=True, exist_ok=True)
     X, y, extreme, split, order = R.load()
+    leg_order_evidence(y, extreme, order).round(4).to_csv(OUT / "robustness_leg_order_evidence.csv", index=False)
     t = temporal(X, y, extreme, order)
     t.round(4).to_csv(OUT / "robustness_temporal.csv", index=False)
     o = pd.read_csv(OUT / "oof_predictions.csv")
@@ -362,7 +397,8 @@ def main() -> None:
     model = joblib.load(R.T.MODELS / "grad_boosting__A_reduced.joblib")
     agg, base = perturbations(model, raw_va, yv, ext)
     agg.round(4).to_csv(OUT / "robustness_perturbations.csv", index=False)
-    rank = ranking(agg)
+    pd.DataFrame([base["metrics"]]).round(4).to_csv(OUT / "robustness_baseline.csv", index=False)
+    rank = ranking(agg, base["metrics"])
     rank.round(4).to_csv(OUT / "robustness_feature_ranking.csv", index=False)
     figures(t, sc, agg, rank, base)
     with pd.option_context("display.width", 250, "display.max_rows", 300, "display.max_columns", 30):
@@ -374,6 +410,8 @@ def main() -> None:
         print(agg[["perturbation", "feature", "level", "d_pr_auc", "d_pr_auc_sd", "recall", "precision", "alert_flip_rate",
                    "false_alerts_on_ontime"]].round(3).to_string())
         print(rank.round(3).to_string())
+        print(pd.read_csv(OUT / 'robustness_leg_order_evidence.csv'))
+        print(base['metrics'])
 
 
 if __name__ == "__main__":

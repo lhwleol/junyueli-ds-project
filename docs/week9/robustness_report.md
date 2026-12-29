@@ -9,9 +9,41 @@
 - `robustness_shift_scenarios.csv`
 - `robustness_perturbations.csv`
 - `robustness_feature_ranking.csv`
+- `robustness_baseline.csv` (unperturbed metrics)
+- `robustness_leg_order_evidence.csv`
 - `figures/temporal_degradation.png`, `shift_scenarios.png`, `perturbation_sensitivity.png`
 
 **Model:** the selected week 4 model (gradient boosting, reduced features v1.1.0). The test split stays closed.
+
+---
+
+## Briefing for the dispatch operations lead (plain language)
+
+**1. Does the model get worse over time?** We don't have real dates, so we used the order of the leg IDs as a stand-in for time. We trained the model on the earliest 960 legs, then checked it on six later batches of 240.
+
+The shaded band in the chart is the normal range you'd expect from chance alone (0.77–0.85).
+- Three batches scored slightly **above** that range (0.85–0.87).
+- One scored **below** it (batch 5, 0.74).
+- Two were inside.
+
+The ups and downs go both ways, and every batch's own uncertainty range overlaps the normal band. **So there's no sign of steady decline.** But the leg-ID order is unrelated to lateness or to the data issues (checked statistically), so **this doesn't prove the model will hold up over real months.** That can only be checked once departure dates are recorded.
+
+**2. What could break it?** The model mostly recognises late legs through a few values stuck at a recording limit (the "capped" values). If the data team fixes that recording issue, the model would catch about **1 in 17** late legs instead of 3 in 4. More ordinary legs in the mix would also lower how many late legs it catches: dry weather, light vans, night departures.
+
+**3. Which inputs matter most if they're wrong?** Three inputs cause the biggest swings in alerts:
+
+| # | Input | What goes wrong if it's off | Size of the effect |
+|---|---|---|---|
+| 1 | **Average speed** (telematics) | A speed sensor reading 20% high adds false alarms | Out of every 600 legs, **+23 false alerts**. Alert accuracy falls from about 9 in 10 to 7 in 10. Reading low makes the model miss more late legs. |
+| 2 | **Leg distance** | Noisy or wrong distances | **+17 false alerts** per 600 legs. Accuracy about 7.4 in 10. |
+| 3 | **Scheduled delivery window** | Wrong window times | Smaller: **+5 false alerts** per 600 legs |
+
+Missing values (for example a telematics dropout) do little harm.
+
+**What we'd ask of you:**
+- Have speed sensors checked if alert volume jumps suddenly.
+- Expect weaker coverage on quiet, ordinary days.
+- Don't treat a quiet board as "all on time".
 
 ---
 
@@ -40,6 +72,12 @@
 | 5 (1,200) | 35 / 240 | 15.0% | 0.737 (0.58–0.88) | 0.859 | 0.77 | 0.273 |
 | 6 (1,440) | 44 / 240 | 17.5% | 0.831 (0.72–0.92) | 0.881 | 0.77 | 0.139 |
 | Random-split reference | | | 0.808 | | | 0.127 |
+
+**Does PR-AUC fall outside the random-split reference band?**
+- **All legs (band 0.768–0.847):** windows 1–3 sit **above** it (0.854, 0.866, 0.873), window 5 **below** it (0.737), and windows 4 and 6 inside. Movement goes in both directions, and **every window's own 95% CI overlaps the band.** The band only reflects training-sample variation (10 random splits scored on 1,440 legs), while each window has 240 legs and so more sampling noise. These excursions are what that noise looks like, not degradation.
+- **Non-extreme legs (band 0.069–0.186):** window 1 is below (0.060) and windows 3 and 5 are above (0.277, 0.273), all with very wide CIs from 7–11 late legs.
+
+**Evidence that leg_id order approximates event time:** none. Spearman correlation with lateness is ρ = 0.015 (p = 0.46), and with being capped ρ = 0.003 (p = 0.87), on 2,400 legs (`robustness_leg_order_evidence.csv`, recomputed every run in `leg_order_evidence()`). Week 5 also found walk-forward folds on leg_id behave like random folds. **No timestamp exists to validate the proxy.**
 
 **Reading:**
 - There's no significant trend (all legs ρ = −0.60, p = 0.21, 6 windows), and every window's CI overlaps the random reference.
@@ -95,12 +133,14 @@
 
 ### 4.1 Feature ranking
 
+All deltas are measured against the **unperturbed validation baseline** (`robustness_baseline.csv`): PR-AUC 0.775, precision 0.876, recall 0.750, 89 alerts, 11 false alerts. The first submission used the region category-swap rows as a stand-in baseline; region isn't a model input, so the values matched, but the baseline is now computed explicitly.
+
 Ranked by operational swing (worst change in alert precision across all settings). PR-AUC swings are shown for comparison.
 
 | Rank | Feature | Worst Δ alert precision | Extra false alerts / 600 | Worst Δ recall | Δ PR-AUC (moderate) | Worst Δ PR-AUC | Worst setting |
 |---|---|---|---|---|---|---|---|
 | **1** | **avg_speed_kmh** | **−0.180** | **+23** | **−0.077** | −0.004 | −0.018 | **+20% sensor bias** (precision 0.70); cap injection 20% (0.71); −20% bias cuts recall to 0.67 |
-| **2** | **leg_distance_km** | **−0.139** | **+17** | −0.023 | **−0.016** | **−0.029** | Noise 0.5 SD (precision 0.74) |
+| **2** | **leg_distance_km** | **−0.140** | **+17** | −0.023 | **−0.016** | **−0.029** | Noise 0.5 SD (precision 0.74) |
 | 3 | scheduled_window_minutes | −0.048 | +5 | −0.025 | −0.004 | −0.011 | Noise 0.5 SD |
 | 4 | weather_condition | −0.041 | +4 | −0.035 | −0.002 | −0.011 | 50% category swap |
 | 5 | departure_hour | −0.039 | +4 | −0.018 | −0.006 | −0.014 | Noise 0.5 SD |
