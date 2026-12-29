@@ -1,0 +1,2401 @@
+leg_id,is_late,score,cal_p,extreme,region,weather_condition,vehicle_class,time_of_day
+TR-00001,0,0.15494,0.04339,False,Southeast,Clear,Heavy Rigid,night 00-05
+TR-00002,0,0.31358,0.04549,False,Northeast,Clear,Light Van,morning 06-11
+TR-00003,0,0.15276,0.04594,False,Northeast,Clear,Light Van,morning 06-11
+TR-00004,0,0.1095,0.04321,False,West Coast,Clear,Light Van,morning 06-11
+TR-00005,1,0.16968,0.04379,False,Mountain,Severe Storm,Light Van,morning 06-11
+TR-00006,1,0.05757,0.02199,False,Midwest,Snow,Refrigerated,night 00-05
+TR-00007,1,0.91795,0.93036,True,Southwest,Light Rain,Articulated,missing
+TR-00008,0,0.1285,0.04401,False,Mountain,Snow,Light Van,evening 18-22
+TR-00009,0,0.04059,0.0,False,Midwest,Clear,Refrigerated,night 00-05
+TR-00010,0,0.14888,0.04179,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00011,0,0.19138,0.04507,False,Mountain,Light Rain,Light Van,evening 18-22
+TR-00012,0,0.09834,0.04434,False,Midwest,Clear,Light Van,morning 06-11
+TR-00013,0,0.0961,0.04199,False,Northeast,Clear,Light Van,morning 06-11
+TR-00014,0,0.74581,0.48674,True,Midwest,Heavy Rain,Light Van,afternoon 12-17
+TR-00015,0,0.22042,0.04312,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00016,0,0.03139,0.0,False,West Coast,Clear,Light Van,morning 06-11
+TR-00017,0,0.31044,0.05911,False,West Coast,Clear,Medium Rigid,night 00-05
+TR-00018,0,0.12861,0.04146,False,Northeast,Clear,Light Van,morning 06-11
+TR-00019,1,0.97265,0.98106,True,Midwest,missing,Heavy Rigid,evening 18-22
+TR-00020,0,0.51498,0.13393,False,Midwest,Clear,missing,evening 18-22
+TR-00021,0,0.4044,0.04979,False,Southwest,Heavy Rain,Light Van,afternoon 12-17
+TR-00022,0,0.13678,0.04434,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00023,1,0.95384,0.97321,True,Southeast,Light Rain,missing,missing
+TR-00024,0,0.1102,0.0458,False,Southeast,Heavy Rain,Light Van,afternoon 12-17
+TR-00025,0,0.14292,0.04434,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00026,0,0.12205,0.04461,False,Midwest,Clear,missing,night 00-05
+TR-00027,0,0.12121,0.04192,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00028,0,0.03732,0.01333,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00029,0,0.10262,0.04401,False,Northeast,Snow,Light Van,morning 06-11
+TR-00030,0,0.10579,0.04051,False,Southwest,Clear,Light Van,night 00-05
+TR-00031,0,0.05728,0.03446,False,Northeast,Clear,Light Van,night 00-05
+TR-00032,0,0.11839,0.04347,False,West Coast,Clear,Light Van,night 00-05
+TR-00033,0,0.15196,0.04024,False,Midwest,Heavy Rain,Light Van,afternoon 12-17
+TR-00034,0,0.22863,0.04594,True,Southeast,Clear,Light Van,night 00-05
+TR-00035,0,0.05964,0.04265,False,Northeast,Severe Storm,Light Van,night 00-05
+TR-00036,0,0.06318,0.02199,False,Northeast,Clear,Light Van,morning 06-11
+TR-00037,0,0.2844,0.05656,False,Midwest,Light Rain,Light Van,afternoon 12-17
+TR-00038,0,0.14841,0.04066,False,Southeast,Fog,Light Van,morning 06-11
+TR-00039,1,0.04675,0.01778,False,Southeast,Clear,Light Van,evening 18-22
+TR-00040,0,0.24317,0.04159,False,Southeast,Severe Storm,Light Van,morning 06-11
+TR-00041,0,0.09099,0.03964,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00042,1,0.71212,0.44538,True,West Coast,Clear,Light Van,morning 06-11
+TR-00043,0,0.1282,0.04385,False,Midwest,Clear,Light Van,evening 18-22
+TR-00044,0,0.11005,0.04507,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00045,1,0.95815,0.96148,True,Southeast,Heavy Rain,Light Van,missing
+TR-00046,0,0.06472,0.04192,False,Northeast,Clear,Refrigerated,evening 18-22
+TR-00047,0,0.12806,0.04252,False,Mountain,Clear,Light Van,night 00-05
+TR-00048,1,0.92093,0.95334,True,Midwest,Snow,Light Van,evening 18-22
+TR-00049,0,0.12608,0.04471,False,Midwest,Clear,Light Van,evening 18-22
+TR-00050,0,0.10235,0.03892,False,Southeast,Clear,Light Van,morning 06-11
+TR-00051,0,0.11894,0.04352,False,Southwest,Clear,Light Van,evening 18-22
+TR-00052,0,0.5015,0.2519,False,Southwest,Severe Storm,Heavy Rigid,afternoon 12-17
+TR-00053,1,0.96446,0.95799,True,Southwest,Light Rain,Articulated,23:00 (clipped/capped hour)
+TR-00054,0,0.08767,0.03964,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00055,0,0.15854,0.04321,False,Southwest,Clear,Articulated,evening 18-22
+TR-00056,1,0.97423,0.97701,True,Southeast,Severe Storm,Medium Rigid,23:00 (clipped/capped hour)
+TR-00057,0,0.11369,0.04051,False,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-00058,0,0.13091,0.04613,False,Southeast,Clear,missing,missing
+TR-00059,1,0.91586,0.90919,True,Northeast,missing,Articulated,evening 18-22
+TR-00060,0,0.11057,0.04199,False,West Coast,Clear,Light Van,night 00-05
+TR-00061,0,0.05787,0.02079,False,West Coast,Clear,Refrigerated,morning 06-11
+TR-00062,0,0.14419,0.04621,False,Southeast,Clear,Articulated,morning 06-11
+TR-00063,1,0.23743,0.04461,False,West Coast,Clear,Heavy Rigid,missing
+TR-00064,1,0.90448,0.89935,True,Southwest,Heavy Rain,missing,afternoon 12-17
+TR-00065,0,0.11645,0.04401,False,Southeast,Clear,Articulated,afternoon 12-17
+TR-00066,0,0.15336,0.04339,True,Southeast,Clear,Light Van,night 00-05
+TR-00067,0,0.31482,0.05446,False,Midwest,Fog,Light Van,afternoon 12-17
+TR-00068,0,0.38328,0.08976,True,Mountain,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00069,1,0.97404,0.96173,True,Southeast,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00070,0,0.1884,0.05669,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00071,0,0.07644,0.04079,False,Midwest,Clear,Light Van,night 00-05
+TR-00072,0,0.0895,0.03484,False,Northeast,Heavy Rain,Light Van,afternoon 12-17
+TR-00073,0,0.33791,0.04743,False,West Coast,Clear,Articulated,morning 06-11
+TR-00074,0,0.10909,0.04321,False,Mountain,Clear,Light Van,missing
+TR-00075,0,0.16377,0.04192,False,West Coast,Clear,Light Van,missing
+TR-00076,0,0.16676,0.04066,False,Southeast,Clear,Light Van,morning 06-11
+TR-00077,0,0.08252,0.04352,False,West Coast,Clear,Light Van,night 00-05
+TR-00078,0,0.18641,0.04773,False,Southeast,Clear,Light Van,night 00-05
+TR-00079,0,0.30814,0.05656,False,West Coast,Fog,Light Van,morning 06-11
+TR-00080,0,0.14139,0.03964,False,Midwest,Clear,Light Van,night 00-05
+TR-00081,0,0.13643,0.03892,False,Southeast,Clear,missing,night 00-05
+TR-00082,0,0.08783,0.04051,False,Mountain,Severe Storm,Light Van,morning 06-11
+TR-00083,0,0.12238,0.04507,False,Midwest,missing,Light Van,evening 18-22
+TR-00084,0,0.26434,0.04265,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00085,0,0.2245,0.05656,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00086,0,0.27269,0.04265,False,Northeast,Light Rain,Light Van,night 00-05
+TR-00087,1,0.97036,0.98106,True,Northeast,Heavy Rain,Refrigerated,evening 18-22
+TR-00088,0,0.11543,0.04265,False,Northeast,Light Rain,Light Van,morning 06-11
+TR-00089,0,0.16262,0.04339,False,Mountain,missing,missing,morning 06-11
+TR-00090,0,0.2245,0.04192,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00091,0,0.38246,0.09111,False,Northeast,Heavy Rain,Light Van,morning 06-11
+TR-00092,0,0.24994,0.04366,False,Southeast,Clear,Light Van,morning 06-11
+TR-00093,0,0.11593,0.04427,False,Southeast,Clear,Light Van,evening 18-22
+TR-00094,0,0.12638,0.04066,False,Northeast,Clear,Refrigerated,morning 06-11
+TR-00095,0,0.24152,0.0467,False,Southwest,Snow,Light Van,afternoon 12-17
+TR-00096,0,0.46871,0.15789,False,Northeast,Clear,Medium Rigid,afternoon 12-17
+TR-00097,0,0.15434,0.0462,False,Midwest,Heavy Rain,Light Van,night 00-05
+TR-00098,0,0.13687,0.04339,False,West Coast,Clear,Light Van,night 00-05
+TR-00099,0,0.09822,0.04461,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-00100,0,0.19392,0.04265,False,Midwest,Clear,Light Van,night 00-05
+TR-00101,0,0.10097,0.03964,False,Southwest,Clear,Medium Rigid,morning 06-11
+TR-00102,0,0.25159,0.04434,False,Northeast,missing,Light Van,morning 06-11
+TR-00103,0,0.21647,0.04265,False,Southwest,Clear,Heavy Rigid,afternoon 12-17
+TR-00104,0,0.22478,0.04265,False,West Coast,Clear,missing,evening 18-22
+TR-00105,0,0.07672,0.04159,False,West Coast,Clear,Light Van,evening 18-22
+TR-00106,0,0.13591,0.04507,False,Midwest,Clear,missing,morning 06-11
+TR-00107,0,0.21362,0.04339,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00108,0,0.05544,0.02066,False,West Coast,Clear,Light Van,night 00-05
+TR-00109,0,0.21986,0.04495,False,Midwest,Clear,Light Van,night 00-05
+TR-00110,0,0.57745,0.15074,False,Midwest,Clear,Heavy Rigid,afternoon 12-17
+TR-00111,0,0.19889,0.04213,False,West Coast,Clear,Light Van,evening 18-22
+TR-00112,0,0.0899,0.03778,False,Northeast,Clear,Light Van,evening 18-22
+TR-00113,0,0.1265,0.04352,False,Southeast,missing,Light Van,night 00-05
+TR-00114,0,0.16893,0.04339,False,Mountain,Clear,Light Van,evening 18-22
+TR-00115,1,0.08958,0.04192,False,West Coast,Fog,Light Van,afternoon 12-17
+TR-00116,0,0.07971,0.04434,False,Midwest,Clear,Light Van,morning 06-11
+TR-00117,0,0.14911,0.04434,False,Southeast,Clear,Light Van,morning 06-11
+TR-00118,0,0.13515,0.04352,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00119,0,0.19527,0.04339,False,Northeast,Clear,Articulated,afternoon 12-17
+TR-00120,0,0.78052,0.60071,True,Northeast,Clear,Light Van,evening 18-22
+TR-00121,0,0.22341,0.0446,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00122,0,0.48181,0.11368,False,West Coast,missing,Light Van,morning 06-11
+TR-00123,0,0.14847,0.04097,False,Mountain,Severe Storm,Medium Rigid,night 00-05
+TR-00124,0,0.64904,0.27973,False,Southwest,Severe Storm,Articulated,evening 18-22
+TR-00125,0,0.07338,0.04312,False,Midwest,Snow,missing,afternoon 12-17
+TR-00126,0,0.11194,0.04146,False,Southwest,Heavy Rain,Light Van,night 00-05
+TR-00127,0,0.19171,0.04066,False,West Coast,Clear,Heavy Rigid,night 00-05
+TR-00128,0,0.53918,0.08597,False,Southwest,Fog,Light Van,afternoon 12-17
+TR-00129,0,0.33494,0.05656,True,Southeast,Clear,Light Van,missing
+TR-00130,0,0.0859,0.04278,False,Southeast,Clear,Light Van,evening 18-22
+TR-00131,0,0.15535,0.04461,False,Southwest,Clear,Light Van,morning 06-11
+TR-00132,0,0.15199,0.04594,False,Southeast,Clear,Light Van,morning 06-11
+TR-00133,1,0.93415,0.89653,True,Southwest,Severe Storm,Medium Rigid,23:00 (clipped/capped hour)
+TR-00134,0,0.32633,0.04439,False,Southwest,Clear,Light Van,missing
+TR-00135,0,0.05209,0.03858,False,Southeast,Light Rain,missing,night 00-05
+TR-00136,1,0.43749,0.11455,False,Mountain,missing,Articulated,afternoon 12-17
+TR-00137,0,0.10179,0.04192,False,West Coast,missing,Light Van,evening 18-22
+TR-00138,0,0.06991,0.03786,False,West Coast,Clear,Light Van,evening 18-22
+TR-00139,0,0.14618,0.04051,False,Southwest,Clear,Light Van,night 00-05
+TR-00140,0,0.05388,0.02113,False,Southeast,Clear,missing,morning 06-11
+TR-00141,0,0.07756,0.03778,False,West Coast,Clear,Light Van,evening 18-22
+TR-00142,0,0.18311,0.04594,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00143,0,0.15399,0.04051,False,West Coast,Clear,Light Van,morning 06-11
+TR-00144,0,0.90454,0.95345,True,Southeast,Severe Storm,Light Van,missing
+TR-00145,0,0.06385,0.03361,False,Northeast,Clear,Light Van,night 00-05
+TR-00146,0,0.1337,0.04199,False,West Coast,Clear,Light Van,missing
+TR-00147,1,0.96244,0.97248,True,Southeast,Fog,Articulated,evening 18-22
+TR-00148,0,0.18179,0.04339,False,Southeast,Clear,missing,afternoon 12-17
+TR-00149,0,0.01782,0.0,False,Mountain,Clear,Light Van,morning 06-11
+TR-00150,0,0.13151,0.04594,False,Southeast,Clear,Light Van,night 00-05
+TR-00151,0,0.23618,0.048,False,Southwest,missing,Light Van,afternoon 12-17
+TR-00152,0,0.21867,0.04267,False,Northeast,Clear,Refrigerated,morning 06-11
+TR-00153,0,0.12124,0.04339,False,Southwest,Snow,Light Van,night 00-05
+TR-00154,0,0.17224,0.04265,False,Northeast,Clear,Articulated,afternoon 12-17
+TR-00155,0,0.1266,0.04379,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00156,1,0.96118,0.95856,True,Southwest,Light Rain,Articulated,23:00 (clipped/capped hour)
+TR-00157,0,0.17636,0.0483,False,Southeast,Clear,Light Van,night 00-05
+TR-00158,0,0.2129,0.04533,False,West Coast,Heavy Rain,Light Van,morning 06-11
+TR-00159,0,0.10711,0.04265,False,Southwest,Clear,Medium Rigid,evening 18-22
+TR-00160,0,0.20988,0.04192,True,Southwest,Clear,Light Van,afternoon 12-17
+TR-00161,0,0.61289,0.19087,False,Southeast,Fog,Medium Rigid,morning 06-11
+TR-00162,0,0.07958,0.01778,False,Northeast,missing,Heavy Rigid,morning 06-11
+TR-00163,0,0.28288,0.04434,False,Southeast,Clear,Light Van,evening 18-22
+TR-00164,0,0.18633,0.04434,False,Midwest,Clear,Light Van,night 00-05
+TR-00165,0,0.06642,0.04192,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00166,0,0.69009,0.48674,True,West Coast,Clear,Refrigerated,morning 06-11
+TR-00167,0,0.12644,0.04321,False,Southeast,Snow,Light Van,night 00-05
+TR-00168,0,0.10609,0.04321,False,Southwest,Clear,Light Van,night 00-05
+TR-00169,1,0.96993,0.95347,True,Southwest,Severe Storm,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00170,0,0.16669,0.04686,False,Southeast,Fog,Medium Rigid,morning 06-11
+TR-00171,0,0.13646,0.04159,False,Midwest,missing,Light Van,night 00-05
+TR-00172,0,0.1455,0.04265,False,Southwest,Clear,Light Van,night 00-05
+TR-00173,0,0.16129,0.04533,False,Southwest,Clear,Light Van,missing
+TR-00174,0,0.05283,0.02,False,Southwest,Clear,Light Van,evening 18-22
+TR-00175,0,0.28008,0.04953,False,Southeast,Clear,Refrigerated,evening 18-22
+TR-00176,0,0.25969,0.05669,False,Midwest,Clear,Refrigerated,night 00-05
+TR-00177,0,0.12184,0.04066,False,Southeast,Clear,Light Van,night 00-05
+TR-00178,0,0.11477,0.04265,False,West Coast,Fog,Light Van,evening 18-22
+TR-00179,1,0.9643,0.98106,True,Midwest,Heavy Rain,missing,23:00 (clipped/capped hour)
+TR-00180,0,0.07985,0.04352,False,Midwest,Clear,Light Van,night 00-05
+TR-00181,0,0.1672,0.045,False,Southeast,Snow,Refrigerated,night 00-05
+TR-00182,0,0.18969,0.04159,False,Northeast,Heavy Rain,Light Van,morning 06-11
+TR-00183,1,0.15445,0.04252,False,West Coast,Clear,Light Van,morning 06-11
+TR-00184,0,0.17019,0.04265,False,Midwest,missing,Light Van,missing
+TR-00185,0,0.05264,0.04079,False,West Coast,Clear,Light Van,morning 06-11
+TR-00186,0,0.11277,0.04278,False,Southwest,Light Rain,Light Van,night 00-05
+TR-00187,0,0.1302,0.04051,False,West Coast,Snow,Light Van,night 00-05
+TR-00188,1,0.93514,0.96148,True,Northeast,Light Rain,Medium Rigid,morning 06-11
+TR-00189,0,0.07977,0.04159,False,Northeast,Clear,Light Van,night 00-05
+TR-00190,0,0.30753,0.04179,False,Mountain,Clear,Light Van,missing
+TR-00191,1,0.75262,0.64444,True,Southwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00192,0,0.13115,0.04252,False,Northeast,Clear,Light Van,morning 06-11
+TR-00193,0,0.59804,0.20516,False,Southeast,Snow,Light Van,afternoon 12-17
+TR-00194,0,0.14409,0.04533,False,Mountain,Clear,Light Van,night 00-05
+TR-00195,0,0.14949,0.04179,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00196,0,0.09105,0.03606,False,Southeast,Clear,Light Van,night 00-05
+TR-00197,0,0.11777,0.04401,False,Northeast,Heavy Rain,Light Van,afternoon 12-17
+TR-00198,0,0.06489,0.03892,False,Southeast,Clear,Light Van,night 00-05
+TR-00199,0,0.0895,0.04066,False,Midwest,Severe Storm,Light Van,night 00-05
+TR-00200,0,0.02934,0.02079,False,Southwest,Clear,missing,evening 18-22
+TR-00201,0,0.23451,0.07824,False,Southwest,Snow,missing,morning 06-11
+TR-00202,0,0.03431,0.0,False,Southwest,Clear,Light Van,evening 18-22
+TR-00203,0,0.08998,0.02079,False,Southeast,Heavy Rain,Light Van,evening 18-22
+TR-00204,0,0.10298,0.02273,False,Northeast,Light Rain,missing,night 00-05
+TR-00205,0,0.2521,0.04533,False,Midwest,Clear,Articulated,morning 06-11
+TR-00206,0,0.12699,0.04252,True,Southwest,Clear,Light Van,morning 06-11
+TR-00207,0,0.10549,0.04352,False,Southwest,Clear,missing,morning 06-11
+TR-00208,0,0.11779,0.04507,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00209,0,0.10511,0.04352,False,Midwest,missing,Heavy Rigid,night 00-05
+TR-00210,0,0.17069,0.04352,False,West Coast,Clear,Light Van,evening 18-22
+TR-00211,0,0.09119,0.04192,False,Southeast,Clear,Light Van,evening 18-22
+TR-00212,1,0.12819,0.03892,False,West Coast,Clear,Light Van,night 00-05
+TR-00213,0,0.2756,0.05656,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00214,0,0.10475,0.04159,False,Southwest,Clear,Articulated,night 00-05
+TR-00215,0,0.13175,0.04321,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00216,0,0.1255,0.04471,False,Southwest,Clear,Light Van,evening 18-22
+TR-00217,0,0.1804,0.04379,False,Northeast,Clear,Light Van,morning 06-11
+TR-00218,0,0.50031,0.1936,True,Midwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00219,0,0.23406,0.04447,False,Mountain,Clear,Light Van,evening 18-22
+TR-00220,0,0.27267,0.04637,False,Southwest,Clear,Light Van,evening 18-22
+TR-00221,0,0.10304,0.04159,False,Northeast,Severe Storm,Heavy Rigid,afternoon 12-17
+TR-00222,0,0.10099,0.03858,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-00223,0,0.20648,0.04533,False,Northeast,Clear,Heavy Rigid,evening 18-22
+TR-00224,1,0.96423,0.98106,True,Southeast,Severe Storm,Heavy Rigid,morning 06-11
+TR-00225,1,0.13811,0.04352,False,Mountain,Clear,missing,missing
+TR-00226,0,0.97274,0.9784,True,Northeast,Severe Storm,Heavy Rigid,evening 18-22
+TR-00227,0,0.19872,0.04594,False,Northeast,Clear,missing,evening 18-22
+TR-00228,0,0.19952,0.04743,False,Southwest,Clear,Heavy Rigid,evening 18-22
+TR-00229,0,0.05185,0.02113,False,Southeast,Clear,Light Van,evening 18-22
+TR-00230,0,0.09646,0.04159,False,Midwest,Clear,Light Van,night 00-05
+TR-00231,0,0.09729,0.04427,False,Southeast,missing,Light Van,afternoon 12-17
+TR-00232,0,0.07025,0.03964,False,West Coast,Clear,Heavy Rigid,morning 06-11
+TR-00233,0,0.16391,0.04594,False,Midwest,missing,Light Van,afternoon 12-17
+TR-00234,1,0.95453,0.95902,True,Northeast,Severe Storm,Articulated,missing
+TR-00235,0,0.07163,0.03858,False,West Coast,Clear,Light Van,night 00-05
+TR-00236,1,0.92859,0.96923,True,Southwest,Light Rain,Articulated,23:00 (clipped/capped hour)
+TR-00237,0,0.13419,0.04507,False,West Coast,Clear,Light Van,evening 18-22
+TR-00238,0,0.16522,0.03964,False,Southwest,Light Rain,Light Van,morning 06-11
+TR-00239,0,0.08076,0.04265,False,Southwest,Light Rain,Light Van,morning 06-11
+TR-00240,0,0.16457,0.04686,False,West Coast,Fog,Medium Rigid,morning 06-11
+TR-00241,1,0.98185,0.99367,True,Southwest,Severe Storm,Articulated,afternoon 12-17
+TR-00242,0,0.48046,0.31368,False,West Coast,Clear,missing,missing
+TR-00243,0,0.11031,0.04401,False,Southwest,Clear,Heavy Rigid,night 00-05
+TR-00244,0,0.15471,0.04347,False,Northeast,Clear,missing,morning 06-11
+TR-00245,0,0.11565,0.04471,False,West Coast,Clear,Light Van,evening 18-22
+TR-00246,1,0.77047,0.61111,False,Northeast,Heavy Rain,Articulated,evening 18-22
+TR-00247,0,0.12047,0.04321,False,Southeast,missing,Light Van,morning 06-11
+TR-00248,1,0.0989,0.04427,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-00249,0,0.13167,0.04434,False,Southwest,Clear,Light Van,morning 06-11
+TR-00250,0,0.14544,0.04352,False,Southeast,Light Rain,Light Van,night 00-05
+TR-00251,0,0.09916,0.03858,False,Mountain,Clear,Medium Rigid,morning 06-11
+TR-00252,0,0.12685,0.04179,False,Southwest,Clear,Light Van,morning 06-11
+TR-00253,0,0.20753,0.04265,False,West Coast,Light Rain,Medium Rigid,missing
+TR-00254,0,0.12418,0.04159,False,Southeast,Clear,Light Van,morning 06-11
+TR-00255,0,0.04161,0.04159,False,Southwest,Clear,Light Van,morning 06-11
+TR-00256,0,0.13713,0.04507,False,Mountain,Clear,Light Van,morning 06-11
+TR-00257,0,0.09631,0.0208,False,Southwest,Clear,Heavy Rigid,missing
+TR-00258,0,0.17857,0.04339,False,Southwest,Clear,Light Van,night 00-05
+TR-00259,0,0.25604,0.04213,False,Southeast,Clear,Articulated,night 00-05
+TR-00260,0,0.11831,0.03892,False,Southeast,Clear,Heavy Rigid,evening 18-22
+TR-00261,0,0.2483,0.04366,False,Mountain,Clear,Light Van,morning 06-11
+TR-00262,0,0.15731,0.04401,False,Southeast,Clear,Light Van,evening 18-22
+TR-00263,0,0.09968,0.04379,False,West Coast,Snow,Light Van,night 00-05
+TR-00264,0,0.20587,0.04265,False,Midwest,Clear,Light Van,night 00-05
+TR-00265,0,0.13756,0.04146,False,Mountain,Clear,Light Van,morning 06-11
+TR-00266,0,0.02627,0.01333,False,Northeast,Clear,Light Van,evening 18-22
+TR-00267,1,0.83645,0.76667,True,West Coast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00268,0,0.12703,0.04252,True,Southeast,Clear,Light Van,night 00-05
+TR-00269,0,0.29802,0.04527,False,West Coast,Severe Storm,Light Van,night 00-05
+TR-00270,0,0.17812,0.0446,False,Northeast,Clear,Light Van,missing
+TR-00271,1,0.95866,0.96049,True,West Coast,Clear,Articulated,afternoon 12-17
+TR-00272,0,0.15857,0.04179,False,Northeast,Clear,Light Van,morning 06-11
+TR-00273,0,0.21803,0.0483,False,Northeast,Heavy Rain,Light Van,evening 18-22
+TR-00274,0,0.25187,0.0467,False,Southeast,Clear,Light Van,night 00-05
+TR-00275,0,0.0991,0.03892,False,Southeast,Clear,Articulated,evening 18-22
+TR-00276,1,0.83092,0.80981,True,West Coast,Fog,Medium Rigid,afternoon 12-17
+TR-00277,0,0.26525,0.04598,False,Mountain,Clear,Light Van,morning 06-11
+TR-00278,0,0.15297,0.04594,False,Northeast,Clear,Heavy Rigid,morning 06-11
+TR-00279,0,0.14407,0.04385,False,Northeast,Clear,Light Van,morning 06-11
+TR-00280,0,0.10356,0.04159,False,West Coast,Fog,Light Van,afternoon 12-17
+TR-00281,0,0.09855,0.04265,False,Mountain,Clear,Light Van,evening 18-22
+TR-00282,0,0.129,0.04252,False,West Coast,Clear,Light Van,night 00-05
+TR-00283,0,0.1607,0.04179,False,Southwest,Snow,Articulated,afternoon 12-17
+TR-00284,0,0.11437,0.03663,False,West Coast,Clear,missing,afternoon 12-17
+TR-00285,1,0.98781,0.97161,True,West Coast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00286,0,0.27885,0.04522,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00287,0,0.06137,0.04352,False,Southeast,Fog,Light Van,night 00-05
+TR-00288,1,0.93465,0.89653,True,Southwest,Heavy Rain,Light Van,23:00 (clipped/capped hour)
+TR-00289,0,0.05081,0.03778,False,Southwest,Clear,Light Van,morning 06-11
+TR-00290,0,0.05765,0.03786,False,Midwest,Clear,Light Van,evening 18-22
+TR-00291,0,0.1195,0.04024,False,Southwest,Clear,Light Van,missing
+TR-00292,0,0.36686,0.04527,True,Midwest,Clear,Light Van,morning 06-11
+TR-00293,0,0.08626,0.04199,False,Northeast,Clear,Light Van,night 00-05
+TR-00294,0,0.05103,0.02687,False,Southwest,Clear,Light Van,night 00-05
+TR-00295,0,0.08844,0.04401,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00296,0,0.08968,0.03964,False,Midwest,Clear,Medium Rigid,night 00-05
+TR-00297,1,0.15424,0.0462,False,Northeast,Clear,Light Van,evening 18-22
+TR-00298,0,0.24947,0.04447,False,Southwest,Clear,Light Van,morning 06-11
+TR-00299,0,0.09296,0.0208,False,Midwest,Clear,Light Van,evening 18-22
+TR-00300,0,0.19188,0.04058,False,West Coast,Clear,Light Van,evening 18-22
+TR-00301,0,0.16382,0.04352,False,Southeast,Clear,Light Van,night 00-05
+TR-00302,0,0.16993,0.04427,False,Northeast,Snow,Light Van,afternoon 12-17
+TR-00303,0,0.30425,0.06439,False,Southwest,Heavy Rain,Light Van,morning 06-11
+TR-00304,1,0.76936,0.55356,True,West Coast,Fog,Light Van,missing
+TR-00305,1,0.97984,0.96227,True,Southwest,Snow,Heavy Rigid,afternoon 12-17
+TR-00306,0,0.12193,0.04146,False,Northeast,Clear,Light Van,night 00-05
+TR-00307,1,0.91649,0.90352,True,West Coast,Snow,Medium Rigid,23:00 (clipped/capped hour)
+TR-00308,0,0.12044,0.04389,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00309,0,0.15685,0.04347,False,Northeast,Severe Storm,Light Van,morning 06-11
+TR-00310,1,0.97931,0.97794,True,Southeast,missing,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00311,0,0.06766,0.04079,False,Midwest,Snow,Light Van,afternoon 12-17
+TR-00312,0,0.09714,0.03892,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00313,0,0.07354,0.04265,False,Northeast,Clear,Light Van,morning 06-11
+TR-00314,0,0.12657,0.03858,False,Southwest,Clear,Light Van,night 00-05
+TR-00315,0,0.16871,0.0462,False,Southwest,Heavy Rain,Light Van,morning 06-11
+TR-00316,1,0.98335,0.9784,True,Midwest,missing,Refrigerated,23:00 (clipped/capped hour)
+TR-00317,0,0.18114,0.04401,False,West Coast,Clear,Medium Rigid,morning 06-11
+TR-00318,0,0.29651,0.05911,False,Southeast,Snow,Medium Rigid,evening 18-22
+TR-00319,0,0.07819,0.04066,False,Northeast,Clear,Light Van,night 00-05
+TR-00320,0,0.3164,0.06629,False,West Coast,Snow,Refrigerated,morning 06-11
+TR-00321,0,0.10438,0.04434,True,Southeast,Clear,Light Van,morning 06-11
+TR-00322,0,0.22271,0.04192,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00323,0,0.1071,0.03991,False,Mountain,Clear,Light Van,morning 06-11
+TR-00324,0,0.08741,0.03778,False,Southwest,Clear,Light Van,morning 06-11
+TR-00325,0,0.13713,0.04179,False,Southwest,Clear,Light Van,morning 06-11
+TR-00326,0,0.12615,0.04321,False,Northeast,Heavy Rain,Light Van,evening 18-22
+TR-00327,1,0.9502,0.89916,True,Southwest,Heavy Rain,Light Van,23:00 (clipped/capped hour)
+TR-00328,0,0.10191,0.04379,False,Mountain,Clear,Medium Rigid,evening 18-22
+TR-00329,0,0.06891,0.04401,False,West Coast,Clear,Light Van,evening 18-22
+TR-00330,0,0.29125,0.04647,False,Midwest,Heavy Rain,Light Van,evening 18-22
+TR-00331,0,0.12467,0.04146,False,Southwest,Clear,Light Van,morning 06-11
+TR-00332,1,0.05434,0.04192,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00333,0,0.08352,0.03858,False,Midwest,missing,Light Van,evening 18-22
+TR-00334,0,0.08865,0.03908,False,Southwest,Clear,Refrigerated,evening 18-22
+TR-00335,1,0.20124,0.04366,False,Southwest,Clear,Medium Rigid,afternoon 12-17
+TR-00336,0,0.28626,0.0467,False,Southeast,Clear,Light Van,night 00-05
+TR-00337,0,0.18503,0.04339,False,Midwest,Clear,Light Van,evening 18-22
+TR-00338,0,0.26952,0.05188,False,Midwest,Clear,Light Van,morning 06-11
+TR-00339,0,0.18432,0.0462,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00340,0,0.19501,0.05669,False,Midwest,missing,Light Van,afternoon 12-17
+TR-00341,0,0.10983,0.04179,False,Southwest,Clear,Light Van,night 00-05
+TR-00342,0,0.11759,0.04427,False,Northeast,Clear,Light Van,morning 06-11
+TR-00343,0,0.16521,0.04146,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00344,0,0.23219,0.0398,False,Northeast,Clear,Light Van,night 00-05
+TR-00345,0,0.16093,0.04434,False,Midwest,Clear,Light Van,night 00-05
+TR-00346,0,0.20642,0.0467,False,West Coast,Clear,missing,night 00-05
+TR-00347,0,0.16825,0.04621,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00348,0,0.11956,0.04594,False,Southeast,Fog,Light Van,missing
+TR-00349,1,0.85506,0.89459,True,Midwest,Light Rain,Light Van,evening 18-22
+TR-00350,0,0.15089,0.04427,True,Southwest,Clear,missing,23:00 (clipped/capped hour)
+TR-00351,0,0.1436,0.04252,False,Southwest,Clear,Light Van,morning 06-11
+TR-00352,0,0.14004,0.04265,False,Midwest,Snow,Light Van,night 00-05
+TR-00353,1,0.98603,1.0,True,Midwest,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00354,1,0.96574,0.95087,True,Southwest,Fog,Medium Rigid,23:00 (clipped/capped hour)
+TR-00355,1,0.96188,0.96631,True,Southwest,Clear,Medium Rigid,morning 06-11
+TR-00356,0,0.14058,0.04146,False,West Coast,Clear,missing,morning 06-11
+TR-00357,0,0.12105,0.04192,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00358,0,0.46609,0.11875,False,West Coast,Clear,Light Van,evening 18-22
+TR-00359,0,0.17004,0.04434,False,Northeast,Clear,missing,missing
+TR-00360,0,0.09261,0.04352,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00361,0,0.04746,0.01778,False,West Coast,Clear,Light Van,evening 18-22
+TR-00362,0,0.1548,0.04385,False,Midwest,Clear,Light Van,morning 06-11
+TR-00363,0,0.09447,0.04051,False,West Coast,Clear,Light Van,evening 18-22
+TR-00364,0,0.10531,0.04051,False,Southeast,Snow,Refrigerated,evening 18-22
+TR-00365,0,0.08924,0.04199,False,Southeast,Clear,Refrigerated,night 00-05
+TR-00366,0,0.11307,0.04159,False,Southeast,Clear,missing,afternoon 12-17
+TR-00367,0,0.10782,0.04278,False,Northeast,Clear,Light Van,evening 18-22
+TR-00368,0,0.13315,0.04401,False,Northeast,Clear,Light Van,night 00-05
+TR-00369,0,0.12866,0.04066,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00370,0,0.26722,0.04686,False,Midwest,Clear,Light Van,night 00-05
+TR-00371,0,0.15103,0.04079,False,Midwest,Clear,Light Van,morning 06-11
+TR-00372,0,0.1648,0.04347,False,Northeast,missing,Light Van,morning 06-11
+TR-00373,0,0.19175,0.04179,False,Southeast,Clear,Light Van,morning 06-11
+TR-00374,0,0.08443,0.03892,False,Northeast,Heavy Rain,Light Van,morning 06-11
+TR-00375,0,0.38873,0.05937,False,Southeast,Clear,Heavy Rigid,evening 18-22
+TR-00376,0,0.06069,0.04159,False,Midwest,missing,Light Van,afternoon 12-17
+TR-00377,0,0.85844,0.83612,True,Southwest,Clear,Heavy Rigid,night 00-05
+TR-00378,0,0.02632,0.0,False,West Coast,Clear,Refrigerated,evening 18-22
+TR-00379,1,0.80962,0.75526,False,West Coast,Snow,Heavy Rigid,missing
+TR-00380,0,0.17028,0.04265,False,Northeast,Fog,Light Van,morning 06-11
+TR-00381,0,0.16509,0.04252,False,Southeast,Severe Storm,missing,evening 18-22
+TR-00382,0,0.08666,0.04385,False,Southwest,Clear,Light Van,evening 18-22
+TR-00383,1,0.97291,0.97581,True,Southeast,Severe Storm,missing,23:00 (clipped/capped hour)
+TR-00384,0,0.15354,0.04179,False,Midwest,Clear,Light Van,evening 18-22
+TR-00385,0,0.1173,0.04507,False,Midwest,Clear,Light Van,morning 06-11
+TR-00386,0,0.12244,0.04621,False,Southeast,Fog,missing,afternoon 12-17
+TR-00387,0,0.42997,0.10903,True,Midwest,Severe Storm,Light Van,23:00 (clipped/capped hour)
+TR-00388,0,0.10217,0.04192,False,Southeast,Clear,Light Van,missing
+TR-00389,0,0.98129,0.97473,True,West Coast,Fog,Refrigerated,23:00 (clipped/capped hour)
+TR-00390,0,0.08444,0.03834,False,Mountain,Clear,Light Van,evening 18-22
+TR-00391,0,0.25227,0.04281,False,Midwest,Clear,Light Van,morning 06-11
+TR-00392,0,0.11631,0.04347,False,Northeast,Clear,Light Van,evening 18-22
+TR-00393,1,0.91571,0.90392,True,Southwest,Severe Storm,Articulated,afternoon 12-17
+TR-00394,0,0.13714,0.045,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00395,0,0.11156,0.04066,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00396,0,0.14443,0.04507,False,Southwest,Clear,Medium Rigid,evening 18-22
+TR-00397,0,0.10931,0.04027,False,Southwest,Clear,Light Van,morning 06-11
+TR-00398,1,0.93957,0.94375,True,Southeast,Light Rain,Heavy Rigid,evening 18-22
+TR-00399,0,0.16846,0.04637,False,Northeast,Light Rain,missing,night 00-05
+TR-00400,0,0.05157,0.03858,False,West Coast,Clear,missing,morning 06-11
+TR-00401,0,0.11406,0.04051,False,West Coast,Clear,Light Van,evening 18-22
+TR-00402,0,0.21014,0.04379,False,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-00403,0,0.11667,0.04507,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00404,0,0.13366,0.04401,False,Southeast,Light Rain,Light Van,evening 18-22
+TR-00405,1,0.24034,0.04701,False,Southwest,Fog,Light Van,afternoon 12-17
+TR-00406,0,0.35245,0.07669,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-00407,0,0.14409,0.04686,False,Southwest,Clear,Light Van,morning 06-11
+TR-00408,0,0.12953,0.04594,False,Midwest,Clear,Light Van,night 00-05
+TR-00409,1,0.97099,0.95375,True,Mountain,missing,missing,23:00 (clipped/capped hour)
+TR-00410,1,0.9792,0.9784,True,Northeast,Severe Storm,missing,23:00 (clipped/capped hour)
+TR-00411,1,0.98337,0.98333,True,Southeast,Severe Storm,Medium Rigid,23:00 (clipped/capped hour)
+TR-00412,0,0.25618,0.04637,False,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-00413,1,0.97176,0.97453,True,Southwest,Snow,Medium Rigid,23:00 (clipped/capped hour)
+TR-00414,0,0.1779,0.04252,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00415,1,0.08027,0.03858,False,Southwest,Clear,Light Van,missing
+TR-00416,0,0.10048,0.04179,False,Southwest,missing,Light Van,morning 06-11
+TR-00417,0,0.18205,0.04461,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00418,0,0.23001,0.0398,False,Southwest,Clear,Light Van,morning 06-11
+TR-00419,0,0.24171,0.04434,False,Southeast,Clear,Light Van,evening 18-22
+TR-00420,1,0.95338,0.95552,True,Mountain,Light Rain,Refrigerated,afternoon 12-17
+TR-00421,1,0.91155,0.92431,True,West Coast,Fog,Articulated,missing
+TR-00422,0,0.21472,0.0398,False,West Coast,Clear,Light Van,night 00-05
+TR-00423,1,0.69778,0.44231,True,Southeast,missing,Light Van,evening 18-22
+TR-00424,0,0.15561,0.04339,False,Southwest,missing,Medium Rigid,afternoon 12-17
+TR-00425,0,0.12564,0.04352,False,Northeast,Clear,Light Van,night 00-05
+TR-00426,0,0.09297,0.03778,False,Northeast,Clear,Light Van,evening 18-22
+TR-00427,0,0.27534,0.04953,False,Southeast,Clear,missing,evening 18-22
+TR-00428,0,0.13789,0.04265,False,West Coast,Clear,Refrigerated,night 00-05
+TR-00429,0,0.2266,0.04159,False,Southeast,Clear,Light Van,morning 06-11
+TR-00430,0,0.1615,0.04179,False,Southwest,Clear,Light Van,morning 06-11
+TR-00431,0,0.07338,0.04278,False,Southeast,Light Rain,Light Van,morning 06-11
+TR-00432,0,0.15664,0.04352,False,Northeast,Clear,Light Van,morning 06-11
+TR-00433,0,0.20755,0.04366,False,Midwest,Clear,Light Van,evening 18-22
+TR-00434,0,0.14687,0.04366,False,Southeast,Clear,Light Van,evening 18-22
+TR-00435,0,0.19452,0.04163,False,West Coast,Clear,Light Van,night 00-05
+TR-00436,0,0.15199,0.04321,False,Mountain,Clear,Light Van,evening 18-22
+TR-00437,0,0.59494,0.2457,False,Midwest,Fog,Light Van,afternoon 12-17
+TR-00438,0,0.26544,0.05669,False,West Coast,Clear,Light Van,morning 06-11
+TR-00439,0,0.60501,0.21667,False,Northeast,Heavy Rain,Light Van,afternoon 12-17
+TR-00440,0,0.12247,0.04427,False,Northeast,Fog,Light Van,afternoon 12-17
+TR-00441,1,0.92905,0.94569,True,West Coast,Severe Storm,Refrigerated,afternoon 12-17
+TR-00442,0,0.04831,0.04159,False,Southwest,Clear,Light Van,night 00-05
+TR-00443,0,0.11731,0.04265,False,Southeast,Heavy Rain,Light Van,morning 06-11
+TR-00444,0,0.41236,0.15271,False,Midwest,Clear,missing,evening 18-22
+TR-00445,0,0.23053,0.04495,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00446,0,0.27965,0.09858,False,Southwest,Heavy Rain,Light Van,morning 06-11
+TR-00447,0,0.10245,0.04265,False,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-00448,0,0.09226,0.04265,False,Southeast,Snow,Light Van,evening 18-22
+TR-00449,0,0.12642,0.04434,False,Northeast,Clear,Heavy Rigid,night 00-05
+TR-00450,0,0.04397,0.02079,False,Midwest,Clear,Light Van,night 00-05
+TR-00451,0,0.19683,0.0467,False,Midwest,missing,Heavy Rigid,night 00-05
+TR-00452,0,0.29481,0.04379,False,Midwest,Heavy Rain,Light Van,evening 18-22
+TR-00453,1,0.98376,1.0,True,Midwest,Snow,Heavy Rigid,evening 18-22
+TR-00454,0,0.17247,0.04265,False,Southwest,Clear,Light Van,morning 06-11
+TR-00455,0,0.07171,0.04051,False,Mountain,Fog,Light Van,night 00-05
+TR-00456,1,0.12934,0.045,False,Midwest,Severe Storm,Light Van,morning 06-11
+TR-00457,0,0.63592,0.34046,False,West Coast,Snow,Heavy Rigid,missing
+TR-00458,0,0.1131,0.04252,False,Midwest,Clear,Light Van,missing
+TR-00459,0,0.08606,0.04278,False,Northeast,Clear,Articulated,night 00-05
+TR-00460,0,0.25303,0.04522,False,Midwest,missing,Light Van,morning 06-11
+TR-00461,0,0.10441,0.04192,False,Southeast,Clear,Light Van,night 00-05
+TR-00462,1,0.17669,0.04321,False,Northeast,Clear,Light Van,morning 06-11
+TR-00463,0,0.07262,0.03964,False,Northeast,Clear,Light Van,morning 06-11
+TR-00464,0,0.17821,0.04404,False,Northeast,Clear,Light Van,morning 06-11
+TR-00465,0,0.19249,0.04192,False,Midwest,Clear,Light Van,night 00-05
+TR-00466,0,0.25289,0.05656,False,Midwest,missing,Medium Rigid,night 00-05
+TR-00467,0,0.10028,0.04066,False,Mountain,Clear,Light Van,morning 06-11
+TR-00468,0,0.14937,0.04179,False,Southwest,missing,Light Van,night 00-05
+TR-00469,0,0.31042,0.05656,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00470,0,0.30222,0.04758,False,Southeast,Light Rain,Refrigerated,night 00-05
+TR-00471,0,0.22774,0.05656,False,Northeast,Clear,Light Van,morning 06-11
+TR-00472,1,0.63699,0.46897,True,Mountain,Clear,Medium Rigid,afternoon 12-17
+TR-00473,0,0.11624,0.03892,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00474,0,0.14785,0.04051,False,Southeast,Heavy Rain,Light Van,night 00-05
+TR-00475,0,0.16882,0.04613,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00476,0,0.28678,0.04252,False,Midwest,Clear,missing,missing
+TR-00477,1,0.94945,0.95042,True,Northeast,Light Rain,Articulated,evening 18-22
+TR-00478,0,0.23449,0.04192,False,Southwest,Clear,Light Van,missing
+TR-00479,0,0.04709,0.02,False,Southwest,missing,Light Van,night 00-05
+TR-00480,0,0.10358,0.04192,False,Southwest,Clear,Light Van,night 00-05
+TR-00481,1,0.10269,0.04401,False,Midwest,Severe Storm,Light Van,morning 06-11
+TR-00482,0,0.11254,0.04159,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00483,0,0.38061,0.11368,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00484,0,0.21785,0.04179,True,West Coast,Clear,Heavy Rigid,missing
+TR-00485,0,0.12149,0.04321,False,West Coast,Clear,Light Van,evening 18-22
+TR-00486,0,0.09756,0.04321,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00487,0,0.11846,0.04507,False,West Coast,Heavy Rain,Refrigerated,evening 18-22
+TR-00488,0,0.1052,0.04312,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00489,0,0.19798,0.04179,False,West Coast,Clear,Light Van,morning 06-11
+TR-00490,1,0.97768,0.98086,True,Midwest,Fog,Medium Rigid,23:00 (clipped/capped hour)
+TR-00491,0,0.14707,0.04179,False,West Coast,Clear,Light Van,night 00-05
+TR-00492,0,0.12552,0.04159,False,Southeast,Clear,Light Van,evening 18-22
+TR-00493,0,0.36434,0.05937,True,Southeast,Clear,Refrigerated,missing
+TR-00494,0,0.26643,0.05937,False,Midwest,Fog,Heavy Rigid,missing
+TR-00495,0,0.22163,0.04379,False,Southeast,Clear,Light Van,morning 06-11
+TR-00496,0,0.16204,0.04265,False,Midwest,Clear,Light Van,evening 18-22
+TR-00497,0,0.18766,0.04339,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00498,0,0.0892,0.04199,False,Southeast,Clear,Light Van,morning 06-11
+TR-00499,0,0.12077,0.03858,False,Southeast,Clear,Light Van,night 00-05
+TR-00500,0,0.11974,0.04352,False,Midwest,Clear,missing,night 00-05
+TR-00501,0,0.07432,0.04352,False,Southeast,Clear,Medium Rigid,evening 18-22
+TR-00502,0,0.19906,0.04447,False,Southeast,Heavy Rain,Light Van,evening 18-22
+TR-00503,0,0.18539,0.04252,False,Northeast,Clear,Light Van,night 00-05
+TR-00504,1,0.08602,0.04079,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00505,0,0.19369,0.04265,False,Southwest,Clear,Light Van,morning 06-11
+TR-00506,0,0.40075,0.04461,False,Midwest,Clear,Refrigerated,afternoon 12-17
+TR-00507,0,0.06592,0.03858,False,Southwest,Clear,Light Van,morning 06-11
+TR-00508,0,0.19329,0.04404,False,Southeast,Clear,Heavy Rigid,morning 06-11
+TR-00509,0,0.13272,0.03858,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00510,0,0.17567,0.04339,False,Midwest,Clear,missing,evening 18-22
+TR-00511,0,0.09946,0.0351,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00512,1,0.94807,0.96049,True,Midwest,Snow,missing,23:00 (clipped/capped hour)
+TR-00513,0,0.15647,0.04352,False,West Coast,Fog,Light Van,afternoon 12-17
+TR-00514,0,0.1493,0.04184,False,Midwest,Severe Storm,Refrigerated,evening 18-22
+TR-00515,0,0.15179,0.04252,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00516,0,0.20829,0.04179,False,West Coast,Clear,missing,night 00-05
+TR-00517,0,0.06876,0.04339,False,Midwest,Clear,Heavy Rigid,evening 18-22
+TR-00518,0,0.23747,0.0467,False,West Coast,Clear,Refrigerated,night 00-05
+TR-00519,0,0.06269,0.04079,False,Southwest,Fog,Medium Rigid,evening 18-22
+TR-00520,0,0.13962,0.04146,False,Northeast,Clear,Light Van,night 00-05
+TR-00521,0,0.16401,0.04339,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00522,1,0.97905,0.98106,True,Southwest,Light Rain,Heavy Rigid,evening 18-22
+TR-00523,0,0.11916,0.04146,False,Midwest,Clear,Heavy Rigid,afternoon 12-17
+TR-00524,1,0.93198,0.95345,True,Southeast,Fog,Refrigerated,evening 18-22
+TR-00525,0,0.15267,0.04024,True,Midwest,Clear,missing,night 00-05
+TR-00526,0,0.15064,0.03964,False,Midwest,Clear,Light Van,morning 06-11
+TR-00527,0,0.09444,0.03484,False,Southeast,Heavy Rain,Light Van,afternoon 12-17
+TR-00528,0,0.10137,0.03964,False,Midwest,Light Rain,missing,night 00-05
+TR-00529,0,0.1255,0.04352,False,Midwest,Severe Storm,Light Van,night 00-05
+TR-00530,0,0.05343,0.03175,False,Southeast,Severe Storm,Light Van,afternoon 12-17
+TR-00531,0,0.15346,0.04252,False,Southeast,Clear,missing,morning 06-11
+TR-00532,0,0.02546,0.01333,False,West Coast,Clear,Light Van,morning 06-11
+TR-00533,0,0.1421,0.04366,False,Southwest,Severe Storm,Articulated,evening 18-22
+TR-00534,0,0.13534,0.04434,False,Southeast,Fog,Light Van,night 00-05
+TR-00535,1,0.0744,0.04066,False,Midwest,Snow,Light Van,evening 18-22
+TR-00536,0,0.06781,0.03667,False,Southwest,Clear,missing,missing
+TR-00537,0,0.63951,0.31568,False,Midwest,Light Rain,Light Van,missing
+TR-00538,0,0.07342,0.02066,False,Southeast,Clear,Light Van,night 00-05
+TR-00539,1,0.14033,0.03964,False,Southeast,Clear,Light Van,morning 06-11
+TR-00540,0,0.15409,0.04159,False,Southeast,Severe Storm,Light Van,morning 06-11
+TR-00541,0,0.10565,0.04434,False,Midwest,Clear,Light Van,morning 06-11
+TR-00542,0,0.09983,0.04079,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00543,0,0.10202,0.04352,False,Midwest,Clear,Light Van,night 00-05
+TR-00544,0,0.13214,0.04051,False,Northeast,Clear,Light Van,morning 06-11
+TR-00545,0,0.20659,0.04339,False,Northeast,Clear,Refrigerated,afternoon 12-17
+TR-00546,1,0.9205,0.90137,True,Northeast,Fog,Light Van,evening 18-22
+TR-00547,1,0.97485,0.97473,True,Southwest,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00548,0,0.07596,0.04079,False,Northeast,Snow,Medium Rigid,morning 06-11
+TR-00549,1,0.96079,0.95799,True,Southeast,Fog,Heavy Rigid,afternoon 12-17
+TR-00550,0,0.20072,0.04379,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00551,0,0.11397,0.04066,False,Southwest,missing,Light Van,morning 06-11
+TR-00552,0,0.1462,0.0458,False,Southwest,Clear,Light Van,evening 18-22
+TR-00553,0,0.11862,0.03446,False,Southwest,Clear,Light Van,night 00-05
+TR-00554,0,0.13662,0.03858,False,Southeast,Clear,Light Van,night 00-05
+TR-00555,0,0.15969,0.04252,False,Midwest,Clear,Light Van,morning 06-11
+TR-00556,0,0.15329,0.04252,False,Northeast,Snow,Light Van,afternoon 12-17
+TR-00557,1,0.70431,0.52778,True,Southwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00558,0,0.24808,0.04366,False,Mountain,Clear,Heavy Rigid,afternoon 12-17
+TR-00559,0,0.33232,0.05472,False,Southeast,Clear,Light Van,evening 18-22
+TR-00560,1,0.97637,0.98062,True,Southwest,Heavy Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00561,0,0.15403,0.04347,False,Northeast,Clear,Medium Rigid,morning 06-11
+TR-00562,1,0.76886,0.65376,False,West Coast,Snow,Heavy Rigid,morning 06-11
+TR-00563,1,0.09914,0.04594,False,Midwest,Snow,Light Van,night 00-05
+TR-00564,0,0.44475,0.10099,False,West Coast,Severe Storm,Light Van,afternoon 12-17
+TR-00565,0,0.18412,0.04146,False,Southeast,Clear,Light Van,morning 06-11
+TR-00566,0,0.07131,0.04199,False,West Coast,Clear,Light Van,morning 06-11
+TR-00567,0,0.27479,0.04179,False,Northeast,Clear,Refrigerated,missing
+TR-00568,0,0.30411,0.09097,False,West Coast,Clear,Light Van,missing
+TR-00569,0,0.12351,0.04507,False,Midwest,Clear,Light Van,night 00-05
+TR-00570,0,0.13573,0.04594,False,Southeast,Light Rain,Light Van,evening 18-22
+TR-00571,0,0.24585,0.04594,False,West Coast,Clear,Articulated,morning 06-11
+TR-00572,1,0.95897,0.95799,True,Northeast,Heavy Rain,missing,missing
+TR-00573,1,0.9631,0.95799,True,Southeast,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00574,1,0.96613,0.95807,True,West Coast,Light Rain,Articulated,evening 18-22
+TR-00575,0,0.02842,0.0,False,West Coast,Clear,Articulated,evening 18-22
+TR-00576,0,0.18115,0.04401,False,West Coast,Clear,Light Van,morning 06-11
+TR-00577,1,0.9512,0.95799,True,West Coast,Snow,Light Van,evening 18-22
+TR-00578,0,0.11585,0.03892,False,Southeast,Clear,Light Van,evening 18-22
+TR-00579,0,0.17957,0.04594,False,Southwest,Snow,Heavy Rigid,afternoon 12-17
+TR-00580,0,0.15637,0.04339,False,Midwest,Clear,Light Van,night 00-05
+TR-00581,0,0.05081,0.02,False,Southeast,Clear,Light Van,morning 06-11
+TR-00582,0,0.13562,0.02186,False,Midwest,Clear,Light Van,morning 06-11
+TR-00583,0,0.16654,0.04252,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00584,0,0.1057,0.04179,False,Southeast,Clear,Light Van,morning 06-11
+TR-00585,0,0.03882,0.0208,False,Northeast,Clear,Heavy Rigid,evening 18-22
+TR-00586,1,0.95328,0.95354,True,West Coast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00587,0,0.09277,0.04278,False,Southwest,Clear,Light Van,evening 18-22
+TR-00588,0,0.23622,0.04626,True,Southeast,Clear,Light Van,afternoon 12-17
+TR-00589,0,0.10726,0.03606,False,Northeast,Severe Storm,Medium Rigid,afternoon 12-17
+TR-00590,0,0.14034,0.04278,False,Southwest,Clear,Refrigerated,night 00-05
+TR-00591,0,0.23505,0.04507,False,Midwest,Clear,Refrigerated,afternoon 12-17
+TR-00592,0,0.05872,0.03413,False,Midwest,Clear,Refrigerated,night 00-05
+TR-00593,0,0.10769,0.03892,False,West Coast,Clear,Light Van,evening 18-22
+TR-00594,0,0.24854,0.04468,False,West Coast,Severe Storm,Light Van,afternoon 12-17
+TR-00595,0,0.08974,0.04265,False,Southeast,missing,Light Van,morning 06-11
+TR-00596,0,0.18204,0.04366,False,Midwest,Clear,Light Van,evening 18-22
+TR-00597,1,0.96227,0.95087,True,West Coast,Snow,Heavy Rigid,afternoon 12-17
+TR-00598,0,0.06756,0.04079,False,Mountain,Clear,Light Van,night 00-05
+TR-00599,0,0.18281,0.04066,False,West Coast,Clear,missing,night 00-05
+TR-00600,0,0.1438,0.04179,False,Midwest,Clear,Light Van,evening 18-22
+TR-00601,0,0.19436,0.0467,False,Southwest,Clear,missing,evening 18-22
+TR-00602,0,0.16751,0.04401,False,Southwest,Clear,Light Van,evening 18-22
+TR-00603,0,0.11415,0.04434,False,Southeast,Clear,Light Van,night 00-05
+TR-00604,1,0.43707,0.0984,False,Midwest,Fog,Articulated,night 00-05
+TR-00605,0,0.09354,0.04385,False,Northeast,missing,Light Van,missing
+TR-00606,0,0.18274,0.04339,False,Northeast,Clear,Light Van,night 00-05
+TR-00607,0,0.30183,0.0462,False,Midwest,Clear,missing,afternoon 12-17
+TR-00608,1,0.14057,0.04192,False,Northeast,Clear,Light Van,missing
+TR-00609,0,0.104,0.04278,False,Northeast,Clear,Medium Rigid,afternoon 12-17
+TR-00610,0,0.24024,0.0467,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00611,0,0.19324,0.04227,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00612,0,0.27124,0.04626,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00613,0,0.3773,0.05472,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00614,0,0.18715,0.04339,False,Midwest,Snow,Light Van,afternoon 12-17
+TR-00615,0,0.14033,0.04686,False,Midwest,Snow,Light Van,night 00-05
+TR-00616,0,0.12988,0.04461,False,Mountain,Heavy Rain,Light Van,missing
+TR-00617,0,0.10338,0.04471,False,West Coast,missing,Light Van,night 00-05
+TR-00618,0,0.11253,0.04471,False,Southwest,Clear,Medium Rigid,evening 18-22
+TR-00619,0,0.11664,0.04066,False,Mountain,Clear,Light Van,morning 06-11
+TR-00620,0,0.3149,0.04522,False,Northeast,missing,Light Van,afternoon 12-17
+TR-00621,0,0.24104,0.04179,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00622,0,0.16829,0.03964,False,Southwest,Clear,Heavy Rigid,afternoon 12-17
+TR-00623,1,0.9827,0.97794,True,Southwest,Fog,Articulated,evening 18-22
+TR-00624,0,0.59739,0.2457,True,Southwest,Clear,Light Van,afternoon 12-17
+TR-00625,0,0.1388,0.04507,False,Southeast,Clear,Light Van,night 00-05
+TR-00626,0,0.44725,0.05472,False,Northeast,Heavy Rain,missing,afternoon 12-17
+TR-00627,0,0.4402,0.09111,False,West Coast,missing,Medium Rigid,evening 18-22
+TR-00628,0,0.1745,0.04347,False,Midwest,Clear,Light Van,morning 06-11
+TR-00629,0,0.08156,0.03361,False,Southwest,Clear,missing,evening 18-22
+TR-00630,1,0.8666,0.86748,True,West Coast,Clear,Light Van,afternoon 12-17
+TR-00631,0,0.18141,0.04471,False,Southeast,Clear,Light Van,morning 06-11
+TR-00632,0,0.07243,0.04159,False,Southwest,Clear,Light Van,morning 06-11
+TR-00633,0,0.12597,0.04179,False,West Coast,Clear,Light Van,night 00-05
+TR-00634,0,0.10895,0.04252,False,West Coast,Clear,Light Van,night 00-05
+TR-00635,0,0.1137,0.04051,False,Southwest,Clear,Light Van,evening 18-22
+TR-00636,0,0.12554,0.03964,False,Northeast,Clear,Light Van,night 00-05
+TR-00637,0,0.16466,0.04352,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00638,0,0.11722,0.03892,False,Southwest,Clear,Light Van,evening 18-22
+TR-00639,1,0.92454,0.94569,True,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-00640,0,0.11418,0.04321,True,Midwest,Clear,missing,night 00-05
+TR-00641,1,0.05363,0.04192,False,West Coast,Clear,Light Van,morning 06-11
+TR-00642,0,0.7643,0.59173,False,Midwest,Clear,Medium Rigid,evening 18-22
+TR-00643,0,0.10092,0.04401,False,Southeast,Clear,Medium Rigid,evening 18-22
+TR-00644,0,0.06974,0.02,False,West Coast,Clear,Light Van,morning 06-11
+TR-00645,0,0.0754,0.04079,False,Southwest,Clear,Light Van,evening 18-22
+TR-00646,0,0.18871,0.04179,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00647,0,0.06628,0.03834,False,Midwest,Snow,Light Van,night 00-05
+TR-00648,0,0.1452,0.04594,False,Southwest,Clear,Light Van,night 00-05
+TR-00649,0,0.24749,0.04339,False,Midwest,Clear,Heavy Rigid,afternoon 12-17
+TR-00650,0,0.13839,0.04321,False,Midwest,Severe Storm,Light Van,evening 18-22
+TR-00651,0,0.03207,0.03667,False,Southeast,Light Rain,Refrigerated,afternoon 12-17
+TR-00652,0,0.24981,0.04192,False,West Coast,Clear,Refrigerated,night 00-05
+TR-00653,0,0.11888,0.04252,False,Midwest,Light Rain,Light Van,morning 06-11
+TR-00654,1,0.80573,0.77283,True,Southwest,Clear,Articulated,afternoon 12-17
+TR-00655,0,0.07827,0.04265,False,Midwest,Light Rain,Light Van,evening 18-22
+TR-00656,0,0.15272,0.048,False,Mountain,Clear,Light Van,morning 06-11
+TR-00657,1,0.11072,0.04507,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00658,0,0.21618,0.05911,False,Midwest,Clear,Light Van,night 00-05
+TR-00659,0,0.1674,0.04265,False,Midwest,Clear,missing,night 00-05
+TR-00660,1,0.97975,0.98106,True,Midwest,Heavy Rain,Articulated,23:00 (clipped/capped hour)
+TR-00661,0,0.1466,0.04278,False,West Coast,Light Rain,Heavy Rigid,night 00-05
+TR-00662,0,0.15657,0.04146,False,Southwest,Clear,Light Van,night 00-05
+TR-00663,0,0.21847,0.04366,False,Northeast,Clear,Light Van,morning 06-11
+TR-00664,0,0.10388,0.04265,False,West Coast,Clear,Light Van,evening 18-22
+TR-00665,0,0.17578,0.04252,False,Southeast,Clear,Heavy Rigid,afternoon 12-17
+TR-00666,0,0.1131,0.03229,False,Southwest,Clear,Articulated,night 00-05
+TR-00667,1,0.78913,0.67231,True,West Coast,Snow,Light Van,23:00 (clipped/capped hour)
+TR-00668,0,0.17899,0.04339,False,Midwest,missing,Light Van,morning 06-11
+TR-00669,1,0.66,0.40476,True,Mountain,Clear,Articulated,morning 06-11
+TR-00670,0,0.2024,0.04495,False,West Coast,Clear,Light Van,evening 18-22
+TR-00671,1,0.73214,0.52647,False,Southeast,Severe Storm,Refrigerated,evening 18-22
+TR-00672,1,0.85787,0.8471,True,Southwest,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00673,0,0.21495,0.04339,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00674,0,0.15714,0.04471,False,Midwest,Clear,missing,night 00-05
+TR-00675,1,0.9474,0.95902,True,Midwest,Severe Storm,Refrigerated,afternoon 12-17
+TR-00676,0,0.18485,0.04434,False,Southwest,Clear,Light Van,morning 06-11
+TR-00677,0,0.10582,0.03964,False,Midwest,Clear,Light Van,evening 18-22
+TR-00678,1,0.9597,0.95042,True,Midwest,Fog,Medium Rigid,evening 18-22
+TR-00679,0,0.08682,0.04321,False,Southwest,Clear,Light Van,missing
+TR-00680,0,0.15859,0.04179,False,Southeast,Clear,Light Van,night 00-05
+TR-00681,0,0.10616,0.04507,False,Midwest,Clear,Refrigerated,night 00-05
+TR-00682,0,0.15282,0.04594,False,Northeast,Light Rain,Heavy Rigid,afternoon 12-17
+TR-00683,0,0.08828,0.03892,True,West Coast,Clear,Refrigerated,morning 06-11
+TR-00684,0,0.43725,0.07292,False,Southeast,Light Rain,Light Van,evening 18-22
+TR-00685,0,0.18503,0.04461,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00686,0,0.13425,0.04471,False,Southeast,Clear,Articulated,morning 06-11
+TR-00687,0,0.08509,0.04079,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00688,0,0.09188,0.04401,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00689,0,0.98749,0.98799,True,Midwest,Heavy Rain,Refrigerated,afternoon 12-17
+TR-00690,0,0.09523,0.03892,False,Northeast,Clear,Light Van,morning 06-11
+TR-00691,0,0.17659,0.04179,False,West Coast,Clear,Light Van,evening 18-22
+TR-00692,0,0.08116,0.02066,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00693,0,0.18744,0.04507,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00694,0,0.10024,0.04385,False,Southwest,Clear,Light Van,morning 06-11
+TR-00695,0,0.10607,0.04507,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00696,0,0.11747,0.04066,False,Southwest,Clear,Light Van,morning 06-11
+TR-00697,1,0.97211,0.96439,True,Southwest,Severe Storm,Medium Rigid,morning 06-11
+TR-00698,1,0.96356,0.96943,True,Southeast,Snow,missing,missing
+TR-00699,0,0.12659,0.04146,False,Southeast,missing,missing,morning 06-11
+TR-00700,0,0.10295,0.04347,False,Midwest,Snow,Light Van,morning 06-11
+TR-00701,0,0.07814,0.04507,False,Southwest,Light Rain,Light Van,missing
+TR-00702,0,0.04911,0.02988,False,Southeast,Clear,Heavy Rigid,afternoon 12-17
+TR-00703,0,0.20876,0.04728,False,Southwest,Clear,Light Van,morning 06-11
+TR-00704,0,0.09273,0.02321,False,Midwest,Clear,Light Van,night 00-05
+TR-00705,0,0.19818,0.03926,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00706,0,0.10272,0.04385,False,Midwest,Clear,Light Van,evening 18-22
+TR-00707,0,0.07976,0.02321,False,Southeast,Fog,Light Van,evening 18-22
+TR-00708,1,0.89484,0.89281,True,Midwest,Snow,Articulated,evening 18-22
+TR-00709,0,0.52843,0.21111,False,West Coast,Severe Storm,Light Van,evening 18-22
+TR-00710,0,0.12106,0.04312,False,Southeast,Clear,Light Van,night 00-05
+TR-00711,1,0.62463,0.28472,False,Northeast,Heavy Rain,missing,afternoon 12-17
+TR-00712,0,0.04787,0.02988,False,Northeast,Clear,Light Van,night 00-05
+TR-00713,0,0.24334,0.04647,False,Southwest,Clear,Light Van,morning 06-11
+TR-00714,0,0.04434,0.04192,False,Northeast,Clear,Heavy Rigid,afternoon 12-17
+TR-00715,0,0.17165,0.04352,False,Southeast,Clear,Articulated,morning 06-11
+TR-00716,0,0.36333,0.05669,False,Mountain,Snow,Refrigerated,afternoon 12-17
+TR-00717,0,0.13249,0.04192,False,Northeast,Snow,Light Van,afternoon 12-17
+TR-00718,0,0.20678,0.04163,False,Southeast,Clear,Light Van,missing
+TR-00719,0,0.20149,0.04461,False,Midwest,Clear,Medium Rigid,afternoon 12-17
+TR-00720,0,0.11487,0.04192,False,Southwest,Clear,Light Van,morning 06-11
+TR-00721,0,0.08755,0.04146,True,West Coast,Clear,Light Van,night 00-05
+TR-00722,0,0.05842,0.02066,False,Southeast,Clear,Medium Rigid,morning 06-11
+TR-00723,0,0.123,0.04401,False,Southwest,Clear,Light Van,morning 06-11
+TR-00724,0,0.2459,0.04146,True,Southeast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00725,0,0.0615,0.04278,False,West Coast,Clear,missing,afternoon 12-17
+TR-00726,0,0.20569,0.04507,False,Midwest,missing,Light Van,evening 18-22
+TR-00727,0,0.17481,0.04252,False,Southwest,Clear,Light Van,evening 18-22
+TR-00728,0,0.04662,0.04159,False,Midwest,Clear,Light Van,night 00-05
+TR-00729,0,0.06892,0.03964,False,West Coast,missing,Light Van,night 00-05
+TR-00730,0,0.23661,0.0462,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00731,0,0.81416,0.77287,True,Midwest,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-00732,1,0.91223,0.89672,True,West Coast,Fog,Light Van,missing
+TR-00733,1,0.95953,0.96168,True,Southwest,Fog,Refrigerated,missing
+TR-00734,0,0.09758,0.02321,False,Southwest,Clear,Heavy Rigid,night 00-05
+TR-00735,0,0.11113,0.03892,False,West Coast,Clear,Light Van,evening 18-22
+TR-00736,0,0.11973,0.04146,False,Southeast,Clear,Light Van,evening 18-22
+TR-00737,0,0.14945,0.04427,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00738,0,0.10677,0.04079,False,Midwest,Clear,Articulated,morning 06-11
+TR-00739,0,0.12433,0.04051,False,West Coast,Clear,Heavy Rigid,afternoon 12-17
+TR-00740,0,0.10594,0.04079,False,West Coast,missing,Light Van,night 00-05
+TR-00741,1,0.80747,0.64444,False,West Coast,Light Rain,Heavy Rigid,afternoon 12-17
+TR-00742,0,0.11627,0.04352,False,Southeast,Snow,Light Van,night 00-05
+TR-00743,0,0.19612,0.04857,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00744,0,0.10133,0.04265,True,Midwest,Heavy Rain,Light Van,morning 06-11
+TR-00745,1,0.97774,0.98333,True,Southeast,Severe Storm,Articulated,missing
+TR-00746,0,0.13914,0.04282,False,Southwest,Clear,Light Van,night 00-05
+TR-00747,0,0.76212,0.60714,True,Northeast,Fog,Light Van,afternoon 12-17
+TR-00748,1,0.82417,0.65412,True,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-00749,1,0.98027,0.97727,True,Southeast,Clear,Articulated,evening 18-22
+TR-00750,0,0.11788,0.03892,False,Southeast,Clear,Light Van,morning 06-11
+TR-00751,1,0.98121,0.9784,True,Northeast,Heavy Rain,Articulated,23:00 (clipped/capped hour)
+TR-00752,0,0.29112,0.04179,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-00753,1,0.7666,0.66487,False,Midwest,Snow,Heavy Rigid,afternoon 12-17
+TR-00754,0,0.23915,0.04507,False,Southeast,Clear,Light Van,morning 06-11
+TR-00755,0,0.16115,0.04594,False,Northeast,Fog,Heavy Rigid,evening 18-22
+TR-00756,0,0.18606,0.04533,False,Northeast,Clear,Heavy Rigid,afternoon 12-17
+TR-00757,1,0.974,0.96419,True,Northeast,Fog,Articulated,23:00 (clipped/capped hour)
+TR-00758,0,0.13164,0.04533,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00759,0,0.14643,0.04647,False,Northeast,missing,Light Van,afternoon 12-17
+TR-00760,0,0.15433,0.04434,False,Mountain,Snow,Medium Rigid,night 00-05
+TR-00761,0,0.05353,0.02321,True,Midwest,Fog,Light Van,morning 06-11
+TR-00762,0,0.16834,0.04078,False,Midwest,missing,Light Van,evening 18-22
+TR-00763,1,0.92856,0.95799,True,Northeast,Severe Storm,Light Van,23:00 (clipped/capped hour)
+TR-00764,0,0.13776,0.04379,False,Midwest,Fog,Light Van,missing
+TR-00765,0,0.17865,0.04379,False,Northeast,Clear,missing,evening 18-22
+TR-00766,0,0.17961,0.04252,False,Midwest,Light Rain,Medium Rigid,night 00-05
+TR-00767,0,0.38425,0.10078,False,West Coast,Fog,Light Van,afternoon 12-17
+TR-00768,0,0.06275,0.02273,False,Midwest,Clear,Medium Rigid,evening 18-22
+TR-00769,0,0.18032,0.04339,False,West Coast,Severe Storm,Light Van,night 00-05
+TR-00770,0,0.08912,0.04434,False,Midwest,Clear,Light Van,night 00-05
+TR-00771,0,0.47236,0.17277,True,Midwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00772,0,0.15774,0.04621,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00773,0,0.22492,0.04647,False,Southwest,Light Rain,Light Van,morning 06-11
+TR-00774,1,0.11247,0.04066,False,Southwest,Clear,Light Van,night 00-05
+TR-00775,0,0.09983,0.03964,False,Midwest,Clear,Light Van,morning 06-11
+TR-00776,1,0.91915,0.94995,True,Midwest,Snow,Heavy Rigid,afternoon 12-17
+TR-00777,1,0.92182,0.92702,True,Southwest,Fog,Refrigerated,afternoon 12-17
+TR-00778,0,0.08714,0.02273,False,Midwest,Heavy Rain,Light Van,afternoon 12-17
+TR-00779,0,0.12972,0.04051,False,Northeast,Clear,Light Van,morning 06-11
+TR-00780,0,0.5368,0.20204,True,Mountain,Clear,Light Van,evening 18-22
+TR-00781,0,0.24259,0.04267,False,Southwest,Snow,Light Van,morning 06-11
+TR-00782,1,0.96932,0.97248,True,West Coast,Snow,Heavy Rigid,evening 18-22
+TR-00783,1,0.89281,0.92056,True,West Coast,Heavy Rain,Refrigerated,afternoon 12-17
+TR-00784,0,0.10663,0.04066,False,West Coast,Light Rain,Refrigerated,night 00-05
+TR-00785,1,0.96942,0.95042,True,Southwest,missing,Refrigerated,afternoon 12-17
+TR-00786,0,0.11717,0.04347,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00787,0,0.09281,0.04199,False,Northeast,Clear,Light Van,night 00-05
+TR-00788,0,0.07323,0.03229,False,Northeast,Clear,Medium Rigid,evening 18-22
+TR-00789,0,0.0679,0.04146,False,West Coast,Severe Storm,Light Van,evening 18-22
+TR-00790,0,0.03264,0.03774,False,Southwest,Clear,Medium Rigid,evening 18-22
+TR-00791,1,0.09745,0.04079,False,Midwest,Clear,Light Van,night 00-05
+TR-00792,0,0.07959,0.02273,False,Midwest,Clear,Light Van,night 00-05
+TR-00793,0,0.22245,0.04533,False,Northeast,Clear,Articulated,afternoon 12-17
+TR-00794,0,0.1736,0.04347,False,Mountain,Snow,Light Van,afternoon 12-17
+TR-00795,1,0.97318,0.98106,True,Northeast,Snow,Refrigerated,afternoon 12-17
+TR-00796,0,0.16764,0.04265,False,Southeast,Clear,missing,morning 06-11
+TR-00797,0,0.07539,0.02321,False,Northeast,Clear,Light Van,night 00-05
+TR-00798,1,0.98308,0.97207,True,Mountain,Snow,Articulated,23:00 (clipped/capped hour)
+TR-00799,0,0.34194,0.08253,False,West Coast,Light Rain,Medium Rigid,afternoon 12-17
+TR-00800,0,0.21718,0.04533,False,Southeast,Severe Storm,Heavy Rigid,night 00-05
+TR-00801,0,0.34306,0.04461,False,Southeast,Clear,Light Van,missing
+TR-00802,0,0.13965,0.04252,False,Southeast,Fog,Light Van,evening 18-22
+TR-00803,0,0.11717,0.04594,False,Midwest,Clear,Medium Rigid,morning 06-11
+TR-00804,1,0.74682,0.52778,True,Southwest,Heavy Rain,Refrigerated,23:00 (clipped/capped hour)
+TR-00805,0,0.03946,0.02113,False,Midwest,missing,Light Van,afternoon 12-17
+TR-00806,1,0.97328,0.98062,True,West Coast,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00807,0,0.08736,0.04401,False,Southeast,Clear,Light Van,evening 18-22
+TR-00808,0,0.10301,0.04471,False,Southeast,Clear,Medium Rigid,morning 06-11
+TR-00809,0,0.0422,0.01778,False,Northeast,Clear,missing,night 00-05
+TR-00810,0,0.17894,0.04339,False,Southeast,missing,missing,afternoon 12-17
+TR-00811,1,0.96258,0.95042,True,Northeast,missing,Refrigerated,afternoon 12-17
+TR-00812,0,0.14173,0.04066,False,Southwest,Clear,Light Van,evening 18-22
+TR-00813,0,0.24123,0.04427,False,Mountain,Clear,Medium Rigid,afternoon 12-17
+TR-00814,0,0.13363,0.04321,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00815,0,0.15117,0.04321,False,Northeast,Clear,Light Van,morning 06-11
+TR-00816,1,0.97764,0.97794,True,Southwest,Severe Storm,Refrigerated,evening 18-22
+TR-00817,1,0.96742,0.97453,True,Northeast,Light Rain,Medium Rigid,evening 18-22
+TR-00818,0,0.93873,0.94589,True,Southwest,Clear,Refrigerated,23:00 (clipped/capped hour)
+TR-00819,0,0.41392,0.09964,True,Midwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00820,0,0.13787,0.04461,False,Midwest,Clear,Heavy Rigid,evening 18-22
+TR-00821,1,0.02199,0.0,False,Northeast,Clear,Articulated,morning 06-11
+TR-00822,0,0.09804,0.04051,True,Mountain,Clear,Light Van,night 00-05
+TR-00823,0,0.1585,0.04265,False,West Coast,Clear,Light Van,missing
+TR-00824,0,0.08611,0.04385,False,Southwest,Snow,Light Van,night 00-05
+TR-00825,0,0.12307,0.04252,False,Midwest,Severe Storm,Light Van,missing
+TR-00826,1,0.89458,0.85586,True,Southwest,Heavy Rain,Medium Rigid,morning 06-11
+TR-00827,0,0.06925,0.04199,False,West Coast,Clear,Light Van,evening 18-22
+TR-00828,0,0.1643,0.04637,False,Southeast,Clear,Light Van,night 00-05
+TR-00829,0,0.08326,0.04079,False,Southeast,Severe Storm,missing,afternoon 12-17
+TR-00830,1,0.94865,0.94688,True,Northeast,Heavy Rain,missing,23:00 (clipped/capped hour)
+TR-00831,0,0.15254,0.04066,False,West Coast,Light Rain,Light Van,night 00-05
+TR-00832,0,0.05457,0.02066,False,Southeast,Fog,Light Van,night 00-05
+TR-00833,0,0.11932,0.03964,False,West Coast,Severe Storm,Light Van,evening 18-22
+TR-00834,0,0.06673,0.03964,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00835,1,0.98644,1.0,True,Southwest,Snow,Medium Rigid,23:00 (clipped/capped hour)
+TR-00836,1,0.95224,0.95818,True,Southeast,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-00837,0,0.17196,0.04352,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00838,0,0.25384,0.04647,True,Southwest,Severe Storm,Light Van,night 00-05
+TR-00839,0,0.98022,0.97453,True,Southeast,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00840,0,0.15259,0.04159,False,Midwest,Clear,missing,missing
+TR-00841,0,0.14511,0.04434,False,Northeast,Clear,Heavy Rigid,night 00-05
+TR-00842,0,0.10077,0.04066,False,Southeast,Heavy Rain,Light Van,morning 06-11
+TR-00843,0,0.07044,0.04265,False,Southeast,Clear,Heavy Rigid,night 00-05
+TR-00844,0,0.10681,0.03911,False,Northeast,Clear,Light Van,morning 06-11
+TR-00845,0,0.16751,0.04339,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00846,0,0.19367,0.04159,False,West Coast,Clear,missing,morning 06-11
+TR-00847,0,0.12049,0.04051,False,Southwest,Fog,Light Van,evening 18-22
+TR-00848,0,0.02554,0.01333,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00849,0,0.20098,0.04179,False,Midwest,missing,Light Van,afternoon 12-17
+TR-00850,1,0.94644,0.93987,True,Midwest,missing,Refrigerated,23:00 (clipped/capped hour)
+TR-00851,0,0.02831,0.02079,False,Southeast,Clear,Light Van,evening 18-22
+TR-00852,0,0.31512,0.04711,False,Midwest,Clear,Light Van,morning 06-11
+TR-00853,0,0.37077,0.09964,True,West Coast,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00854,0,0.13034,0.02557,False,Midwest,Clear,missing,morning 06-11
+TR-00855,0,0.12165,0.04434,False,West Coast,Clear,Medium Rigid,morning 06-11
+TR-00856,0,0.13883,0.04434,False,Midwest,Clear,Articulated,afternoon 12-17
+TR-00857,0,0.37687,0.07186,False,Mountain,missing,Light Van,evening 18-22
+TR-00858,0,0.16667,0.04621,False,Southeast,Clear,Light Van,evening 18-22
+TR-00859,0,0.15011,0.04051,False,Mountain,Fog,Light Van,morning 06-11
+TR-00860,1,0.94602,0.94688,True,Southeast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00861,0,0.0874,0.04066,False,West Coast,Clear,missing,night 00-05
+TR-00862,0,0.36292,0.05472,False,Southeast,missing,Light Van,afternoon 12-17
+TR-00863,0,0.21747,0.04179,True,West Coast,Light Rain,Light Van,missing
+TR-00864,1,0.97788,0.98086,True,Southeast,Severe Storm,Heavy Rigid,evening 18-22
+TR-00865,0,0.23632,0.04192,False,Southeast,Clear,Light Van,morning 06-11
+TR-00866,0,0.21774,0.04533,False,Southwest,Clear,Heavy Rigid,night 00-05
+TR-00867,0,0.14325,0.04051,False,Northeast,Heavy Rain,Articulated,morning 06-11
+TR-00868,1,0.95885,0.98086,True,Northeast,Heavy Rain,Heavy Rigid,afternoon 12-17
+TR-00869,1,0.90949,0.96148,True,Southwest,Clear,Articulated,23:00 (clipped/capped hour)
+TR-00870,0,0.15731,0.04179,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-00871,0,0.08623,0.03778,False,West Coast,Clear,Light Van,night 00-05
+TR-00872,0,0.13006,0.04079,False,Southeast,Heavy Rain,Light Van,morning 06-11
+TR-00873,0,0.15051,0.04773,False,Southwest,Clear,Light Van,morning 06-11
+TR-00874,0,0.12559,0.04051,False,Southwest,Clear,Medium Rigid,night 00-05
+TR-00875,0,0.13778,0.0467,False,Southeast,Clear,Light Van,evening 18-22
+TR-00876,1,0.88091,0.89026,True,Northeast,Severe Storm,Light Van,23:00 (clipped/capped hour)
+TR-00877,0,0.05841,0.02066,False,Northeast,Clear,Light Van,morning 06-11
+TR-00878,0,0.22278,0.0467,False,Southeast,Clear,Light Van,missing
+TR-00879,0,0.15297,0.04179,False,Midwest,Clear,Light Van,morning 06-11
+TR-00880,0,0.17714,0.04468,False,Northeast,Clear,Articulated,morning 06-11
+TR-00881,0,0.17189,0.04192,False,Northeast,Clear,Light Van,missing
+TR-00882,0,0.40259,0.09244,False,Southeast,Snow,Light Van,afternoon 12-17
+TR-00883,1,0.98091,0.96181,True,Midwest,Heavy Rain,Heavy Rigid,evening 18-22
+TR-00884,1,0.97401,0.95521,True,Southeast,Snow,Refrigerated,23:00 (clipped/capped hour)
+TR-00885,1,0.97543,0.98333,True,Midwest,Severe Storm,Refrigerated,evening 18-22
+TR-00886,0,0.09896,0.04352,False,Northeast,Heavy Rain,Light Van,morning 06-11
+TR-00887,0,0.21335,0.04461,False,West Coast,Clear,Refrigerated,night 00-05
+TR-00888,0,0.28044,0.04366,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00889,0,0.56775,0.16236,False,Northeast,Snow,Light Van,afternoon 12-17
+TR-00890,0,0.18293,0.04773,False,Southwest,Clear,Light Van,evening 18-22
+TR-00891,1,0.96972,0.97473,True,Southwest,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-00892,0,0.13802,0.04265,False,Southeast,Light Rain,Light Van,night 00-05
+TR-00893,0,0.25939,0.05911,False,Southeast,missing,missing,night 00-05
+TR-00894,0,0.05085,0.03333,False,West Coast,Clear,missing,morning 06-11
+TR-00895,0,0.17804,0.04434,True,Southwest,Light Rain,Light Van,evening 18-22
+TR-00896,0,0.12241,0.04427,False,Southeast,Light Rain,Light Van,night 00-05
+TR-00897,0,0.19357,0.04213,False,Northeast,Snow,Light Van,night 00-05
+TR-00898,0,0.17207,0.03964,False,Southwest,Clear,missing,afternoon 12-17
+TR-00899,0,0.09108,0.04079,False,Southeast,Clear,Light Van,evening 18-22
+TR-00900,0,0.02136,0.0,False,Midwest,Snow,Light Van,night 00-05
+TR-00901,0,0.06068,0.02321,False,Southwest,Clear,Refrigerated,night 00-05
+TR-00902,0,0.16754,0.04427,False,Midwest,Clear,Light Van,night 00-05
+TR-00903,0,0.07629,0.04079,False,Mountain,missing,Heavy Rigid,afternoon 12-17
+TR-00904,0,0.14728,0.04146,False,West Coast,Clear,Light Van,evening 18-22
+TR-00905,0,0.11926,0.04507,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00906,0,0.07406,0.03892,False,Mountain,Clear,Light Van,night 00-05
+TR-00907,0,0.08014,0.03606,False,Southeast,Light Rain,Heavy Rigid,afternoon 12-17
+TR-00908,0,0.14273,0.04278,False,Southwest,Clear,Refrigerated,morning 06-11
+TR-00909,1,0.44028,0.08597,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00910,0,0.12122,0.04379,False,Northeast,Heavy Rain,Light Van,afternoon 12-17
+TR-00911,0,0.21003,0.0483,False,Northeast,Clear,Light Van,night 00-05
+TR-00912,1,0.88739,0.94995,True,Northeast,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00913,1,0.96855,0.96677,True,West Coast,Light Rain,Medium Rigid,23:00 (clipped/capped hour)
+TR-00914,0,0.68261,0.42413,True,Southwest,Clear,Light Van,evening 18-22
+TR-00915,0,0.19456,0.04461,False,Southeast,Clear,Light Van,evening 18-22
+TR-00916,0,0.02502,0.0,False,Southwest,Clear,Light Van,night 00-05
+TR-00917,0,0.06351,0.03858,False,Southeast,Clear,Light Van,morning 06-11
+TR-00918,1,0.93739,0.90105,True,Mountain,Light Rain,Refrigerated,23:00 (clipped/capped hour)
+TR-00919,0,0.31478,0.05656,False,Midwest,Light Rain,Light Van,morning 06-11
+TR-00920,0,0.10091,0.04066,False,Mountain,Clear,Light Van,night 00-05
+TR-00921,0,0.14839,0.04051,False,Mountain,Clear,Light Van,morning 06-11
+TR-00922,0,0.3248,0.04267,False,Mountain,Fog,Light Van,missing
+TR-00923,0,0.05317,0.04079,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00924,0,0.26067,0.04743,False,West Coast,Clear,Articulated,night 00-05
+TR-00925,0,0.18544,0.04594,False,Southwest,Clear,Light Van,morning 06-11
+TR-00926,0,0.16797,0.04339,False,Southwest,Clear,Light Van,morning 06-11
+TR-00927,0,0.16555,0.04192,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00928,1,0.18607,0.04339,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00929,0,0.24976,0.04533,False,Northeast,Clear,Light Van,morning 06-11
+TR-00930,0,0.16731,0.04594,False,Northeast,Clear,Light Van,night 00-05
+TR-00931,1,0.87437,0.74242,True,Northeast,Clear,Articulated,23:00 (clipped/capped hour)
+TR-00932,0,0.03524,0.04159,False,Southwest,Clear,Light Van,evening 18-22
+TR-00933,0,0.1619,0.04347,False,Midwest,Clear,Light Van,morning 06-11
+TR-00934,0,0.0348,0.03242,True,Midwest,Clear,Light Van,night 00-05
+TR-00935,0,0.15299,0.04686,False,Midwest,Clear,Light Van,morning 06-11
+TR-00936,0,0.17067,0.04533,False,West Coast,Light Rain,Heavy Rigid,morning 06-11
+TR-00937,0,0.1787,0.04366,True,Northeast,Clear,Light Van,morning 06-11
+TR-00938,0,0.1295,0.04352,False,Midwest,Clear,Light Van,night 00-05
+TR-00939,0,0.07844,0.04265,False,Southwest,Clear,Light Van,evening 18-22
+TR-00940,0,0.09514,0.03964,False,Southeast,missing,Light Van,morning 06-11
+TR-00941,0,0.06551,0.03908,False,Southwest,Clear,Refrigerated,night 00-05
+TR-00942,0,0.1322,0.03964,False,Southwest,Fog,Light Van,morning 06-11
+TR-00943,1,0.10468,0.03991,False,West Coast,Clear,missing,afternoon 12-17
+TR-00944,0,0.16265,0.0467,False,Northeast,Heavy Rain,Light Van,night 00-05
+TR-00945,0,0.17182,0.04379,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00946,0,0.0925,0.04321,False,Midwest,Clear,Light Van,evening 18-22
+TR-00947,0,0.15266,0.03892,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00948,0,0.10732,0.04278,False,Midwest,Clear,Refrigerated,morning 06-11
+TR-00949,0,0.12954,0.04179,False,Northeast,Clear,Refrigerated,morning 06-11
+TR-00950,0,0.14052,0.04471,False,Southeast,Light Rain,Light Van,afternoon 12-17
+TR-00951,1,0.95417,0.96943,True,Midwest,Snow,Medium Rigid,23:00 (clipped/capped hour)
+TR-00952,0,0.1612,0.04265,False,Southeast,Clear,Medium Rigid,afternoon 12-17
+TR-00953,1,0.06437,0.03892,False,Southwest,missing,Refrigerated,evening 18-22
+TR-00954,0,0.05981,0.03858,False,Mountain,Clear,Light Van,morning 06-11
+TR-00955,0,0.14379,0.04594,False,Southwest,Clear,Light Van,morning 06-11
+TR-00956,0,0.17081,0.04773,False,West Coast,Clear,Light Van,morning 06-11
+TR-00957,1,0.18959,0.05788,False,Northeast,missing,Light Van,afternoon 12-17
+TR-00958,0,0.17043,0.04159,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00959,0,0.67547,0.44003,False,West Coast,Severe Storm,Medium Rigid,afternoon 12-17
+TR-00960,0,0.16112,0.04347,False,Southeast,Clear,Light Van,morning 06-11
+TR-00961,0,0.09016,0.04265,False,Midwest,Clear,missing,afternoon 12-17
+TR-00962,0,0.25716,0.04468,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-00963,0,0.15624,0.04352,False,Northeast,Clear,Light Van,night 00-05
+TR-00964,1,0.97365,0.97794,True,Southeast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00965,0,0.15957,0.04179,False,Southeast,missing,Light Van,morning 06-11
+TR-00966,1,0.94294,0.95455,True,Midwest,Heavy Rain,Articulated,afternoon 12-17
+TR-00967,0,0.11189,0.04471,False,Southwest,Clear,Light Van,morning 06-11
+TR-00968,0,0.22951,0.04468,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00969,0,0.17212,0.04427,False,West Coast,Clear,Heavy Rigid,evening 18-22
+TR-00970,0,0.09576,0.03964,False,Northeast,Clear,Light Van,evening 18-22
+TR-00971,0,0.4047,0.15681,True,Southwest,Severe Storm,missing,23:00 (clipped/capped hour)
+TR-00972,0,0.17194,0.04352,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00973,0,0.14388,0.04773,False,Midwest,Clear,Light Van,evening 18-22
+TR-00974,0,0.10594,0.04434,False,Midwest,Clear,Medium Rigid,morning 06-11
+TR-00975,1,0.96097,0.95042,True,Southwest,Severe Storm,Light Van,23:00 (clipped/capped hour)
+TR-00976,0,0.14384,0.04401,False,Northeast,Light Rain,Light Van,night 00-05
+TR-00977,0,0.91942,0.94589,True,Southwest,Clear,Refrigerated,23:00 (clipped/capped hour)
+TR-00978,1,0.90818,0.93919,True,West Coast,Severe Storm,Light Van,23:00 (clipped/capped hour)
+TR-00979,0,0.17373,0.04179,False,Southwest,Clear,Light Van,evening 18-22
+TR-00980,0,0.12873,0.04252,False,Southwest,Clear,Refrigerated,night 00-05
+TR-00981,0,0.12992,0.04401,False,Southeast,Severe Storm,Light Van,night 00-05
+TR-00982,0,0.20389,0.04434,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-00983,0,0.21009,0.0483,False,Southwest,Clear,missing,missing
+TR-00984,0,0.19269,0.04461,False,Southeast,Snow,Light Van,afternoon 12-17
+TR-00985,0,0.12689,0.03964,False,Midwest,Clear,Light Van,evening 18-22
+TR-00986,1,0.93104,0.9453,True,Southwest,Clear,Articulated,23:00 (clipped/capped hour)
+TR-00987,0,0.0693,0.04278,False,Northeast,Light Rain,Light Van,evening 18-22
+TR-00988,0,0.43591,0.0828,True,Midwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-00989,0,0.07458,0.04016,False,West Coast,missing,Medium Rigid,evening 18-22
+TR-00990,0,0.22349,0.0462,False,Southwest,Clear,Light Van,morning 06-11
+TR-00991,0,0.18025,0.04352,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-00992,0,0.38048,0.25157,False,West Coast,missing,Light Van,night 00-05
+TR-00993,0,0.08656,0.04146,False,Northeast,Clear,Light Van,night 00-05
+TR-00994,0,0.13271,0.0458,False,Midwest,Fog,Light Van,night 00-05
+TR-00995,1,0.95436,0.95042,True,Southeast,Clear,Medium Rigid,afternoon 12-17
+TR-00996,1,0.9753,0.98106,True,West Coast,Light Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-00997,0,0.13348,0.04507,False,Northeast,Severe Storm,Light Van,missing
+TR-00998,0,0.40385,0.07742,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-00999,0,0.10404,0.03778,False,Northeast,Snow,Light Van,afternoon 12-17
+TR-01000,0,0.1225,0.04434,False,Southwest,Clear,Light Van,night 00-05
+TR-01001,0,0.24713,0.04163,True,Southeast,Heavy Rain,Light Van,morning 06-11
+TR-01002,0,0.24523,0.04179,False,Southeast,Clear,Articulated,evening 18-22
+TR-01003,1,0.97866,0.96173,True,Northeast,Fog,Heavy Rigid,afternoon 12-17
+TR-01004,1,0.97128,0.95813,True,Southwest,Heavy Rain,Medium Rigid,evening 18-22
+TR-01005,0,0.12636,0.04179,False,West Coast,Light Rain,Light Van,morning 06-11
+TR-01006,0,0.08338,0.04159,False,Midwest,Clear,Light Van,evening 18-22
+TR-01007,1,0.11431,0.04066,False,West Coast,Clear,Heavy Rigid,night 00-05
+TR-01008,0,0.40109,0.04533,False,Midwest,Clear,Light Van,missing
+TR-01009,0,0.15917,0.04366,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01010,0,0.11091,0.04051,False,Northeast,Clear,Light Van,morning 06-11
+TR-01011,0,0.20676,0.04312,False,Midwest,Fog,Light Van,missing
+TR-01012,0,0.09071,0.04594,False,Northeast,Snow,Medium Rigid,evening 18-22
+TR-01013,1,0.74675,0.52098,True,Mountain,Severe Storm,Light Van,evening 18-22
+TR-01014,0,0.16585,0.04146,False,Southeast,Snow,Light Van,night 00-05
+TR-01015,0,0.17437,0.03964,False,Southwest,Severe Storm,missing,evening 18-22
+TR-01016,0,0.13766,0.04401,False,West Coast,Clear,Light Van,evening 18-22
+TR-01017,0,0.13804,0.04401,False,Mountain,Clear,Light Van,missing
+TR-01018,0,0.12838,0.04051,False,Southwest,Fog,Light Van,morning 06-11
+TR-01019,0,0.0733,0.02066,False,West Coast,Clear,Light Van,morning 06-11
+TR-01020,0,0.41835,0.15305,False,Northeast,Clear,missing,afternoon 12-17
+TR-01021,0,0.21748,0.04447,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01022,0,0.03368,0.02079,False,Southwest,Clear,Light Van,evening 18-22
+TR-01023,0,0.14892,0.04339,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01024,1,0.96463,0.95334,True,Northeast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01025,0,0.29931,0.04192,False,Northeast,Clear,Heavy Rigid,morning 06-11
+TR-01026,0,0.19876,0.04461,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01027,0,0.142,0.04352,False,West Coast,Clear,Light Van,evening 18-22
+TR-01028,1,0.9616,0.95799,True,Northeast,Snow,Medium Rigid,afternoon 12-17
+TR-01029,0,0.11552,0.04339,False,Southwest,Clear,Light Van,night 00-05
+TR-01030,1,0.96837,0.98086,True,Midwest,Fog,Medium Rigid,afternoon 12-17
+TR-01031,0,0.09119,0.04339,False,West Coast,Fog,Refrigerated,evening 18-22
+TR-01032,0,0.0906,0.03778,False,West Coast,Clear,Light Van,morning 06-11
+TR-01033,0,0.2581,0.0398,False,West Coast,Light Rain,Light Van,afternoon 12-17
+TR-01034,0,0.10099,0.04146,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01035,0,0.14125,0.04434,False,Southwest,Clear,Heavy Rigid,morning 06-11
+TR-01036,0,0.12853,0.04533,False,Southeast,Clear,Refrigerated,afternoon 12-17
+TR-01037,0,0.36217,0.04647,False,Southeast,Clear,Refrigerated,afternoon 12-17
+TR-01038,0,0.12738,0.04347,False,Northeast,missing,Light Van,morning 06-11
+TR-01039,0,0.18324,0.04507,False,Southwest,missing,Light Van,evening 18-22
+TR-01040,0,0.35997,0.05915,True,Southeast,Clear,Medium Rigid,evening 18-22
+TR-01041,0,0.02322,0.0,False,Midwest,Clear,Light Van,night 00-05
+TR-01042,0,0.08282,0.04321,False,Midwest,Severe Storm,Light Van,afternoon 12-17
+TR-01043,0,0.06873,0.02321,False,Southeast,Clear,Light Van,evening 18-22
+TR-01044,0,0.10067,0.04179,False,West Coast,Clear,Light Van,morning 06-11
+TR-01045,0,0.6692,0.53333,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-01046,0,0.18422,0.0462,False,West Coast,Clear,Light Van,morning 06-11
+TR-01047,0,0.70779,0.52647,True,Northeast,Clear,Light Van,evening 18-22
+TR-01048,0,0.09539,0.02321,False,Southwest,Clear,missing,afternoon 12-17
+TR-01049,1,0.95953,0.95856,True,Midwest,Severe Storm,Light Van,afternoon 12-17
+TR-01050,1,0.15536,0.04401,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01051,0,0.15521,0.04252,False,Southeast,Clear,Medium Rigid,morning 06-11
+TR-01052,0,0.13887,0.04146,False,Northeast,Clear,Light Van,evening 18-22
+TR-01053,0,0.31776,0.0446,False,Southwest,Clear,missing,night 00-05
+TR-01054,0,0.11736,0.04321,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01055,0,0.18853,0.02326,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01056,0,0.18249,0.04252,False,Southeast,Fog,Refrigerated,night 00-05
+TR-01057,0,0.09621,0.04051,False,Midwest,missing,Light Van,missing
+TR-01058,0,0.15636,0.04401,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01059,0,0.14942,0.04401,False,Northeast,Clear,Light Van,evening 18-22
+TR-01060,0,0.08882,0.04278,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01061,0,0.18193,0.04773,False,Northeast,Clear,Light Van,night 00-05
+TR-01062,0,0.17538,0.04773,False,Southwest,Clear,Light Van,night 00-05
+TR-01063,0,0.45039,0.0949,True,Northeast,Clear,Light Van,evening 18-22
+TR-01064,0,0.08766,0.03606,False,Southeast,Clear,Light Van,night 00-05
+TR-01065,0,0.07009,0.03858,False,Northeast,Clear,Medium Rigid,night 00-05
+TR-01066,0,0.18718,0.04265,False,West Coast,Clear,Light Van,evening 18-22
+TR-01067,0,0.17887,0.04507,False,Southeast,Clear,Light Van,night 00-05
+TR-01068,0,0.09951,0.04401,False,West Coast,Light Rain,Light Van,afternoon 12-17
+TR-01069,1,0.17299,0.04647,False,Southeast,Heavy Rain,Light Van,night 00-05
+TR-01070,0,0.55497,0.2457,False,Northeast,Snow,Light Van,evening 18-22
+TR-01071,0,0.08386,0.03606,False,Midwest,Clear,Light Van,evening 18-22
+TR-01072,0,0.12378,0.04079,False,West Coast,Clear,Medium Rigid,evening 18-22
+TR-01073,1,0.95192,0.95799,True,West Coast,Light Rain,Refrigerated,23:00 (clipped/capped hour)
+TR-01074,1,0.97071,0.9784,True,Northeast,Heavy Rain,Articulated,23:00 (clipped/capped hour)
+TR-01075,0,0.03346,0.0208,True,Southwest,Clear,Light Van,night 00-05
+TR-01076,0,0.17355,0.04339,False,Northeast,Clear,Light Van,missing
+TR-01077,1,0.98217,0.98387,True,Midwest,Severe Storm,Medium Rigid,evening 18-22
+TR-01078,0,0.68217,0.33108,True,Northeast,Clear,Light Van,evening 18-22
+TR-01079,0,0.14872,0.04321,False,Southeast,Clear,Light Van,evening 18-22
+TR-01080,0,0.1766,0.04312,False,Midwest,Snow,Light Van,night 00-05
+TR-01081,0,0.16349,0.04347,False,Midwest,Severe Storm,Light Van,night 00-05
+TR-01082,0,0.08248,0.04401,False,Midwest,Clear,Light Van,night 00-05
+TR-01083,0,0.06223,0.03606,False,Midwest,Clear,Light Van,evening 18-22
+TR-01084,1,0.41092,0.09379,True,West Coast,Fog,Articulated,morning 06-11
+TR-01085,1,0.94952,0.93794,True,Southeast,Fog,Refrigerated,afternoon 12-17
+TR-01086,0,0.15949,0.04339,False,Southeast,Fog,Light Van,night 00-05
+TR-01087,0,0.15634,0.04321,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01088,1,0.91233,0.89341,True,Southwest,Snow,Light Van,evening 18-22
+TR-01089,0,0.15041,0.0458,False,Southeast,Clear,Light Van,morning 06-11
+TR-01090,0,0.24058,0.04647,False,West Coast,missing,Light Van,afternoon 12-17
+TR-01091,0,0.22106,0.04179,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01092,0,0.1278,0.04312,False,Southeast,Clear,Light Van,evening 18-22
+TR-01093,0,0.20578,0.04533,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01094,0,0.12249,0.04352,False,Southwest,Clear,Light Van,morning 06-11
+TR-01095,0,0.09397,0.04265,False,West Coast,Clear,Light Van,morning 06-11
+TR-01096,0,0.19018,0.04192,False,Midwest,Clear,Light Van,evening 18-22
+TR-01097,0,0.17071,0.04265,False,Mountain,Light Rain,Refrigerated,morning 06-11
+TR-01098,0,0.15738,0.04366,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01099,1,0.94897,0.95334,True,Midwest,Heavy Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01100,0,0.16701,0.04743,False,Northeast,Clear,Light Van,night 00-05
+TR-01101,1,0.95432,0.95552,True,Southwest,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01102,1,0.50141,0.1,True,Southwest,Clear,Light Van,evening 18-22
+TR-01103,1,0.96387,0.95145,True,Southwest,Fog,missing,23:00 (clipped/capped hour)
+TR-01104,0,0.32534,0.04281,False,West Coast,missing,Light Van,afternoon 12-17
+TR-01105,0,0.31591,0.04857,False,Southwest,Clear,missing,evening 18-22
+TR-01106,0,0.15418,0.04265,False,Midwest,Fog,Refrigerated,missing
+TR-01107,0,0.07592,0.04278,False,Northeast,Snow,Light Van,night 00-05
+TR-01108,0,0.05907,0.03413,False,Mountain,Heavy Rain,Light Van,night 00-05
+TR-01109,0,0.09663,0.04401,False,Southwest,Fog,Light Van,morning 06-11
+TR-01110,0,0.13449,0.04507,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01111,0,0.11124,0.04401,False,West Coast,Clear,Refrigerated,night 00-05
+TR-01112,0,0.11549,0.04461,False,Midwest,Clear,Heavy Rigid,evening 18-22
+TR-01113,0,0.15469,0.0462,False,Southwest,missing,Light Van,night 00-05
+TR-01114,0,0.17295,0.0462,False,Midwest,Clear,Light Van,morning 06-11
+TR-01115,0,0.08484,0.04321,False,West Coast,Clear,missing,morning 06-11
+TR-01116,1,0.41793,0.06747,False,Midwest,Clear,Articulated,afternoon 12-17
+TR-01117,1,0.93143,0.94546,True,Mountain,Snow,missing,evening 18-22
+TR-01118,0,0.22068,0.04549,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01119,1,0.97546,0.96173,True,West Coast,Snow,Medium Rigid,evening 18-22
+TR-01120,0,0.26118,0.05911,True,Southeast,Heavy Rain,Light Van,evening 18-22
+TR-01121,0,0.17508,0.0467,False,Southwest,Clear,Heavy Rigid,night 00-05
+TR-01122,0,0.09919,0.02321,False,Southeast,Clear,missing,night 00-05
+TR-01123,0,0.14188,0.03858,False,Southwest,Clear,Articulated,afternoon 12-17
+TR-01124,0,0.0871,0.04159,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01125,0,0.18058,0.0446,False,Southeast,missing,Light Van,afternoon 12-17
+TR-01126,0,0.12376,0.04471,False,Southwest,Clear,Light Van,night 00-05
+TR-01127,0,0.09754,0.03964,False,Midwest,Light Rain,missing,afternoon 12-17
+TR-01128,0,0.21619,0.04857,False,West Coast,Clear,Refrigerated,afternoon 12-17
+TR-01129,0,0.08162,0.04199,False,Northeast,Clear,Light Van,evening 18-22
+TR-01130,1,0.96735,0.95667,True,Southeast,Severe Storm,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01131,0,0.16367,0.04078,True,Midwest,Severe Storm,Light Van,night 00-05
+TR-01132,0,0.11293,0.04179,False,Southeast,Clear,Light Van,evening 18-22
+TR-01133,0,0.21482,0.04594,False,West Coast,Clear,Light Van,morning 06-11
+TR-01134,0,0.12838,0.03964,False,Southeast,Clear,missing,afternoon 12-17
+TR-01135,0,0.08732,0.04265,False,Southeast,Clear,missing,morning 06-11
+TR-01136,0,0.22482,0.04533,False,Northeast,Clear,Articulated,morning 06-11
+TR-01137,0,0.69605,0.53487,True,West Coast,Heavy Rain,missing,morning 06-11
+TR-01138,1,0.05914,0.03667,False,Midwest,Clear,Light Van,evening 18-22
+TR-01139,0,0.19147,0.04066,False,Southwest,Clear,Light Van,morning 06-11
+TR-01140,1,0.932,0.94589,True,Midwest,Heavy Rain,Light Van,23:00 (clipped/capped hour)
+TR-01141,0,0.35346,0.08182,False,Northeast,Clear,Light Van,night 00-05
+TR-01142,0,0.17663,0.04621,False,Northeast,Clear,Light Van,morning 06-11
+TR-01143,1,0.96366,0.98086,True,Southeast,missing,missing,23:00 (clipped/capped hour)
+TR-01144,0,0.95545,0.94753,True,Southeast,Fog,Articulated,missing
+TR-01145,0,0.26025,0.04621,False,Mountain,Clear,Light Van,night 00-05
+TR-01146,0,0.36253,0.09588,False,Northeast,Severe Storm,Light Van,afternoon 12-17
+TR-01147,0,0.1294,0.04434,False,Northeast,Severe Storm,Light Van,morning 06-11
+TR-01148,0,0.16075,0.0462,False,Southwest,Clear,Light Van,evening 18-22
+TR-01149,0,0.13817,0.04146,False,Northeast,Clear,Light Van,night 00-05
+TR-01150,0,0.18027,0.04097,False,Midwest,Clear,Light Van,morning 06-11
+TR-01151,0,0.17261,0.04192,False,Southwest,Light Rain,Articulated,afternoon 12-17
+TR-01152,0,0.19146,0.04159,False,Northeast,Clear,Heavy Rigid,morning 06-11
+TR-01153,0,0.09392,0.04471,False,Northeast,Clear,Light Van,evening 18-22
+TR-01154,0,0.30018,0.04366,False,Southeast,Snow,Light Van,afternoon 12-17
+TR-01155,0,0.10062,0.03964,False,Northeast,Clear,Light Van,night 00-05
+TR-01156,1,0.17896,0.04252,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01157,0,0.06234,0.02186,False,Southwest,Clear,Light Van,morning 06-11
+TR-01158,1,0.94236,0.93987,True,Midwest,Heavy Rain,Heavy Rigid,evening 18-22
+TR-01159,0,0.14979,0.04447,False,Mountain,Clear,Light Van,night 00-05
+TR-01160,0,0.06353,0.03858,False,Southwest,Clear,Light Van,night 00-05
+TR-01161,1,0.97094,0.98106,True,Southwest,Light Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01162,0,0.26077,0.04366,False,Northeast,Clear,Light Van,night 00-05
+TR-01163,0,0.10924,0.04146,False,Southeast,Light Rain,Light Van,night 00-05
+TR-01164,0,0.25195,0.0462,False,Northeast,Clear,missing,missing
+TR-01165,1,0.95637,0.98062,True,West Coast,Heavy Rain,Articulated,morning 06-11
+TR-01166,0,0.12302,0.04321,False,West Coast,Clear,Light Van,evening 18-22
+TR-01167,0,0.486,0.1371,False,Southwest,Snow,Light Van,evening 18-22
+TR-01168,0,0.36844,0.05188,True,Northeast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-01169,0,0.13457,0.04401,False,Northeast,Light Rain,Light Van,evening 18-22
+TR-01170,0,0.13365,0.03964,False,Midwest,Clear,Light Van,night 00-05
+TR-01171,1,0.09169,0.04438,False,Southwest,Clear,Light Van,evening 18-22
+TR-01172,0,0.12797,0.04427,False,Northeast,Severe Storm,Light Van,missing
+TR-01173,0,0.14309,0.04434,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01174,0,0.13266,0.04613,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01175,0,0.12798,0.04471,False,Southeast,missing,Light Van,morning 06-11
+TR-01176,0,0.1212,0.04146,False,Northeast,Clear,Light Van,evening 18-22
+TR-01177,0,0.06643,0.03908,False,Southeast,Clear,Heavy Rigid,night 00-05
+TR-01178,1,0.91777,0.89506,True,West Coast,Heavy Rain,Articulated,morning 06-11
+TR-01179,0,0.17399,0.04051,False,Northeast,missing,Light Van,missing
+TR-01180,0,0.46939,0.09979,False,Midwest,Snow,Light Van,evening 18-22
+TR-01181,0,0.13087,0.04339,False,Southwest,Clear,Medium Rigid,night 00-05
+TR-01182,0,0.20634,0.04507,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01183,1,0.90295,0.93661,True,Northeast,Snow,Light Van,afternoon 12-17
+TR-01184,0,0.3472,0.06708,True,Southeast,Severe Storm,Light Van,afternoon 12-17
+TR-01185,0,0.09789,0.04066,False,Midwest,Severe Storm,Light Van,missing
+TR-01186,1,0.96538,0.98086,True,West Coast,Severe Storm,missing,23:00 (clipped/capped hour)
+TR-01187,0,0.10389,0.04594,False,Mountain,Clear,Light Van,morning 06-11
+TR-01188,0,0.04168,0.01754,False,Southeast,Clear,missing,afternoon 12-17
+TR-01189,0,0.15922,0.0462,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01190,0,0.22249,0.04507,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01191,0,0.10977,0.03858,False,Southeast,Clear,Refrigerated,afternoon 12-17
+TR-01192,0,0.09894,0.04192,False,Southeast,Clear,missing,missing
+TR-01193,0,0.16673,0.04471,False,Midwest,Clear,Medium Rigid,evening 18-22
+TR-01194,0,0.09614,0.02975,False,Northeast,missing,Light Van,afternoon 12-17
+TR-01195,1,0.95615,0.94653,True,West Coast,Snow,Light Van,evening 18-22
+TR-01196,1,0.96859,0.98106,True,Southeast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01197,0,0.1374,0.04613,False,Midwest,Fog,Light Van,night 00-05
+TR-01198,0,0.06106,0.03366,False,Midwest,Clear,Light Van,night 00-05
+TR-01199,0,0.09197,0.03964,False,West Coast,Light Rain,Light Van,night 00-05
+TR-01200,0,0.08388,0.04352,False,Southwest,Clear,Heavy Rigid,evening 18-22
+TR-01201,0,0.11286,0.04146,False,Northeast,Clear,Light Van,morning 06-11
+TR-01202,1,0.94955,0.94773,True,Midwest,Snow,missing,afternoon 12-17
+TR-01203,0,0.17745,0.04637,False,Southwest,Clear,Light Van,morning 06-11
+TR-01204,0,0.17279,0.04078,True,Southwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-01205,0,0.20578,0.04339,False,Midwest,Clear,Light Van,night 00-05
+TR-01206,0,0.0618,0.03778,False,Northeast,Clear,Light Van,evening 18-22
+TR-01207,1,0.1269,0.04347,False,Southeast,Light Rain,Light Van,afternoon 12-17
+TR-01208,1,0.77298,0.53492,True,Northeast,Clear,missing,evening 18-22
+TR-01209,0,0.11954,0.02321,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01210,0,0.10416,0.04401,False,West Coast,missing,Light Van,night 00-05
+TR-01211,0,0.39368,0.09588,False,Northeast,Snow,Light Van,evening 18-22
+TR-01212,0,0.10262,0.04594,False,Southeast,Clear,Light Van,morning 06-11
+TR-01213,0,0.33821,0.04647,False,Northeast,Clear,Light Van,morning 06-11
+TR-01214,0,0.08988,0.04159,False,West Coast,Clear,Heavy Rigid,evening 18-22
+TR-01215,1,0.9709,0.97473,True,Southeast,Snow,missing,missing
+TR-01216,0,0.10986,0.04265,False,West Coast,Heavy Rain,Light Van,night 00-05
+TR-01217,0,0.52099,0.17745,False,West Coast,Light Rain,Light Van,evening 18-22
+TR-01218,0,0.18882,0.05656,False,Midwest,Clear,Refrigerated,morning 06-11
+TR-01219,0,0.09321,0.04434,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01220,0,0.22068,0.04326,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01221,1,0.97127,0.95375,True,Northeast,Clear,Refrigerated,evening 18-22
+TR-01222,0,0.11439,0.04379,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01223,0,0.1532,0.04352,False,Midwest,missing,Light Van,evening 18-22
+TR-01224,0,0.09611,0.04312,False,Northeast,Clear,Refrigerated,evening 18-22
+TR-01225,0,0.20093,0.04179,False,Northeast,Clear,Refrigerated,afternoon 12-17
+TR-01226,1,0.05568,0.03754,False,Southeast,Clear,Articulated,morning 06-11
+TR-01227,0,0.09713,0.03519,False,Northeast,Clear,Articulated,night 00-05
+TR-01228,0,0.12915,0.04199,False,Southwest,Light Rain,Light Van,morning 06-11
+TR-01229,0,0.11621,0.04179,False,Midwest,Clear,missing,morning 06-11
+TR-01230,0,0.16734,0.04339,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01231,0,0.10722,0.03606,False,Northeast,Clear,Light Van,morning 06-11
+TR-01232,0,0.12988,0.04051,False,West Coast,Clear,Light Van,morning 06-11
+TR-01233,0,0.18279,0.04192,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01234,0,0.92188,0.96148,True,Midwest,Clear,Articulated,23:00 (clipped/capped hour)
+TR-01235,0,0.22988,0.04427,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01236,0,0.09511,0.03858,False,Midwest,Clear,Light Van,night 00-05
+TR-01237,1,0.98083,0.97161,True,Southeast,Snow,Heavy Rigid,morning 06-11
+TR-01238,0,0.12417,0.04252,False,Midwest,Snow,missing,morning 06-11
+TR-01239,0,0.19042,0.04163,False,Northeast,Clear,Light Van,night 00-05
+TR-01240,0,0.15232,0.04252,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01241,0,0.11756,0.04252,False,Southwest,Clear,Light Van,morning 06-11
+TR-01242,0,0.24303,0.04427,False,Southeast,Clear,Light Van,missing
+TR-01243,0,0.21202,0.04149,False,Southwest,Clear,Light Van,morning 06-11
+TR-01244,0,0.0948,0.04321,False,Southeast,missing,Light Van,afternoon 12-17
+TR-01245,0,0.54419,0.23203,False,Southwest,Heavy Rain,Light Van,evening 18-22
+TR-01246,0,0.0742,0.03858,False,West Coast,Clear,Light Van,morning 06-11
+TR-01247,0,0.0758,0.04312,False,West Coast,Clear,Light Van,evening 18-22
+TR-01248,0,0.76519,0.60577,False,Midwest,Light Rain,Articulated,evening 18-22
+TR-01249,0,0.17651,0.04621,False,West Coast,Clear,Articulated,night 00-05
+TR-01250,0,0.29655,0.04743,False,Midwest,Snow,Light Van,morning 06-11
+TR-01251,0,0.27546,0.04704,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01252,0,0.10582,0.045,False,Midwest,Clear,Light Van,night 00-05
+TR-01253,0,0.11515,0.04252,False,Northeast,Clear,Light Van,evening 18-22
+TR-01254,1,0.94394,0.93781,True,Southwest,Light Rain,Articulated,afternoon 12-17
+TR-01255,0,0.18048,0.04468,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01256,0,0.80068,0.65231,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01257,0,0.1078,0.03892,False,Southwest,Clear,Light Van,night 00-05
+TR-01258,0,0.08946,0.04192,False,Midwest,Light Rain,Light Van,night 00-05
+TR-01259,1,0.13564,0.04078,False,Northeast,Clear,Light Van,night 00-05
+TR-01260,1,0.86869,0.87962,True,Northeast,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-01261,0,0.14504,0.04159,False,Southeast,Clear,Refrigerated,night 00-05
+TR-01262,1,0.98179,0.9784,True,Southwest,Severe Storm,missing,23:00 (clipped/capped hour)
+TR-01263,0,0.05461,0.03333,False,Southeast,Clear,Light Van,evening 18-22
+TR-01264,0,0.10346,0.04385,False,West Coast,Clear,Articulated,night 00-05
+TR-01265,0,0.08509,0.04265,False,West Coast,Clear,Light Van,night 00-05
+TR-01266,0,0.11522,0.04199,False,Southwest,Clear,Refrigerated,morning 06-11
+TR-01267,0,0.23646,0.0441,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01268,0,0.13434,0.04312,False,Southwest,Clear,missing,morning 06-11
+TR-01269,0,0.06251,0.03446,False,West Coast,Clear,Heavy Rigid,morning 06-11
+TR-01270,0,0.13441,0.04321,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01271,0,0.16752,0.04594,False,Northeast,Clear,Light Van,evening 18-22
+TR-01272,0,0.0846,0.04192,False,West Coast,Clear,Heavy Rigid,night 00-05
+TR-01273,0,0.06268,0.04159,False,Southeast,missing,Light Van,morning 06-11
+TR-01274,0,0.06397,0.04199,False,Southwest,missing,Light Van,afternoon 12-17
+TR-01275,1,0.86575,0.86602,True,Southwest,Severe Storm,missing,23:00 (clipped/capped hour)
+TR-01276,1,0.96382,0.96493,True,Midwest,missing,Refrigerated,23:00 (clipped/capped hour)
+TR-01277,0,0.13232,0.04252,False,Midwest,Clear,Light Van,evening 18-22
+TR-01278,0,0.12159,0.04097,False,Northeast,Clear,Light Van,evening 18-22
+TR-01279,1,0.97888,0.99367,True,Mountain,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01280,1,0.93339,0.94589,True,Southeast,missing,Medium Rigid,afternoon 12-17
+TR-01281,0,0.21204,0.04647,False,Midwest,Severe Storm,Light Van,morning 06-11
+TR-01282,0,0.13527,0.03862,False,Southeast,Snow,Light Van,afternoon 12-17
+TR-01283,0,0.21387,0.05669,True,Southwest,Clear,Light Van,morning 06-11
+TR-01284,0,0.25418,0.04698,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01285,0,0.13157,0.04347,False,Southwest,Clear,Light Van,morning 06-11
+TR-01286,0,0.48607,0.15452,False,Midwest,Light Rain,Light Van,night 00-05
+TR-01287,0,0.07516,0.03653,False,West Coast,Light Rain,Light Van,morning 06-11
+TR-01288,1,0.95402,0.94396,True,Southeast,Heavy Rain,Light Van,afternoon 12-17
+TR-01289,0,0.09632,0.03892,False,Southeast,Clear,Light Van,night 00-05
+TR-01290,0,0.08856,0.03653,False,Southwest,Clear,Light Van,morning 06-11
+TR-01291,1,0.9207,0.95799,True,Southeast,Clear,Articulated,afternoon 12-17
+TR-01292,0,0.18307,0.04066,False,Northeast,Clear,Medium Rigid,evening 18-22
+TR-01293,0,0.06926,0.02687,False,Midwest,Clear,Light Van,night 00-05
+TR-01294,1,0.95994,0.95354,True,Midwest,Light Rain,Light Van,evening 18-22
+TR-01295,0,0.0922,0.04321,False,Mountain,Clear,Light Van,morning 06-11
+TR-01296,1,0.96275,0.95799,True,West Coast,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01297,0,0.24175,0.04594,False,Southwest,Clear,Light Van,night 00-05
+TR-01298,0,0.18505,0.04613,False,West Coast,Severe Storm,Light Van,night 00-05
+TR-01299,1,0.96383,0.9632,True,Northeast,Heavy Rain,Medium Rigid,afternoon 12-17
+TR-01300,0,0.17216,0.04637,False,Southeast,Clear,Light Van,night 00-05
+TR-01301,0,0.2749,0.05669,False,Southwest,Clear,Light Van,evening 18-22
+TR-01302,0,0.0686,0.03858,False,Southeast,Clear,Light Van,evening 18-22
+TR-01303,0,0.28256,0.06818,False,Mountain,Clear,Light Van,evening 18-22
+TR-01304,1,0.96947,0.96473,True,Southeast,Severe Storm,missing,evening 18-22
+TR-01305,0,0.08568,0.02321,True,Northeast,Clear,Light Van,morning 06-11
+TR-01306,0,0.12901,0.04078,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01307,0,0.03951,0.01778,False,Northeast,Light Rain,Light Van,evening 18-22
+TR-01308,0,0.0735,0.04265,False,Southeast,Snow,Light Van,evening 18-22
+TR-01309,0,0.06251,0.04265,False,West Coast,Fog,Light Van,evening 18-22
+TR-01310,0,0.11978,0.04146,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01311,0,0.1914,0.04401,False,Mountain,missing,Light Van,evening 18-22
+TR-01312,0,0.8168,0.73193,True,Mountain,Clear,Light Van,night 00-05
+TR-01313,0,0.07048,0.02199,True,West Coast,Fog,Light Van,evening 18-22
+TR-01314,1,0.97167,0.95714,True,Midwest,Clear,Articulated,23:00 (clipped/capped hour)
+TR-01315,0,0.12832,0.04252,False,Southwest,Clear,missing,missing
+TR-01316,0,0.15095,0.04686,False,Southeast,Clear,Light Van,evening 18-22
+TR-01317,0,0.17848,0.02066,False,West Coast,Fog,Heavy Rigid,morning 06-11
+TR-01318,0,0.11281,0.04199,False,Midwest,missing,Light Van,morning 06-11
+TR-01319,1,0.92364,0.94688,True,Northeast,Fog,Medium Rigid,23:00 (clipped/capped hour)
+TR-01320,0,0.10057,0.04252,False,Midwest,Clear,Light Van,evening 18-22
+TR-01321,0,0.20617,0.05788,False,Southeast,Light Rain,Light Van,morning 06-11
+TR-01322,1,0.0559,0.02186,False,Midwest,missing,Light Van,afternoon 12-17
+TR-01323,0,0.16418,0.04252,True,West Coast,Clear,Light Van,night 00-05
+TR-01324,1,0.98098,1.0,True,Northeast,Fog,Heavy Rigid,missing
+TR-01325,0,0.26353,0.04192,False,West Coast,missing,Light Van,afternoon 12-17
+TR-01326,0,0.15173,0.04401,False,Southwest,Clear,Light Van,morning 06-11
+TR-01327,0,0.12405,0.04265,False,Northeast,Light Rain,Light Van,night 00-05
+TR-01328,0,0.55951,0.1404,True,West Coast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-01329,1,0.98199,0.98345,True,Northeast,Severe Storm,Heavy Rigid,evening 18-22
+TR-01330,0,0.14093,0.04192,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01331,0,0.04803,0.0208,False,Midwest,Clear,missing,evening 18-22
+TR-01332,0,0.16963,0.04146,True,Midwest,missing,Light Van,afternoon 12-17
+TR-01333,0,0.11159,0.045,False,West Coast,Clear,Light Van,evening 18-22
+TR-01334,0,0.3501,0.05915,False,Southwest,Clear,Light Van,missing
+TR-01335,0,0.12712,0.04051,False,West Coast,Clear,Light Van,evening 18-22
+TR-01336,1,0.72565,0.4881,True,Midwest,Clear,Articulated,afternoon 12-17
+TR-01337,0,0.1517,0.04321,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01338,0,0.25057,0.04507,False,Midwest,Severe Storm,Light Van,missing
+TR-01339,0,0.20536,0.04702,False,Midwest,missing,Light Van,evening 18-22
+TR-01340,1,0.75747,0.58371,True,Southeast,Light Rain,Light Van,afternoon 12-17
+TR-01341,0,0.20403,0.04265,False,West Coast,Clear,Light Van,morning 06-11
+TR-01342,0,0.15368,0.04024,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01343,0,0.12087,0.04051,False,Southeast,Clear,Heavy Rigid,afternoon 12-17
+TR-01344,0,0.05856,0.03291,False,Southeast,Severe Storm,Light Van,morning 06-11
+TR-01345,0,0.24749,0.0483,False,Southwest,Clear,missing,evening 18-22
+TR-01346,0,0.12204,0.03964,False,Midwest,Snow,Light Van,missing
+TR-01347,0,0.1722,0.04146,False,Northeast,Clear,Light Van,morning 06-11
+TR-01348,1,0.091,0.03858,False,Midwest,Clear,missing,missing
+TR-01349,1,0.95885,0.96631,True,West Coast,Fog,Medium Rigid,23:00 (clipped/capped hour)
+TR-01350,0,0.07595,0.03892,False,West Coast,Severe Storm,Medium Rigid,missing
+TR-01351,1,0.1844,0.0462,False,Midwest,Clear,Medium Rigid,morning 06-11
+TR-01352,0,0.11464,0.04278,False,Midwest,Clear,Light Van,night 00-05
+TR-01353,0,0.11293,0.04385,False,Midwest,Clear,missing,evening 18-22
+TR-01354,0,0.21442,0.0464,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01355,1,0.97371,0.9542,True,Southeast,Fog,Medium Rigid,morning 06-11
+TR-01356,1,0.97758,0.97354,True,Midwest,Light Rain,Refrigerated,evening 18-22
+TR-01357,0,0.18889,0.0483,False,Northeast,Clear,Light Van,evening 18-22
+TR-01358,0,0.71288,0.57647,True,Southeast,Clear,Light Van,morning 06-11
+TR-01359,0,0.1987,0.04507,False,Southeast,Clear,Light Van,evening 18-22
+TR-01360,0,0.2442,0.04637,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01361,0,0.08508,0.04051,False,Southeast,missing,Light Van,afternoon 12-17
+TR-01362,0,0.1511,0.04533,False,Southeast,Clear,Light Van,night 00-05
+TR-01363,0,0.16919,0.04339,False,Southwest,Clear,Light Van,morning 06-11
+TR-01364,0,0.29798,0.05669,False,Midwest,Clear,missing,night 00-05
+TR-01365,1,0.87515,0.88062,True,Northeast,Snow,Refrigerated,23:00 (clipped/capped hour)
+TR-01366,0,0.07338,0.03484,False,Mountain,Clear,Light Van,morning 06-11
+TR-01367,0,0.08102,0.03778,False,Northeast,Clear,Light Van,evening 18-22
+TR-01368,0,0.24059,0.04743,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01369,0,0.15115,0.04252,False,Midwest,Clear,missing,evening 18-22
+TR-01370,1,0.47508,0.15789,False,West Coast,Clear,Refrigerated,afternoon 12-17
+TR-01371,0,0.0616,0.02079,False,Southeast,Clear,Light Van,evening 18-22
+TR-01372,0,0.13352,0.04321,False,West Coast,Clear,Heavy Rigid,night 00-05
+TR-01373,0,0.06567,0.04159,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01374,0,0.21135,0.04647,False,West Coast,Heavy Rain,Articulated,evening 18-22
+TR-01375,0,0.18347,0.04461,False,Midwest,Clear,Light Van,night 00-05
+TR-01376,0,0.1126,0.04252,False,Southeast,Clear,Light Van,night 00-05
+TR-01377,0,0.06786,0.04159,False,Midwest,Clear,Light Van,evening 18-22
+TR-01378,0,0.11123,0.03911,False,Southeast,Clear,Light Van,evening 18-22
+TR-01379,1,0.69671,0.21726,True,West Coast,Clear,missing,evening 18-22
+TR-01380,0,0.1051,0.04146,False,Southwest,Heavy Rain,Light Van,night 00-05
+TR-01381,0,0.05639,0.01778,False,Southeast,Fog,missing,morning 06-11
+TR-01382,0,0.17655,0.04427,False,Mountain,Clear,Light Van,evening 18-22
+TR-01383,0,0.04093,0.04079,False,West Coast,Severe Storm,Light Van,afternoon 12-17
+TR-01384,0,0.13969,0.04507,False,Northeast,Clear,Light Van,morning 06-11
+TR-01385,0,0.03333,0.01333,False,Northeast,Clear,Light Van,evening 18-22
+TR-01386,0,0.50689,0.08597,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-01387,1,0.97626,0.95507,True,Southeast,Fog,Medium Rigid,evening 18-22
+TR-01388,0,0.50165,0.14822,False,Southeast,Clear,Refrigerated,missing
+TR-01389,0,0.12504,0.04066,False,West Coast,Snow,Refrigerated,afternoon 12-17
+TR-01390,0,0.29534,0.04707,False,Mountain,Severe Storm,Light Van,afternoon 12-17
+TR-01391,0,0.10147,0.03892,False,Southeast,Light Rain,Light Van,morning 06-11
+TR-01392,0,0.14559,0.04051,False,Southwest,Clear,Light Van,evening 18-22
+TR-01393,0,0.15775,0.04352,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01394,0,0.10477,0.0458,False,Midwest,Clear,Articulated,morning 06-11
+TR-01395,1,0.95511,0.94396,True,West Coast,missing,missing,23:00 (clipped/capped hour)
+TR-01396,1,0.0674,0.03892,False,West Coast,Clear,Articulated,afternoon 12-17
+TR-01397,0,0.1882,0.04621,False,Midwest,Clear,Heavy Rigid,evening 18-22
+TR-01398,0,0.11188,0.04051,False,Midwest,Fog,Light Van,night 00-05
+TR-01399,1,0.95517,0.97248,True,Southwest,Fog,Heavy Rigid,afternoon 12-17
+TR-01400,0,0.11563,0.04312,False,Southwest,Clear,missing,evening 18-22
+TR-01401,0,0.1036,0.04252,False,West Coast,Light Rain,Light Van,missing
+TR-01402,0,0.13345,0.04051,False,Midwest,Clear,Light Van,night 00-05
+TR-01403,0,0.05018,0.04159,False,Southeast,Clear,Light Van,evening 18-22
+TR-01404,0,0.11825,0.04471,False,Midwest,Clear,Light Van,missing
+TR-01405,0,0.35791,0.08807,False,West Coast,Severe Storm,Light Van,evening 18-22
+TR-01406,0,0.13008,0.03991,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01407,0,0.23019,0.04385,False,Southeast,Fog,Light Van,night 00-05
+TR-01408,1,0.09605,0.04252,False,Southeast,missing,Light Van,evening 18-22
+TR-01409,0,0.09394,0.04199,False,Midwest,missing,Light Van,night 00-05
+TR-01410,0,0.32649,0.05912,False,Northeast,Clear,Light Van,missing
+TR-01411,0,0.16852,0.04252,False,West Coast,Clear,Light Van,morning 06-11
+TR-01412,0,0.0763,0.04159,False,Midwest,Clear,Light Van,morning 06-11
+TR-01413,0,0.16611,0.04163,False,West Coast,Clear,Light Van,evening 18-22
+TR-01414,0,0.19723,0.04686,False,Midwest,Clear,Light Van,night 00-05
+TR-01415,0,0.12594,0.04533,False,Midwest,Clear,Light Van,morning 06-11
+TR-01416,1,0.98457,0.97207,True,Midwest,Light Rain,Articulated,afternoon 12-17
+TR-01417,0,0.07277,0.04401,False,Northeast,Clear,missing,afternoon 12-17
+TR-01418,0,0.10142,0.04321,False,West Coast,Clear,Light Van,night 00-05
+TR-01419,0,0.11668,0.04192,False,Northeast,Clear,Articulated,evening 18-22
+TR-01420,0,0.12419,0.03892,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01421,0,0.12278,0.04079,False,Northeast,Clear,missing,night 00-05
+TR-01422,0,0.15065,0.04339,False,West Coast,Clear,Medium Rigid,evening 18-22
+TR-01423,0,0.29079,0.04461,False,Southwest,missing,Light Van,evening 18-22
+TR-01424,0,0.106,0.04321,False,West Coast,Clear,Light Van,evening 18-22
+TR-01425,0,0.20925,0.04179,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01426,1,0.86944,0.91727,True,Southwest,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-01427,0,0.06335,0.03242,False,Southeast,Clear,Light Van,night 00-05
+TR-01428,0,0.1272,0.04265,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01429,0,0.11972,0.04352,False,Southeast,Clear,Light Van,evening 18-22
+TR-01430,0,0.21444,0.04159,False,Southeast,Clear,Light Van,morning 06-11
+TR-01431,1,0.96974,0.97987,True,Mountain,Light Rain,missing,afternoon 12-17
+TR-01432,0,0.07075,0.04179,False,Southeast,missing,Heavy Rigid,evening 18-22
+TR-01433,0,0.17942,0.04533,False,Southeast,Clear,Light Van,morning 06-11
+TR-01434,0,0.12283,0.04352,False,Southeast,Clear,Light Van,morning 06-11
+TR-01435,0,0.18416,0.04159,False,Southeast,Clear,missing,afternoon 12-17
+TR-01436,0,0.16564,0.03964,False,Midwest,Clear,Light Van,morning 06-11
+TR-01437,0,0.18762,0.04366,False,Northeast,Clear,Light Van,night 00-05
+TR-01438,0,0.22078,0.04265,False,Northeast,Severe Storm,Light Van,afternoon 12-17
+TR-01439,0,0.12695,0.04401,False,Northeast,Clear,Light Van,morning 06-11
+TR-01440,0,0.05127,0.03858,False,Mountain,Clear,Light Van,evening 18-22
+TR-01441,0,0.07844,0.0323,False,Midwest,Clear,Light Van,night 00-05
+TR-01442,0,0.14129,0.04265,False,West Coast,missing,Light Van,morning 06-11
+TR-01443,0,0.16411,0.04613,False,Southwest,Severe Storm,Light Van,afternoon 12-17
+TR-01444,0,0.15292,0.04686,False,Northeast,missing,Light Van,missing
+TR-01445,1,0.91871,0.95334,True,West Coast,Snow,Heavy Rigid,afternoon 12-17
+TR-01446,1,0.9613,0.94223,True,Midwest,Fog,Refrigerated,23:00 (clipped/capped hour)
+TR-01447,0,0.14861,0.04594,False,West Coast,Light Rain,Light Van,morning 06-11
+TR-01448,0,0.4677,0.10309,True,Southwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-01449,0,0.0427,0.02921,False,West Coast,Severe Storm,missing,night 00-05
+TR-01450,0,0.22654,0.05911,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01451,0,0.10849,0.02347,False,West Coast,Clear,missing,night 00-05
+TR-01452,0,0.15364,0.04312,False,West Coast,Clear,Light Van,evening 18-22
+TR-01453,1,0.09462,0.04199,False,Northeast,Clear,Light Van,morning 06-11
+TR-01454,0,0.21434,0.04533,False,Midwest,Clear,Light Van,evening 18-22
+TR-01455,1,0.88542,0.83701,True,Southwest,Clear,Heavy Rigid,missing
+TR-01456,0,0.19252,0.04265,False,Southeast,Clear,Light Van,morning 06-11
+TR-01457,1,0.05623,0.01778,False,Midwest,Heavy Rain,Light Van,afternoon 12-17
+TR-01458,0,0.08549,0.03778,False,West Coast,Clear,Light Van,evening 18-22
+TR-01459,1,0.95727,0.95799,True,Southwest,Snow,Refrigerated,afternoon 12-17
+TR-01460,0,0.19144,0.04146,False,West Coast,Clear,Heavy Rigid,night 00-05
+TR-01461,1,0.96764,0.97042,True,West Coast,Heavy Rain,Light Van,23:00 (clipped/capped hour)
+TR-01462,0,0.20169,0.04252,False,Southeast,Clear,Articulated,evening 18-22
+TR-01463,0,0.25152,0.04938,False,Southwest,Clear,Light Van,night 00-05
+TR-01464,0,0.15843,0.04434,False,Northeast,Fog,Articulated,morning 06-11
+TR-01465,0,0.07416,0.03858,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01466,0,0.1758,0.04594,False,Midwest,missing,Light Van,afternoon 12-17
+TR-01467,1,0.92422,0.94396,True,Midwest,missing,Light Van,23:00 (clipped/capped hour)
+TR-01468,1,0.95312,0.95687,True,Southeast,missing,Heavy Rigid,evening 18-22
+TR-01469,0,0.18953,0.04507,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01470,0,0.17347,0.04647,False,Midwest,Severe Storm,Light Van,afternoon 12-17
+TR-01471,1,0.97126,0.97473,True,Southeast,Severe Storm,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01472,0,0.22521,0.04711,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01473,0,0.16842,0.04339,False,Northeast,Clear,Light Van,evening 18-22
+TR-01474,0,0.08499,0.04312,False,Southwest,Clear,Articulated,night 00-05
+TR-01475,0,0.14119,0.04594,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01476,1,0.95458,0.94688,True,Northeast,Clear,Medium Rigid,afternoon 12-17
+TR-01477,0,0.23072,0.04507,True,Southeast,Clear,Light Van,morning 06-11
+TR-01478,0,0.05781,0.02066,False,Northeast,Clear,missing,afternoon 12-17
+TR-01479,0,0.08,0.04179,False,Southwest,Fog,Articulated,evening 18-22
+TR-01480,0,0.15053,0.04471,False,West Coast,Light Rain,Medium Rigid,night 00-05
+TR-01481,0,0.16387,0.04434,False,Southeast,Clear,Light Van,night 00-05
+TR-01482,0,0.17487,0.04179,False,Northeast,Clear,Articulated,night 00-05
+TR-01483,0,0.12357,0.04146,False,Midwest,Clear,Light Van,morning 06-11
+TR-01484,0,0.12013,0.04352,False,Midwest,Clear,Light Van,morning 06-11
+TR-01485,0,0.1158,0.04066,False,Northeast,Snow,Light Van,night 00-05
+TR-01486,1,0.79566,0.575,False,Mountain,Fog,Heavy Rigid,evening 18-22
+TR-01487,0,0.08251,0.04265,False,Northeast,Severe Storm,Light Van,evening 18-22
+TR-01488,0,0.24368,0.04281,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01489,0,0.0682,0.03484,False,Midwest,missing,missing,morning 06-11
+TR-01490,0,0.20326,0.04621,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01491,1,0.95145,0.95354,True,Midwest,Snow,Heavy Rigid,evening 18-22
+TR-01492,0,0.10932,0.03964,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01493,0,0.14428,0.04146,False,West Coast,Clear,Light Van,morning 06-11
+TR-01494,0,0.30975,0.04549,False,Southwest,missing,Light Van,afternoon 12-17
+TR-01495,0,0.08626,0.03858,False,Midwest,Light Rain,Light Van,night 00-05
+TR-01496,0,0.21238,0.04468,False,Southwest,Clear,Light Van,morning 06-11
+TR-01497,0,0.30731,0.05656,False,Southwest,missing,missing,afternoon 12-17
+TR-01498,0,0.07457,0.04066,False,West Coast,Clear,Refrigerated,morning 06-11
+TR-01499,0,0.3937,0.17136,False,Mountain,Clear,Light Van,morning 06-11
+TR-01500,0,0.10233,0.03484,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01501,0,0.09977,0.04159,False,West Coast,Clear,Light Van,night 00-05
+TR-01502,0,0.12333,0.04159,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01503,1,0.96416,0.97248,True,Northeast,Light Rain,Refrigerated,23:00 (clipped/capped hour)
+TR-01504,0,0.10206,0.04352,False,Mountain,missing,Light Van,afternoon 12-17
+TR-01505,0,0.28719,0.04461,False,West Coast,Severe Storm,Articulated,morning 06-11
+TR-01506,0,0.09385,0.04199,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01507,0,0.09732,0.04312,False,Southwest,Clear,Heavy Rigid,morning 06-11
+TR-01508,1,0.27192,0.04179,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01509,0,0.11151,0.04159,False,Southeast,Clear,Light Van,evening 18-22
+TR-01510,0,0.14609,0.04594,False,West Coast,Clear,Light Van,morning 06-11
+TR-01511,0,0.59705,0.19815,False,Midwest,Fog,Light Van,evening 18-22
+TR-01512,0,0.13133,0.04401,False,Mountain,Clear,Light Van,evening 18-22
+TR-01513,0,0.11609,0.04401,False,Northeast,Clear,Light Van,night 00-05
+TR-01514,0,0.07196,0.04159,False,Northeast,Clear,Light Van,night 00-05
+TR-01515,1,0.98038,0.9784,True,Midwest,missing,missing,afternoon 12-17
+TR-01516,0,0.37653,0.09097,False,Northeast,Clear,Medium Rigid,afternoon 12-17
+TR-01517,1,0.93207,0.93919,True,Southeast,Severe Storm,Refrigerated,afternoon 12-17
+TR-01518,0,0.12252,0.04192,False,Northeast,Clear,Refrigerated,night 00-05
+TR-01519,0,0.12602,0.04613,False,Southwest,missing,Light Van,night 00-05
+TR-01520,0,0.13894,0.04613,False,Midwest,Clear,Light Van,morning 06-11
+TR-01521,0,0.08879,0.02321,False,West Coast,Severe Storm,missing,afternoon 12-17
+TR-01522,0,0.16996,0.04401,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01523,1,0.9158,0.93389,True,West Coast,Clear,missing,evening 18-22
+TR-01524,0,0.16855,0.04385,False,Northeast,Clear,Articulated,evening 18-22
+TR-01525,0,0.18005,0.04594,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01526,0,0.14101,0.04265,False,Southwest,Clear,Light Van,night 00-05
+TR-01527,0,0.19826,0.04146,False,Northeast,Light Rain,Light Van,afternoon 12-17
+TR-01528,0,0.04739,0.02242,False,Mountain,Clear,Light Van,morning 06-11
+TR-01529,0,0.14944,0.04613,False,Southwest,Clear,Light Van,evening 18-22
+TR-01530,0,0.10904,0.03778,False,Midwest,Heavy Rain,Articulated,morning 06-11
+TR-01531,1,0.97843,0.96173,True,West Coast,Fog,Refrigerated,23:00 (clipped/capped hour)
+TR-01532,1,0.60583,0.18254,True,Mountain,Clear,Articulated,23:00 (clipped/capped hour)
+TR-01533,0,0.09769,0.04401,True,Southeast,Clear,missing,23:00 (clipped/capped hour)
+TR-01534,1,0.98441,0.97207,True,Southwest,Heavy Rain,Refrigerated,missing
+TR-01535,0,0.27022,0.04702,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01536,0,0.1211,0.04594,False,Mountain,Heavy Rain,Light Van,morning 06-11
+TR-01537,0,0.1666,0.04471,False,West Coast,missing,Light Van,night 00-05
+TR-01538,1,0.94366,0.95616,True,Southwest,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-01539,0,0.55444,0.12778,True,Southeast,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-01540,0,0.71723,0.4549,False,West Coast,Fog,Medium Rigid,afternoon 12-17
+TR-01541,0,0.10097,0.04079,False,Southeast,Clear,Light Van,evening 18-22
+TR-01542,0,0.20477,0.04352,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01543,0,0.09172,0.02975,False,Southeast,Snow,Heavy Rigid,missing
+TR-01544,0,0.10844,0.03911,False,Midwest,missing,missing,morning 06-11
+TR-01545,0,0.23869,0.04522,False,West Coast,Clear,Light Van,morning 06-11
+TR-01546,0,0.18398,0.04686,False,Mountain,Clear,Light Van,morning 06-11
+TR-01547,0,0.07774,0.04146,False,Southeast,Clear,Medium Rigid,evening 18-22
+TR-01548,0,0.05245,0.03778,False,Midwest,Fog,Light Van,evening 18-22
+TR-01549,0,0.03421,0.01333,False,Southwest,Clear,Light Van,evening 18-22
+TR-01550,0,0.09511,0.04265,False,Midwest,Clear,Light Van,morning 06-11
+TR-01551,0,0.19825,0.04507,False,Northeast,Snow,Medium Rigid,morning 06-11
+TR-01552,1,0.23572,0.04366,False,Northeast,Clear,Light Van,missing
+TR-01553,0,0.12978,0.04192,False,Southeast,missing,Light Van,night 00-05
+TR-01554,0,0.36661,0.04549,False,Southeast,Clear,Light Van,evening 18-22
+TR-01555,0,0.13587,0.04621,False,Northeast,missing,Light Van,morning 06-11
+TR-01556,1,0.91241,0.94515,True,Southwest,Clear,Heavy Rigid,missing
+TR-01557,0,0.08635,0.04594,False,Southeast,Clear,Heavy Rigid,afternoon 12-17
+TR-01558,0,0.06956,0.04159,False,Northeast,Fog,Light Van,morning 06-11
+TR-01559,0,0.12124,0.04533,False,Midwest,Clear,Light Van,evening 18-22
+TR-01560,0,0.20374,0.04366,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01561,1,0.9694,0.95552,True,Midwest,Light Rain,Medium Rigid,afternoon 12-17
+TR-01562,0,0.07803,0.03964,False,Midwest,Clear,Light Van,missing
+TR-01563,0,0.23132,0.04621,False,West Coast,Clear,Light Van,morning 06-11
+TR-01564,0,0.10098,0.04024,False,West Coast,Clear,Light Van,morning 06-11
+TR-01565,0,0.12595,0.04379,False,Southeast,Light Rain,Light Van,afternoon 12-17
+TR-01566,1,0.97312,0.97254,True,Southwest,Severe Storm,Refrigerated,evening 18-22
+TR-01567,1,0.93856,0.94589,True,West Coast,Fog,Medium Rigid,23:00 (clipped/capped hour)
+TR-01568,0,0.12256,0.04352,False,Midwest,Clear,Light Van,morning 06-11
+TR-01569,0,0.11742,0.04347,False,West Coast,Clear,Light Van,evening 18-22
+TR-01570,0,0.65401,0.36878,False,Southwest,Heavy Rain,Medium Rigid,missing
+TR-01571,0,0.19916,0.0483,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01572,0,0.14036,0.04192,False,West Coast,Clear,Light Van,morning 06-11
+TR-01573,0,0.12185,0.04352,False,Southwest,Clear,Light Van,evening 18-22
+TR-01574,1,0.96359,0.95567,True,Midwest,Snow,Medium Rigid,afternoon 12-17
+TR-01575,0,0.06161,0.04079,False,Northeast,Clear,Light Van,morning 06-11
+TR-01576,0,0.09766,0.04352,False,Southeast,Heavy Rain,Light Van,morning 06-11
+TR-01577,0,0.0735,0.03241,False,West Coast,Clear,Light Van,evening 18-22
+TR-01578,0,0.22927,0.04252,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01579,0,0.39403,0.09357,False,Southwest,Clear,Heavy Rigid,afternoon 12-17
+TR-01580,0,0.29463,0.04409,False,Northeast,Clear,Light Van,missing
+TR-01581,0,0.32528,0.04512,False,Mountain,missing,Light Van,missing
+TR-01582,0,0.10507,0.04066,False,Mountain,Clear,Light Van,night 00-05
+TR-01583,0,0.15739,0.04179,False,Midwest,Clear,Light Van,missing
+TR-01584,0,0.09574,0.04146,False,Southeast,Clear,Light Van,night 00-05
+TR-01585,0,0.9069,0.914,True,Southeast,Clear,Refrigerated,afternoon 12-17
+TR-01586,1,0.09821,0.04159,False,Southwest,Fog,Light Van,night 00-05
+TR-01587,0,0.19584,0.04179,False,Northeast,Clear,Light Van,morning 06-11
+TR-01588,1,0.21118,0.04447,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01589,0,0.21708,0.04533,False,Mountain,Clear,Refrigerated,afternoon 12-17
+TR-01590,0,0.11675,0.04347,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01591,0,0.14033,0.04507,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01592,0,0.11226,0.04079,True,Northeast,Clear,Light Van,night 00-05
+TR-01593,1,0.95688,0.96168,True,Southwest,missing,Medium Rigid,23:00 (clipped/capped hour)
+TR-01594,0,0.17866,0.04265,False,West Coast,Clear,Light Van,morning 06-11
+TR-01595,0,0.19417,0.04461,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01596,0,0.11581,0.04401,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01597,1,0.41874,0.13403,False,West Coast,Clear,Light Van,morning 06-11
+TR-01598,0,0.21551,0.04265,False,Midwest,Clear,missing,afternoon 12-17
+TR-01599,1,0.97124,0.98106,True,Northeast,Light Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01600,0,0.28068,0.05915,False,West Coast,Clear,Light Van,evening 18-22
+TR-01601,0,0.17776,0.04773,False,Mountain,Clear,Light Van,evening 18-22
+TR-01602,1,0.94983,0.94589,True,Southeast,Fog,Light Van,23:00 (clipped/capped hour)
+TR-01603,0,0.26131,0.04533,False,Midwest,Clear,Light Van,night 00-05
+TR-01604,0,0.13518,0.04252,False,West Coast,Clear,Light Van,night 00-05
+TR-01605,0,0.48939,0.15548,False,Mountain,Severe Storm,Light Van,missing
+TR-01606,0,0.1849,0.04507,False,Northeast,Clear,Refrigerated,morning 06-11
+TR-01607,1,0.83033,0.75152,True,Midwest,Fog,Light Van,23:00 (clipped/capped hour)
+TR-01608,1,0.83416,0.75376,False,Southwest,Heavy Rain,Articulated,missing
+TR-01609,1,0.86525,0.7784,True,Northeast,Clear,Heavy Rigid,afternoon 12-17
+TR-01610,0,0.23603,0.04468,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01611,0,0.11869,0.04594,True,Northeast,Light Rain,Light Van,night 00-05
+TR-01612,0,0.18158,0.04507,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01613,0,0.15356,0.04265,False,Southwest,Clear,Light Van,missing
+TR-01614,0,0.1621,0.04265,False,Southwest,Clear,missing,afternoon 12-17
+TR-01615,0,0.06251,0.04312,False,Midwest,Clear,Light Van,evening 18-22
+TR-01616,0,0.28003,0.04626,False,Northeast,Clear,missing,evening 18-22
+TR-01617,0,0.08883,0.04312,False,West Coast,Light Rain,Light Van,night 00-05
+TR-01618,0,0.18785,0.04439,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01619,1,0.96918,0.96419,True,Southeast,Snow,Articulated,23:00 (clipped/capped hour)
+TR-01620,0,0.26788,0.04267,False,Mountain,Clear,Articulated,night 00-05
+TR-01621,0,0.18603,0.04339,False,Southwest,Clear,Light Van,morning 06-11
+TR-01622,0,0.12853,0.03229,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01623,0,0.05478,0.03366,False,Southeast,Clear,Refrigerated,night 00-05
+TR-01624,0,0.13162,0.04557,False,Northeast,Clear,Light Van,morning 06-11
+TR-01625,0,0.13022,0.04471,False,Midwest,Clear,Light Van,morning 06-11
+TR-01626,0,0.11976,0.04252,False,Midwest,Fog,Light Van,night 00-05
+TR-01627,0,0.08934,0.03778,False,Southeast,Severe Storm,Refrigerated,night 00-05
+TR-01628,0,0.08756,0.03964,False,West Coast,Clear,Articulated,evening 18-22
+TR-01629,0,0.07721,0.04507,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01630,0,0.09099,0.04385,False,Midwest,Clear,Light Van,night 00-05
+TR-01631,1,0.96523,0.97473,True,Southeast,Light Rain,Heavy Rigid,missing
+TR-01632,0,0.08911,0.04192,False,Southwest,Clear,Light Van,night 00-05
+TR-01633,1,0.10458,0.04507,False,Northeast,Clear,Light Van,morning 06-11
+TR-01634,0,0.14676,0.04192,False,Mountain,missing,Light Van,morning 06-11
+TR-01635,1,0.97864,0.97794,True,Southwest,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01636,0,0.18315,0.04179,False,Southwest,Clear,Medium Rigid,night 00-05
+TR-01637,0,0.27936,0.06147,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01638,0,0.14084,0.04352,False,Northeast,Clear,Light Van,morning 06-11
+TR-01639,0,0.13071,0.04321,False,Southwest,missing,Light Van,morning 06-11
+TR-01640,0,0.40368,0.05204,False,Southwest,Clear,Light Van,morning 06-11
+TR-01641,0,0.27058,0.04728,False,West Coast,Clear,Light Van,missing
+TR-01642,0,0.3422,0.06693,True,Southwest,missing,Light Van,23:00 (clipped/capped hour)
+TR-01643,0,0.11501,0.02186,False,Northeast,Light Rain,Light Van,afternoon 12-17
+TR-01644,0,0.02979,0.02079,False,Northeast,missing,Refrigerated,morning 06-11
+TR-01645,0,0.23554,0.05656,False,Midwest,Clear,Light Van,evening 18-22
+TR-01646,0,0.09995,0.03606,False,West Coast,Clear,Light Van,night 00-05
+TR-01647,0,0.07836,0.04079,False,Southwest,Clear,Light Van,night 00-05
+TR-01648,0,0.24419,0.04507,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01649,0,0.13022,0.04352,False,Southwest,Clear,Light Van,night 00-05
+TR-01650,0,0.13659,0.04252,False,West Coast,Clear,Light Van,night 00-05
+TR-01651,0,0.25051,0.04743,False,Midwest,missing,Light Van,morning 06-11
+TR-01652,0,0.08696,0.04401,False,Southeast,Clear,Articulated,morning 06-11
+TR-01653,0,0.13122,0.04339,False,Southeast,Clear,missing,morning 06-11
+TR-01654,1,0.91114,0.94589,True,Southwest,Clear,Medium Rigid,23:00 (clipped/capped hour)
+TR-01655,0,0.15924,0.04252,False,Southeast,Light Rain,Light Van,morning 06-11
+TR-01656,0,0.09489,0.02066,False,Northeast,missing,Light Van,afternoon 12-17
+TR-01657,0,0.25276,0.04533,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01658,0,0.12204,0.04533,False,Northeast,Clear,Light Van,evening 18-22
+TR-01659,1,0.76431,0.54108,True,Southwest,Fog,Light Van,evening 18-22
+TR-01660,0,0.14014,0.04066,False,Northeast,Light Rain,Light Van,morning 06-11
+TR-01661,0,0.21486,0.04339,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01662,1,0.10897,0.04321,False,Midwest,Clear,Light Van,night 00-05
+TR-01663,0,0.08894,0.04434,False,Midwest,Clear,Light Van,morning 06-11
+TR-01664,1,0.96059,0.95145,True,Midwest,Snow,Articulated,23:00 (clipped/capped hour)
+TR-01665,0,0.06739,0.04434,False,Southeast,missing,Light Van,morning 06-11
+TR-01666,0,0.01864,0.0,False,Southwest,Clear,Light Van,evening 18-22
+TR-01667,0,0.1283,0.04066,False,West Coast,Clear,Light Van,night 00-05
+TR-01668,1,0.95332,0.95383,True,Southwest,Snow,Medium Rigid,23:00 (clipped/capped hour)
+TR-01669,0,0.15442,0.04184,False,Southeast,Clear,Light Van,missing
+TR-01670,0,0.15272,0.04146,False,West Coast,Clear,Light Van,night 00-05
+TR-01671,0,0.15466,0.04499,False,Midwest,Clear,Light Van,morning 06-11
+TR-01672,0,0.18232,0.04507,False,West Coast,Clear,missing,afternoon 12-17
+TR-01673,0,0.31486,0.04267,False,West Coast,Light Rain,Light Van,evening 18-22
+TR-01674,0,0.17873,0.04347,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01675,0,0.13531,0.03964,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01676,0,0.20923,0.04702,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01677,1,0.97909,0.97354,True,Southeast,Light Rain,Refrigerated,evening 18-22
+TR-01678,0,0.1063,0.04265,False,Northeast,Clear,Light Van,missing
+TR-01679,0,0.09736,0.04312,False,West Coast,Clear,Light Van,evening 18-22
+TR-01680,0,0.18489,0.04366,False,Southwest,Clear,Light Van,morning 06-11
+TR-01681,0,0.19676,0.04339,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01682,0,0.12996,0.04159,False,West Coast,missing,Light Van,afternoon 12-17
+TR-01683,0,0.07531,0.04265,False,Northeast,Clear,Light Van,night 00-05
+TR-01684,1,0.99032,0.99367,True,West Coast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01685,0,0.11203,0.03964,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01686,0,0.15799,0.04773,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01687,1,0.09185,0.04252,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01688,0,0.13216,0.03858,False,Midwest,Clear,Light Van,evening 18-22
+TR-01689,0,0.1354,0.04434,False,Southeast,Clear,missing,night 00-05
+TR-01690,0,0.08571,0.04352,False,West Coast,Clear,Light Van,morning 06-11
+TR-01691,0,0.11914,0.04347,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01692,0,0.14704,0.04252,False,Midwest,Clear,Light Van,morning 06-11
+TR-01693,0,0.17346,0.04647,False,Southwest,Clear,Light Van,morning 06-11
+TR-01694,0,0.16922,0.04461,False,Southwest,Heavy Rain,Articulated,night 00-05
+TR-01695,0,0.11391,0.04146,False,Northeast,Clear,Medium Rigid,afternoon 12-17
+TR-01696,0,0.09631,0.04401,False,Southwest,Clear,Light Van,night 00-05
+TR-01697,0,0.17328,0.04613,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01698,0,0.20707,0.04512,False,Southeast,Light Rain,Light Van,evening 18-22
+TR-01699,0,0.18091,0.04352,False,Southwest,Clear,Light Van,morning 06-11
+TR-01700,0,0.06856,0.03778,False,West Coast,Clear,Light Van,morning 06-11
+TR-01701,1,0.95883,0.95507,True,Midwest,Fog,Articulated,23:00 (clipped/capped hour)
+TR-01702,0,0.16219,0.04184,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01703,0,0.11434,0.04471,False,Southeast,Clear,Heavy Rigid,evening 18-22
+TR-01704,1,0.97017,0.95833,True,Southeast,Light Rain,Articulated,missing
+TR-01705,0,0.07994,0.02819,False,Midwest,Clear,Light Van,night 00-05
+TR-01706,0,0.19229,0.04366,False,Midwest,Clear,Light Van,morning 06-11
+TR-01707,0,0.15438,0.04079,False,Southeast,Clear,Light Van,morning 06-11
+TR-01708,0,0.10196,0.04434,False,Midwest,Clear,Light Van,evening 18-22
+TR-01709,0,0.24605,0.04213,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01710,0,0.11631,0.04471,True,Southwest,Clear,missing,night 00-05
+TR-01711,0,0.08461,0.04146,False,Northeast,Clear,Refrigerated,evening 18-22
+TR-01712,1,0.96699,0.96497,True,Northeast,Severe Storm,missing,morning 06-11
+TR-01713,0,0.13589,0.04352,False,Southeast,Fog,Light Van,evening 18-22
+TR-01714,0,0.05519,0.04079,False,Southeast,Clear,Light Van,morning 06-11
+TR-01715,1,0.10555,0.04265,False,West Coast,Clear,Light Van,missing
+TR-01716,0,0.76972,0.56109,False,Southwest,Snow,missing,evening 18-22
+TR-01717,0,0.12659,0.04471,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-01718,0,0.23769,0.04366,False,Northeast,Severe Storm,Refrigerated,morning 06-11
+TR-01719,0,0.13814,0.045,False,Southwest,Clear,Light Van,evening 18-22
+TR-01720,0,0.09572,0.03858,False,Southeast,Severe Storm,Light Van,evening 18-22
+TR-01721,0,0.10981,0.04192,False,Northeast,Clear,Refrigerated,afternoon 12-17
+TR-01722,1,0.88505,0.94995,True,Northeast,Snow,Light Van,morning 06-11
+TR-01723,0,0.12773,0.04265,False,West Coast,Heavy Rain,Light Van,morning 06-11
+TR-01724,0,0.06143,0.04278,False,Midwest,missing,Light Van,missing
+TR-01725,0,0.07315,0.02941,False,Mountain,Clear,Light Van,evening 18-22
+TR-01726,0,0.18448,0.04339,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01727,0,0.12144,0.04066,False,West Coast,missing,Light Van,morning 06-11
+TR-01728,0,0.09447,0.04051,False,Mountain,Clear,Light Van,night 00-05
+TR-01729,1,0.94436,0.95145,True,Southwest,Light Rain,Light Van,evening 18-22
+TR-01730,1,0.96793,0.97794,True,West Coast,Light Rain,Articulated,23:00 (clipped/capped hour)
+TR-01731,0,0.10583,0.04507,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01732,0,0.05908,0.04192,False,Southeast,Clear,Light Van,night 00-05
+TR-01733,0,0.12447,0.04379,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01734,0,0.18322,0.04507,False,Southeast,Severe Storm,Light Van,morning 06-11
+TR-01735,0,0.31025,0.06194,True,Southwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-01736,0,0.30327,0.04701,False,Southeast,Snow,Light Van,afternoon 12-17
+TR-01737,0,0.27954,0.04434,False,Southeast,Clear,Light Van,morning 06-11
+TR-01738,0,0.11594,0.04321,False,Southwest,Clear,Light Van,night 00-05
+TR-01739,0,0.21578,0.04507,False,Northeast,Clear,Light Van,night 00-05
+TR-01740,0,0.13553,0.04352,False,Northeast,Clear,Light Van,evening 18-22
+TR-01741,0,0.06372,0.04192,False,Southwest,Clear,Heavy Rigid,night 00-05
+TR-01742,0,0.1367,0.04339,False,Southeast,Clear,Light Van,night 00-05
+TR-01743,0,0.06891,0.04199,False,Midwest,Clear,Light Van,morning 06-11
+TR-01744,0,0.07206,0.03484,False,Southwest,Clear,Refrigerated,evening 18-22
+TR-01745,0,0.16886,0.0458,False,Midwest,Clear,Light Van,morning 06-11
+TR-01746,0,0.16194,0.04434,False,Southwest,Clear,Light Van,night 00-05
+TR-01747,0,0.12083,0.04385,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01748,0,0.14534,0.04499,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01749,1,0.94791,0.94902,True,Southwest,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01750,0,0.06309,0.04146,False,Northeast,Clear,Light Van,evening 18-22
+TR-01751,0,0.11242,0.04066,False,West Coast,Clear,Light Van,night 00-05
+TR-01752,0,0.25312,0.04252,False,Southeast,missing,Light Van,morning 06-11
+TR-01753,0,0.07404,0.04265,False,Northeast,Fog,Medium Rigid,night 00-05
+TR-01754,0,0.08937,0.04192,False,West Coast,Clear,Light Van,night 00-05
+TR-01755,0,0.07769,0.04278,False,Southwest,Clear,Light Van,morning 06-11
+TR-01756,1,0.10031,0.03892,False,West Coast,Clear,Refrigerated,night 00-05
+TR-01757,0,0.36849,0.06368,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-01758,0,0.13585,0.04179,False,Southwest,Clear,missing,night 00-05
+TR-01759,0,0.07921,0.02066,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01760,0,0.14029,0.04321,False,Midwest,Clear,Articulated,evening 18-22
+TR-01761,0,0.27105,0.04507,False,Midwest,Snow,Heavy Rigid,morning 06-11
+TR-01762,0,0.08286,0.04401,False,Northeast,Clear,Light Van,night 00-05
+TR-01763,0,0.16502,0.04252,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01764,0,0.1169,0.04252,False,Northeast,Clear,Light Van,evening 18-22
+TR-01765,0,0.29649,0.07669,False,West Coast,Clear,Light Van,morning 06-11
+TR-01766,0,0.06882,0.02,False,Northeast,Snow,Light Van,evening 18-22
+TR-01767,0,0.35984,0.08976,False,West Coast,Clear,Light Van,evening 18-22
+TR-01768,0,0.24463,0.04507,False,West Coast,Clear,Light Van,morning 06-11
+TR-01769,0,0.13621,0.04252,False,Midwest,Clear,Heavy Rigid,afternoon 12-17
+TR-01770,0,0.34691,0.06659,True,Southeast,Heavy Rain,Light Van,23:00 (clipped/capped hour)
+TR-01771,0,0.12489,0.04339,False,Midwest,Clear,Light Van,morning 06-11
+TR-01772,0,0.20778,0.04728,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01773,0,0.13433,0.04507,False,West Coast,Clear,Light Van,evening 18-22
+TR-01774,0,0.22723,0.04326,False,Midwest,Clear,missing,afternoon 12-17
+TR-01775,0,0.06298,0.02941,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01776,1,0.97722,0.97161,True,West Coast,Light Rain,Articulated,23:00 (clipped/capped hour)
+TR-01777,0,0.17862,0.04339,False,West Coast,missing,Light Van,morning 06-11
+TR-01778,1,0.96649,0.96168,True,Midwest,Severe Storm,Medium Rigid,evening 18-22
+TR-01779,0,0.06513,0.02199,False,West Coast,Heavy Rain,Light Van,afternoon 12-17
+TR-01780,0,0.26802,0.04179,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01781,0,0.09883,0.03778,False,Northeast,Light Rain,Light Van,night 00-05
+TR-01782,0,0.40304,0.06747,True,Midwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-01783,0,0.29714,0.09964,False,Midwest,Clear,Articulated,morning 06-11
+TR-01784,1,0.95479,0.95667,True,Northeast,Heavy Rain,Refrigerated,23:00 (clipped/capped hour)
+TR-01785,0,0.13249,0.04401,False,West Coast,Clear,Medium Rigid,night 00-05
+TR-01786,0,0.08017,0.04507,False,Midwest,Severe Storm,Light Van,night 00-05
+TR-01787,0,0.0888,0.04434,False,Northeast,Clear,Light Van,evening 18-22
+TR-01788,0,0.14222,0.03964,False,Southwest,Clear,Light Van,night 00-05
+TR-01789,0,0.08299,0.04192,False,Southeast,Heavy Rain,Light Van,morning 06-11
+TR-01790,0,0.09644,0.04199,False,Midwest,missing,missing,night 00-05
+TR-01791,1,0.96391,0.95042,True,Southeast,Snow,Articulated,missing
+TR-01792,0,0.12554,0.04594,False,West Coast,Clear,Light Van,evening 18-22
+TR-01793,0,0.2134,0.04434,False,West Coast,Severe Storm,Light Van,evening 18-22
+TR-01794,0,0.54807,0.21111,False,Northeast,missing,Refrigerated,evening 18-22
+TR-01795,0,0.07971,0.04079,False,West Coast,Clear,Refrigerated,morning 06-11
+TR-01796,0,0.11533,0.04278,True,Southwest,missing,Light Van,23:00 (clipped/capped hour)
+TR-01797,1,0.96377,0.95813,True,Southwest,Clear,Medium Rigid,morning 06-11
+TR-01798,1,0.98633,0.97207,True,Northeast,missing,Medium Rigid,23:00 (clipped/capped hour)
+TR-01799,0,0.14014,0.03991,False,Midwest,Snow,Light Van,morning 06-11
+TR-01800,0,0.1206,0.04594,False,Southwest,Clear,Light Van,night 00-05
+TR-01801,0,0.07929,0.04471,False,West Coast,missing,Light Van,missing
+TR-01802,0,0.33124,0.09588,False,Southwest,Clear,Light Van,missing
+TR-01803,0,0.10169,0.04352,False,Northeast,Clear,Light Van,night 00-05
+TR-01804,0,0.08554,0.03868,False,West Coast,Clear,Light Van,evening 18-22
+TR-01805,0,0.09842,0.02066,False,West Coast,Clear,missing,evening 18-22
+TR-01806,1,0.11636,0.04471,False,West Coast,missing,Light Van,morning 06-11
+TR-01807,0,0.18624,0.04507,False,Southwest,Clear,missing,night 00-05
+TR-01808,0,0.23644,0.04434,False,Southwest,missing,Light Van,evening 18-22
+TR-01809,0,0.14176,0.04594,False,Southeast,Clear,Light Van,night 00-05
+TR-01810,0,0.11032,0.04385,False,Northeast,Clear,Articulated,morning 06-11
+TR-01811,0,0.20471,0.04881,False,Midwest,Clear,Light Van,night 00-05
+TR-01812,1,0.96823,0.98106,True,Southwest,Light Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01813,1,0.96845,0.97701,True,Southeast,Light Rain,Articulated,afternoon 12-17
+TR-01814,0,0.03264,0.02079,False,Northeast,Clear,Light Van,evening 18-22
+TR-01815,0,0.20575,0.04379,False,Midwest,Clear,Articulated,evening 18-22
+TR-01816,0,0.13761,0.03911,False,Southeast,missing,Light Van,night 00-05
+TR-01817,0,0.08115,0.03858,False,Midwest,missing,Light Van,morning 06-11
+TR-01818,0,0.1163,0.04401,False,Southeast,Clear,Light Van,morning 06-11
+TR-01819,1,0.97521,0.97473,True,Southeast,Light Rain,Light Van,evening 18-22
+TR-01820,0,0.12267,0.04265,False,Southeast,Snow,Medium Rigid,afternoon 12-17
+TR-01821,0,0.19444,0.04252,False,West Coast,Clear,Heavy Rigid,afternoon 12-17
+TR-01822,0,0.11172,0.03778,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01823,1,0.98243,0.97794,True,West Coast,Light Rain,Articulated,afternoon 12-17
+TR-01824,0,0.21358,0.04347,False,Midwest,Clear,Light Van,missing
+TR-01825,0,0.12296,0.04066,False,West Coast,Clear,Light Van,morning 06-11
+TR-01826,0,0.47352,0.1524,True,Northeast,Clear,missing,afternoon 12-17
+TR-01827,0,0.07572,0.04192,False,West Coast,Clear,Light Van,evening 18-22
+TR-01828,1,0.113,0.04146,False,Southwest,Clear,missing,afternoon 12-17
+TR-01829,0,0.19932,0.04434,False,Northeast,Clear,Light Van,morning 06-11
+TR-01830,0,0.07128,0.03484,False,Southeast,Clear,Light Van,evening 18-22
+TR-01831,0,0.08398,0.02066,False,West Coast,Clear,Light Van,morning 06-11
+TR-01832,1,0.95925,0.96602,True,Northeast,Heavy Rain,Light Van,23:00 (clipped/capped hour)
+TR-01833,0,0.10343,0.04507,False,Southwest,missing,Light Van,morning 06-11
+TR-01834,0,0.15382,0.04252,False,West Coast,Clear,Light Van,morning 06-11
+TR-01835,1,0.95573,0.95799,True,Midwest,missing,Medium Rigid,missing
+TR-01836,0,0.23598,0.04179,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01837,0,0.87439,0.93455,True,West Coast,missing,Light Van,23:00 (clipped/capped hour)
+TR-01838,0,0.08289,0.03778,False,Southwest,Clear,Light Van,evening 18-22
+TR-01839,1,0.1312,0.04379,False,Mountain,Clear,Light Van,morning 06-11
+TR-01840,0,0.2449,0.0467,False,Southeast,Light Rain,Light Van,afternoon 12-17
+TR-01841,0,0.13859,0.04366,False,West Coast,Heavy Rain,Light Van,evening 18-22
+TR-01842,0,0.04544,0.03858,False,Southeast,Light Rain,Refrigerated,afternoon 12-17
+TR-01843,0,0.15264,0.04507,False,West Coast,missing,Light Van,night 00-05
+TR-01844,0,0.11446,0.04321,False,Southeast,Clear,Light Van,morning 06-11
+TR-01845,1,0.96292,0.95736,True,Southwest,missing,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01846,0,0.0768,0.03786,False,West Coast,Clear,Refrigerated,night 00-05
+TR-01847,1,0.97587,0.97794,True,West Coast,Fog,Medium Rigid,23:00 (clipped/capped hour)
+TR-01848,0,0.1154,0.04179,False,Mountain,Clear,Light Van,evening 18-22
+TR-01849,0,0.10597,0.04507,False,Southeast,Fog,Refrigerated,evening 18-22
+TR-01850,1,0.95223,0.96168,True,Southeast,Fog,Light Van,afternoon 12-17
+TR-01851,0,0.15571,0.04339,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-01852,0,0.1228,0.04146,False,Midwest,Snow,Light Van,afternoon 12-17
+TR-01853,0,0.32157,0.05472,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01854,0,0.19521,0.04702,False,West Coast,Clear,Light Van,morning 06-11
+TR-01855,0,0.09061,0.04159,False,Midwest,Clear,Light Van,evening 18-22
+TR-01856,0,0.15187,0.04184,False,Southwest,Light Rain,Articulated,morning 06-11
+TR-01857,0,0.09874,0.04192,False,Southeast,Clear,Refrigerated,night 00-05
+TR-01858,0,0.15735,0.04594,False,Southwest,Heavy Rain,Light Van,afternoon 12-17
+TR-01859,0,0.11958,0.04146,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01860,0,0.22358,0.04533,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01861,0,0.21704,0.04366,False,Southwest,Clear,Light Van,missing
+TR-01862,1,0.96923,0.9542,True,Southeast,Heavy Rain,Refrigerated,evening 18-22
+TR-01863,0,0.2274,0.0464,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-01864,0,0.14899,0.04621,False,West Coast,Clear,Light Van,night 00-05
+TR-01865,0,0.29213,0.04434,False,Northeast,Heavy Rain,Light Van,evening 18-22
+TR-01866,0,0.04015,0.03242,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-01867,0,0.07728,0.04146,False,Northeast,Clear,Light Van,morning 06-11
+TR-01868,1,0.13488,0.04401,False,Mountain,Clear,Light Van,night 00-05
+TR-01869,0,0.09066,0.04252,False,Southwest,Clear,Light Van,night 00-05
+TR-01870,0,0.16344,0.04192,False,Northeast,Clear,Light Van,evening 18-22
+TR-01871,0,0.10978,0.02975,False,West Coast,Clear,Light Van,missing
+TR-01872,1,0.9638,0.97453,True,Midwest,Snow,Articulated,evening 18-22
+TR-01873,0,0.15964,0.04533,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01874,0,0.42374,0.07292,False,Southwest,Heavy Rain,missing,afternoon 12-17
+TR-01875,0,0.14425,0.04613,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01876,1,0.94362,0.95334,True,Southeast,Fog,Articulated,afternoon 12-17
+TR-01877,0,0.11954,0.04159,False,Northeast,Clear,Light Van,night 00-05
+TR-01878,0,0.07244,0.04079,False,Mountain,Clear,Light Van,morning 06-11
+TR-01879,0,0.35608,0.05472,False,Southeast,Clear,Refrigerated,night 00-05
+TR-01880,1,0.26338,0.04758,False,Southwest,Clear,Light Van,morning 06-11
+TR-01881,0,0.13655,0.04594,False,Mountain,Clear,Light Van,morning 06-11
+TR-01882,0,0.20054,0.04621,False,Northeast,Clear,Light Van,evening 18-22
+TR-01883,0,0.33936,0.05937,True,Southeast,Clear,Light Van,missing
+TR-01884,0,0.26452,0.06147,False,Northeast,Clear,Heavy Rigid,afternoon 12-17
+TR-01885,0,0.17582,0.04434,False,Southwest,Snow,Light Van,afternoon 12-17
+TR-01886,0,0.32045,0.04957,False,West Coast,Clear,Light Van,evening 18-22
+TR-01887,0,0.08908,0.04312,False,Southwest,Clear,Light Van,night 00-05
+TR-01888,0,0.03129,0.0208,False,Southwest,Severe Storm,Light Van,night 00-05
+TR-01889,1,0.95269,0.95799,True,West Coast,Light Rain,Medium Rigid,23:00 (clipped/capped hour)
+TR-01890,0,0.14056,0.04066,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01891,1,0.9592,0.96631,True,Southwest,Snow,Refrigerated,23:00 (clipped/capped hour)
+TR-01892,1,0.26893,0.0628,False,Southwest,Clear,Refrigerated,afternoon 12-17
+TR-01893,0,0.12706,0.04051,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-01894,0,0.14563,0.04211,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01895,0,0.15972,0.04252,False,Northeast,Clear,Light Van,evening 18-22
+TR-01896,0,0.09863,0.04312,False,Mountain,Heavy Rain,Light Van,morning 06-11
+TR-01897,1,0.19297,0.04594,False,Northeast,missing,Light Van,night 00-05
+TR-01898,0,0.09255,0.04199,False,Southeast,Clear,Light Van,morning 06-11
+TR-01899,0,0.20576,0.04427,False,West Coast,Fog,Light Van,evening 18-22
+TR-01900,1,0.83628,0.77597,True,Southeast,Light Rain,Medium Rigid,23:00 (clipped/capped hour)
+TR-01901,0,0.12772,0.04471,False,Midwest,Light Rain,Light Van,afternoon 12-17
+TR-01902,0,0.27489,0.07691,False,Midwest,Light Rain,Light Van,evening 18-22
+TR-01903,0,0.0434,0.01754,False,Northeast,Clear,Light Van,morning 06-11
+TR-01904,0,0.94923,0.95799,True,Mountain,Heavy Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01905,0,0.11263,0.04066,False,Southeast,Clear,Refrigerated,morning 06-11
+TR-01906,0,0.08372,0.03778,False,Northeast,Heavy Rain,Articulated,night 00-05
+TR-01907,0,0.05515,0.04265,False,Northeast,Light Rain,Light Van,night 00-05
+TR-01908,1,0.97375,0.96677,True,Midwest,Fog,missing,23:00 (clipped/capped hour)
+TR-01909,0,0.08301,0.04079,False,Southwest,Heavy Rain,Light Van,night 00-05
+TR-01910,0,0.16367,0.04637,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01911,0,0.05059,0.04159,False,Midwest,Clear,Medium Rigid,morning 06-11
+TR-01912,0,0.30602,0.04473,False,Midwest,Clear,missing,missing
+TR-01913,1,0.27704,0.04533,False,Southeast,Heavy Rain,Light Van,evening 18-22
+TR-01914,0,0.09028,0.04199,False,Northeast,Clear,Light Van,night 00-05
+TR-01915,0,0.11137,0.04339,False,Northeast,Clear,Light Van,evening 18-22
+TR-01916,0,0.12156,0.04192,False,West Coast,Clear,Medium Rigid,evening 18-22
+TR-01917,0,0.1285,0.04252,False,Southeast,Clear,Articulated,afternoon 12-17
+TR-01918,0,0.1174,0.03606,False,Northeast,Clear,missing,night 00-05
+TR-01919,0,0.45586,0.1629,True,Northeast,missing,Light Van,morning 06-11
+TR-01920,0,0.27166,0.04728,False,Midwest,missing,Light Van,morning 06-11
+TR-01921,1,0.9546,0.95334,True,Southeast,Light Rain,Heavy Rigid,missing
+TR-01922,0,0.06795,0.04192,False,Northeast,Fog,Light Van,afternoon 12-17
+TR-01923,0,0.96533,0.97453,True,Northeast,Heavy Rain,Refrigerated,afternoon 12-17
+TR-01924,0,0.11573,0.04385,False,Southwest,Light Rain,Light Van,missing
+TR-01925,0,0.16766,0.03862,False,Southeast,Clear,Articulated,morning 06-11
+TR-01926,0,0.26387,0.04439,False,West Coast,Light Rain,Light Van,evening 18-22
+TR-01927,0,0.17654,0.0462,False,Southwest,Clear,Light Van,morning 06-11
+TR-01928,1,0.80219,0.6886,True,Southwest,Light Rain,Medium Rigid,evening 18-22
+TR-01929,0,0.10627,0.03778,False,Midwest,Clear,Light Van,missing
+TR-01930,0,0.06702,0.03778,False,Midwest,Clear,Light Van,night 00-05
+TR-01931,0,0.39749,0.04979,False,Southeast,Clear,Light Van,night 00-05
+TR-01932,0,0.10377,0.04339,False,West Coast,Clear,Light Van,night 00-05
+TR-01933,0,0.14165,0.0351,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01934,0,0.16136,0.04192,False,West Coast,missing,Light Van,afternoon 12-17
+TR-01935,0,0.11474,0.03892,False,Southeast,Light Rain,Light Van,afternoon 12-17
+TR-01936,0,0.16594,0.04686,False,Southwest,Clear,missing,afternoon 12-17
+TR-01937,0,0.10558,0.04179,False,Midwest,Clear,Refrigerated,night 00-05
+TR-01938,1,0.93487,0.94688,True,West Coast,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01939,0,0.2054,0.04621,False,Southwest,Clear,Light Van,evening 18-22
+TR-01940,0,0.12001,0.04159,False,Northeast,Clear,Medium Rigid,morning 06-11
+TR-01941,0,0.14482,0.04179,False,Southeast,Clear,Refrigerated,morning 06-11
+TR-01942,1,0.98361,0.97794,True,Southeast,Snow,Medium Rigid,23:00 (clipped/capped hour)
+TR-01943,0,0.10283,0.04347,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01944,0,0.10064,0.04312,False,Midwest,Fog,Light Van,night 00-05
+TR-01945,0,0.10072,0.04179,False,Southeast,Heavy Rain,Light Van,morning 06-11
+TR-01946,0,0.5561,0.09379,False,Northeast,Fog,Light Van,evening 18-22
+TR-01947,0,0.09068,0.04179,False,Southeast,Clear,missing,morning 06-11
+TR-01948,0,0.13171,0.04427,False,Southeast,Clear,Light Van,evening 18-22
+TR-01949,0,0.153,0.04352,False,West Coast,Clear,Light Van,night 00-05
+TR-01950,0,0.15057,0.04594,False,Midwest,Clear,Light Van,morning 06-11
+TR-01951,0,0.16639,0.04079,False,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-01952,1,0.93317,0.93987,True,Southwest,Fog,Heavy Rigid,afternoon 12-17
+TR-01953,0,0.02603,0.03474,False,Southeast,Snow,Medium Rigid,evening 18-22
+TR-01954,0,0.40651,0.07347,False,Northeast,Clear,Light Van,morning 06-11
+TR-01955,0,0.13874,0.04163,False,West Coast,Clear,Light Van,night 00-05
+TR-01956,0,0.06386,0.04278,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01957,0,0.09673,0.04594,False,Midwest,Snow,Light Van,night 00-05
+TR-01958,0,0.08691,0.04199,False,Mountain,Clear,Light Van,evening 18-22
+TR-01959,0,0.10627,0.03964,False,West Coast,Clear,missing,morning 06-11
+TR-01960,1,0.96159,0.95334,True,West Coast,Light Rain,Refrigerated,afternoon 12-17
+TR-01961,0,0.26493,0.04702,False,Southwest,Clear,Heavy Rigid,morning 06-11
+TR-01962,0,0.53137,0.09468,False,West Coast,Snow,Light Van,afternoon 12-17
+TR-01963,0,0.11162,0.04434,False,West Coast,Clear,Light Van,evening 18-22
+TR-01964,0,0.21016,0.04533,True,Southwest,Clear,missing,23:00 (clipped/capped hour)
+TR-01965,0,0.09913,0.04507,False,Southeast,Clear,Light Van,morning 06-11
+TR-01966,0,0.16508,0.04401,False,Midwest,Clear,Light Van,night 00-05
+TR-01967,0,0.1567,0.04097,False,Midwest,Clear,Refrigerated,afternoon 12-17
+TR-01968,0,0.1176,0.03606,False,West Coast,Light Rain,Light Van,morning 06-11
+TR-01969,0,0.1026,0.04385,False,Northeast,Clear,Refrigerated,morning 06-11
+TR-01970,0,0.06485,0.02066,False,Midwest,Clear,Light Van,morning 06-11
+TR-01971,0,0.25921,0.04598,False,Northeast,Clear,Heavy Rigid,evening 18-22
+TR-01972,0,0.03727,0.02079,False,Northeast,Clear,Light Van,night 00-05
+TR-01973,0,0.08789,0.04312,False,Northeast,Clear,Light Van,evening 18-22
+TR-01974,0,0.17268,0.04613,False,Southeast,missing,Light Van,afternoon 12-17
+TR-01975,0,0.06076,0.04159,False,Southwest,Clear,Light Van,evening 18-22
+TR-01976,0,0.13476,0.04352,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01977,0,0.095,0.04179,False,Southeast,Snow,Articulated,evening 18-22
+TR-01978,0,0.32781,0.04461,False,Midwest,Clear,missing,afternoon 12-17
+TR-01979,1,0.97161,0.97453,True,Northeast,Light Rain,Refrigerated,evening 18-22
+TR-01980,0,0.42978,0.09357,False,Midwest,Clear,Light Van,missing
+TR-01981,1,0.97114,0.98106,True,Midwest,Severe Storm,Heavy Rigid,23:00 (clipped/capped hour)
+TR-01982,0,0.19356,0.04743,False,Midwest,Clear,Light Van,night 00-05
+TR-01983,1,0.9606,0.96631,True,Southeast,Fog,Refrigerated,evening 18-22
+TR-01984,0,0.34178,0.06659,False,Midwest,Clear,missing,evening 18-22
+TR-01985,0,0.24059,0.04179,False,Southwest,Clear,Heavy Rigid,night 00-05
+TR-01986,0,0.14128,0.04347,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-01987,1,0.68634,0.55,True,West Coast,Light Rain,missing,evening 18-22
+TR-01988,0,0.06648,0.02687,False,Southeast,Clear,Light Van,night 00-05
+TR-01989,0,0.22467,0.04427,False,Mountain,Clear,missing,morning 06-11
+TR-01990,0,0.1484,0.04594,False,West Coast,Severe Storm,Light Van,night 00-05
+TR-01991,0,0.22192,0.04533,False,Mountain,Clear,Articulated,evening 18-22
+TR-01992,0,0.07199,0.03892,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01993,1,0.52173,0.15548,False,Midwest,Severe Storm,Light Van,evening 18-22
+TR-01994,0,0.10916,0.04594,False,Southeast,Clear,Light Van,morning 06-11
+TR-01995,0,0.09346,0.03606,False,Southeast,Clear,Light Van,evening 18-22
+TR-01996,0,0.15651,0.04594,False,Mountain,missing,Light Van,morning 06-11
+TR-01997,0,0.13147,0.04179,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-01998,0,0.25599,0.04686,False,Southwest,Heavy Rain,Light Van,afternoon 12-17
+TR-01999,0,0.1725,0.04192,False,West Coast,Clear,Light Van,missing
+TR-02000,0,0.48461,0.12864,False,Southwest,Clear,Light Van,missing
+TR-02001,0,0.27521,0.04728,False,Midwest,Severe Storm,Light Van,afternoon 12-17
+TR-02002,0,0.15511,0.04434,False,Mountain,Snow,Light Van,evening 18-22
+TR-02003,1,0.80044,0.67778,False,West Coast,Light Rain,Refrigerated,missing
+TR-02004,0,0.31612,0.04647,False,Midwest,Snow,Light Van,missing
+TR-02005,0,0.11503,0.04278,False,Southwest,Clear,Heavy Rigid,morning 06-11
+TR-02006,0,0.18164,0.04179,False,Midwest,Clear,Light Van,evening 18-22
+TR-02007,0,0.13393,0.0458,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02008,0,0.44966,0.0949,True,Northeast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-02009,1,0.93726,0.9382,True,West Coast,Light Rain,Light Van,23:00 (clipped/capped hour)
+TR-02010,0,0.02359,0.0,False,Northeast,Clear,Light Van,morning 06-11
+TR-02011,0,0.35524,0.04533,False,Midwest,Heavy Rain,missing,evening 18-22
+TR-02012,0,0.18432,0.04192,False,Midwest,Clear,Heavy Rigid,evening 18-22
+TR-02013,0,0.20397,0.0446,False,Midwest,Light Rain,missing,night 00-05
+TR-02014,1,0.11146,0.04339,False,Mountain,Clear,Light Van,night 00-05
+TR-02015,0,0.07188,0.02941,False,Midwest,Clear,Light Van,morning 06-11
+TR-02016,0,0.30488,0.04267,False,Southwest,Severe Storm,Light Van,afternoon 12-17
+TR-02017,0,0.07211,0.04146,False,Midwest,Snow,Light Van,morning 06-11
+TR-02018,0,0.14373,0.0462,False,Southeast,Clear,Refrigerated,evening 18-22
+TR-02019,0,0.99209,0.97161,True,Midwest,missing,Refrigerated,23:00 (clipped/capped hour)
+TR-02020,0,0.18849,0.04339,False,Midwest,Snow,Refrigerated,night 00-05
+TR-02021,0,0.13564,0.04385,False,Midwest,Clear,Refrigerated,missing
+TR-02022,0,0.12807,0.04434,False,Southeast,Clear,Light Van,morning 06-11
+TR-02023,0,0.17064,0.04179,False,Southeast,Clear,Light Van,night 00-05
+TR-02024,0,0.23241,0.04431,True,Northeast,Clear,Light Van,night 00-05
+TR-02025,0,0.17868,0.04507,False,Northeast,Clear,Heavy Rigid,morning 06-11
+TR-02026,1,0.97435,0.95375,True,Southwest,Severe Storm,Articulated,evening 18-22
+TR-02027,0,0.11883,0.03964,False,West Coast,Severe Storm,Medium Rigid,evening 18-22
+TR-02028,0,0.09575,0.02113,False,Northeast,Clear,Heavy Rigid,night 00-05
+TR-02029,0,0.04694,0.03333,False,West Coast,Clear,Light Van,evening 18-22
+TR-02030,1,0.15155,0.04265,False,Mountain,Clear,Light Van,afternoon 12-17
+TR-02031,0,0.10427,0.03229,False,Northeast,Clear,Light Van,night 00-05
+TR-02032,0,0.11568,0.04434,False,West Coast,Clear,Light Van,night 00-05
+TR-02033,0,0.20304,0.04533,False,Midwest,Light Rain,missing,afternoon 12-17
+TR-02034,0,0.16802,0.04179,False,Southeast,Clear,missing,evening 18-22
+TR-02035,0,0.12024,0.04159,False,Southwest,Clear,Light Van,morning 06-11
+TR-02036,0,0.98062,0.97473,True,Midwest,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02037,0,0.09762,0.04352,False,West Coast,Clear,Light Van,missing
+TR-02038,0,0.08408,0.03964,False,West Coast,Clear,Light Van,morning 06-11
+TR-02039,0,0.11754,0.04507,False,West Coast,Clear,Light Van,morning 06-11
+TR-02040,0,0.36609,0.08329,True,Southwest,Clear,Light Van,23:00 (clipped/capped hour)
+TR-02041,0,0.1087,0.04146,False,Midwest,Severe Storm,Light Van,morning 06-11
+TR-02042,1,0.98981,0.99367,True,West Coast,Severe Storm,Heavy Rigid,evening 18-22
+TR-02043,0,0.05398,0.02,False,West Coast,Clear,Light Van,morning 06-11
+TR-02044,0,0.139,0.04179,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02045,0,0.19217,0.04227,False,Midwest,Clear,Light Van,morning 06-11
+TR-02046,0,0.16476,0.04594,False,Midwest,Clear,Light Van,morning 06-11
+TR-02047,0,0.09126,0.02273,True,Northeast,Clear,Light Van,night 00-05
+TR-02048,0,0.1756,0.04385,False,West Coast,Clear,Light Van,morning 06-11
+TR-02049,0,0.2096,0.04594,False,Midwest,Clear,missing,night 00-05
+TR-02050,0,0.20575,0.04686,False,Northeast,Clear,Light Van,evening 18-22
+TR-02051,0,0.10758,0.03991,False,Northeast,Heavy Rain,Light Van,night 00-05
+TR-02052,0,0.08847,0.04385,False,Southwest,Clear,missing,morning 06-11
+TR-02053,0,0.36951,0.09097,False,Southeast,Clear,Heavy Rigid,evening 18-22
+TR-02054,0,0.09779,0.03892,False,West Coast,Heavy Rain,Light Van,night 00-05
+TR-02055,0,0.15158,0.04352,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-02056,0,0.14339,0.03964,False,West Coast,Fog,Light Van,morning 06-11
+TR-02057,0,0.09287,0.04192,False,Southwest,Clear,Light Van,missing
+TR-02058,0,0.17961,0.04594,False,Northeast,Clear,Light Van,missing
+TR-02059,0,0.23634,0.0483,False,Southwest,Severe Storm,Refrigerated,night 00-05
+TR-02060,0,0.13308,0.04352,False,Southeast,Clear,Light Van,evening 18-22
+TR-02061,1,0.97062,0.97248,True,Southwest,Snow,Refrigerated,evening 18-22
+TR-02062,1,0.98878,0.97161,True,West Coast,Snow,Heavy Rigid,evening 18-22
+TR-02063,0,0.14183,0.04471,False,Southeast,missing,Light Van,night 00-05
+TR-02064,0,0.11006,0.04461,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02065,0,0.0765,0.03868,False,Midwest,Light Rain,Light Van,night 00-05
+TR-02066,0,0.18085,0.04647,False,Midwest,Clear,Light Van,evening 18-22
+TR-02067,0,0.16159,0.03957,False,Southwest,Light Rain,Medium Rigid,missing
+TR-02068,0,0.12558,0.04427,False,Northeast,Clear,Light Van,night 00-05
+TR-02069,0,0.09187,0.04079,False,Southeast,Clear,Light Van,night 00-05
+TR-02070,0,0.13919,0.03911,False,Midwest,Clear,Light Van,morning 06-11
+TR-02071,0,0.1806,0.04385,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02072,0,0.18589,0.04621,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02073,0,0.31891,0.05937,False,Midwest,Clear,missing,afternoon 12-17
+TR-02074,0,0.08656,0.03778,False,Southwest,Clear,Light Van,night 00-05
+TR-02075,0,0.15491,0.04339,False,West Coast,Clear,Light Van,morning 06-11
+TR-02076,1,0.91847,0.91726,True,Northeast,Heavy Rain,Heavy Rigid,evening 18-22
+TR-02077,0,0.19542,0.03892,False,West Coast,Snow,Light Van,night 00-05
+TR-02078,0,0.07893,0.03858,False,West Coast,Clear,Light Van,evening 18-22
+TR-02079,0,0.0429,0.02066,False,Midwest,Clear,missing,evening 18-22
+TR-02080,0,0.30048,0.04495,False,Southwest,Light Rain,Light Van,afternoon 12-17
+TR-02081,0,0.37903,0.08253,True,West Coast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-02082,0,0.07688,0.04199,False,Northeast,Clear,Light Van,evening 18-22
+TR-02083,0,0.06396,0.03868,False,Southeast,Snow,missing,night 00-05
+TR-02084,0,0.20546,0.04495,False,Midwest,Clear,Refrigerated,missing
+TR-02085,0,0.15153,0.04352,False,West Coast,Clear,Refrigerated,morning 06-11
+TR-02086,0,0.11257,0.04159,False,Southeast,Clear,Light Van,morning 06-11
+TR-02087,0,0.09479,0.04265,False,Southwest,Severe Storm,Light Van,night 00-05
+TR-02088,0,0.08676,0.04159,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02089,1,0.89837,0.9175,True,Northeast,Fog,Heavy Rigid,afternoon 12-17
+TR-02090,0,0.13091,0.04471,False,Midwest,Clear,Light Van,evening 18-22
+TR-02091,0,0.14511,0.04252,False,Midwest,Clear,Light Van,evening 18-22
+TR-02092,0,0.18194,0.04159,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02093,0,0.10807,0.04507,False,Midwest,Clear,Light Van,night 00-05
+TR-02094,1,0.96501,0.95087,True,Midwest,Heavy Rain,Articulated,23:00 (clipped/capped hour)
+TR-02095,0,0.14013,0.04278,False,Southwest,Heavy Rain,Light Van,night 00-05
+TR-02096,0,0.19885,0.04265,False,Northeast,Clear,Light Van,morning 06-11
+TR-02097,1,0.94421,0.95354,True,Southwest,Snow,Refrigerated,afternoon 12-17
+TR-02098,1,0.96142,0.96923,True,Southeast,Clear,Heavy Rigid,evening 18-22
+TR-02099,0,0.17642,0.04533,False,Northeast,Clear,Refrigerated,afternoon 12-17
+TR-02100,0,0.13327,0.04385,False,Southwest,Severe Storm,Light Van,morning 06-11
+TR-02101,0,0.09003,0.04278,False,Southwest,Severe Storm,Light Van,afternoon 12-17
+TR-02102,0,0.61622,0.3641,False,West Coast,Clear,Articulated,evening 18-22
+TR-02103,0,0.19238,0.04179,True,West Coast,Clear,Light Van,morning 06-11
+TR-02104,0,0.18964,0.04533,False,Midwest,Snow,Light Van,night 00-05
+TR-02105,0,0.28154,0.05925,False,Southeast,Clear,Light Van,missing
+TR-02106,0,0.16985,0.04427,False,Midwest,Light Rain,Refrigerated,missing
+TR-02107,0,0.17591,0.0462,False,Northeast,Clear,Light Van,morning 06-11
+TR-02108,0,0.05443,0.02113,False,Southeast,Snow,Heavy Rigid,afternoon 12-17
+TR-02109,0,0.91235,0.88988,True,Southwest,Fog,Light Van,23:00 (clipped/capped hour)
+TR-02110,0,0.0931,0.04352,False,Mountain,Clear,Refrigerated,night 00-05
+TR-02111,1,0.91952,0.95034,True,West Coast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-02112,0,0.07748,0.04192,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02113,0,0.13772,0.04066,False,Midwest,Clear,Light Van,evening 18-22
+TR-02114,0,0.38951,0.07704,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02115,1,0.76471,0.60872,False,Northeast,Severe Storm,missing,missing
+TR-02116,0,0.19226,0.04159,False,Mountain,Clear,Light Van,evening 18-22
+TR-02117,0,0.2096,0.04507,False,Southeast,Clear,Light Van,morning 06-11
+TR-02118,1,0.33696,0.0467,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-02119,0,0.10987,0.04146,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02120,0,0.17371,0.04179,False,Midwest,Clear,Light Van,morning 06-11
+TR-02121,0,0.09192,0.04159,False,Southeast,Clear,Heavy Rigid,night 00-05
+TR-02122,0,0.20418,0.04192,False,Northeast,Clear,missing,morning 06-11
+TR-02123,0,0.06849,0.04192,False,West Coast,Clear,Light Van,night 00-05
+TR-02124,0,0.1319,0.04159,False,Midwest,missing,Light Van,morning 06-11
+TR-02125,0,0.0883,0.04278,False,Northeast,Clear,Light Van,missing
+TR-02126,0,0.03531,0.02079,False,Southwest,Clear,missing,morning 06-11
+TR-02127,0,0.22862,0.04379,False,Midwest,Fog,Light Van,night 00-05
+TR-02128,0,0.0585,0.03242,False,Northeast,Clear,Light Van,morning 06-11
+TR-02129,0,0.09192,0.04352,False,Southeast,Clear,Light Van,evening 18-22
+TR-02130,0,0.10736,0.04385,False,Southwest,Clear,Light Van,night 00-05
+TR-02131,0,0.08343,0.04079,False,Northeast,Clear,Light Van,morning 06-11
+TR-02132,0,0.09117,0.04278,False,Midwest,missing,Light Van,afternoon 12-17
+TR-02133,0,0.15789,0.04533,False,West Coast,Clear,Light Van,missing
+TR-02134,0,0.08649,0.04312,False,Southeast,missing,missing,night 00-05
+TR-02135,0,0.06018,0.02199,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02136,0,0.1242,0.04321,False,Northeast,Clear,Light Van,night 00-05
+TR-02137,1,0.8953,0.92056,True,Northeast,Fog,Refrigerated,missing
+TR-02138,1,0.08996,0.04265,False,Midwest,Clear,Medium Rigid,night 00-05
+TR-02139,0,0.20091,0.04366,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-02140,1,0.18518,0.04213,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02141,1,0.13332,0.04507,False,Southwest,Clear,Light Van,morning 06-11
+TR-02142,0,0.17328,0.04594,False,Northeast,Clear,Light Van,night 00-05
+TR-02143,0,0.29142,0.04347,False,Southwest,Clear,Refrigerated,evening 18-22
+TR-02144,0,0.13075,0.04339,False,Northeast,Snow,Light Van,evening 18-22
+TR-02145,0,0.15946,0.04252,False,Southwest,Clear,Articulated,morning 06-11
+TR-02146,0,0.17958,0.04252,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02147,1,0.96552,0.95813,True,West Coast,Light Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02148,1,0.96897,0.97473,True,Southeast,Fog,Articulated,evening 18-22
+TR-02149,0,0.10092,0.04321,False,Southwest,Clear,Light Van,night 00-05
+TR-02150,0,0.1235,0.04265,False,Southeast,Clear,Light Van,morning 06-11
+TR-02151,0,0.07538,0.03108,False,Mountain,Clear,Light Van,night 00-05
+TR-02152,0,0.17405,0.04401,False,Southwest,Clear,Light Van,night 00-05
+TR-02153,0,0.19097,0.04252,False,West Coast,Clear,Light Van,evening 18-22
+TR-02154,0,0.22797,0.04594,False,Midwest,Clear,Medium Rigid,missing
+TR-02155,0,0.07343,0.03229,False,Midwest,missing,Heavy Rigid,evening 18-22
+TR-02156,0,0.09904,0.04079,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02157,0,0.14059,0.04647,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02158,0,0.16181,0.04339,False,Northeast,Clear,Refrigerated,morning 06-11
+TR-02159,1,0.12659,0.04066,False,Southwest,Clear,Light Van,morning 06-11
+TR-02160,1,0.9555,0.97248,True,Southwest,Clear,Heavy Rigid,afternoon 12-17
+TR-02161,0,0.09142,0.04278,False,Midwest,Clear,missing,night 00-05
+TR-02162,0,0.1302,0.04265,False,Northeast,Clear,Light Van,missing
+TR-02163,0,0.11082,0.04179,False,Southwest,Clear,Light Van,night 00-05
+TR-02164,0,0.12592,0.04471,False,West Coast,Fog,Light Van,morning 06-11
+TR-02165,1,0.09745,0.03858,False,Southwest,Clear,Light Van,night 00-05
+TR-02166,0,0.21555,0.04743,False,West Coast,Clear,Light Van,night 00-05
+TR-02167,1,0.96868,0.95552,True,Midwest,missing,Refrigerated,missing
+TR-02168,0,0.24304,0.05911,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02169,0,0.15158,0.04066,False,West Coast,Clear,Light Van,missing
+TR-02170,0,0.09045,0.04352,False,Midwest,Clear,Light Van,morning 06-11
+TR-02171,0,0.41796,0.11624,True,Midwest,missing,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02172,0,0.20021,0.04594,False,West Coast,Heavy Rain,Light Van,missing
+TR-02173,0,0.27063,0.04533,False,Midwest,Fog,Light Van,afternoon 12-17
+TR-02174,0,0.34159,0.05937,False,West Coast,Clear,Light Van,missing
+TR-02175,0,0.17583,0.04192,False,Midwest,Clear,Light Van,morning 06-11
+TR-02176,1,0.91313,0.92431,True,West Coast,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02177,1,0.87284,0.89459,True,Southeast,missing,Articulated,23:00 (clipped/capped hour)
+TR-02178,0,0.22935,0.04702,False,West Coast,Clear,Light Van,morning 06-11
+TR-02179,0,0.12519,0.04265,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02180,0,0.13766,0.04401,False,Mountain,Clear,Light Van,missing
+TR-02181,0,0.08157,0.03892,False,Mountain,Clear,Light Van,night 00-05
+TR-02182,0,0.08531,0.03892,False,Southeast,Clear,Medium Rigid,evening 18-22
+TR-02183,0,0.18222,0.04434,False,Mountain,Clear,missing,afternoon 12-17
+TR-02184,0,0.08356,0.04401,False,West Coast,Clear,Light Van,missing
+TR-02185,0,0.14972,0.04252,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02186,0,0.17932,0.04252,False,Northeast,Clear,Light Van,morning 06-11
+TR-02187,0,0.14896,0.04461,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02188,0,0.50676,0.11806,False,Mountain,Clear,missing,missing
+TR-02189,0,0.11192,0.04401,False,Southeast,Clear,Refrigerated,afternoon 12-17
+TR-02190,0,0.18285,0.04533,False,Northeast,Clear,Articulated,night 00-05
+TR-02191,0,0.10623,0.04179,False,Northeast,Snow,Light Van,morning 06-11
+TR-02192,0,0.07237,0.03446,False,West Coast,Fog,Articulated,night 00-05
+TR-02193,0,0.10025,0.04252,False,Midwest,Clear,Light Van,morning 06-11
+TR-02194,0,0.42379,0.0828,True,Northeast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-02195,1,0.8782,0.80369,True,Southwest,Light Rain,Light Van,23:00 (clipped/capped hour)
+TR-02196,1,0.85959,0.76546,True,Southwest,Severe Storm,Medium Rigid,evening 18-22
+TR-02197,0,0.10264,0.04434,False,Northeast,Clear,Light Van,morning 06-11
+TR-02198,1,0.95588,0.95165,True,Southeast,Heavy Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02199,0,0.09031,0.04352,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02200,0,0.11879,0.04252,False,Northeast,Clear,Light Van,evening 18-22
+TR-02201,0,0.15473,0.04339,False,Southwest,Heavy Rain,Light Van,afternoon 12-17
+TR-02202,0,0.08528,0.03964,False,Southwest,Clear,Medium Rigid,evening 18-22
+TR-02203,0,0.13272,0.04507,False,Midwest,Fog,Light Van,afternoon 12-17
+TR-02204,0,0.28264,0.05472,False,Southwest,Clear,Medium Rigid,night 00-05
+TR-02205,0,0.11457,0.04533,False,Southwest,Clear,Heavy Rigid,night 00-05
+TR-02206,0,0.10179,0.04179,False,Southwest,missing,Light Van,night 00-05
+TR-02207,0,0.11704,0.04179,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02208,0,0.20371,0.04594,False,Northeast,Clear,Light Van,evening 18-22
+TR-02209,0,0.26613,0.05911,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-02210,0,0.42116,0.09357,False,Southwest,Heavy Rain,Light Van,afternoon 12-17
+TR-02211,1,0.06942,0.04159,False,Southeast,Clear,Light Van,evening 18-22
+TR-02212,1,0.9806,0.96127,True,Southeast,Fog,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02213,1,0.95669,0.95042,True,Southeast,Heavy Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02214,0,0.16966,0.04146,False,Southeast,Clear,Light Van,morning 06-11
+TR-02215,0,0.23224,0.04686,False,Southwest,Fog,Light Van,afternoon 12-17
+TR-02216,0,0.19496,0.05368,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02217,0,0.12462,0.04594,False,Southeast,Fog,Light Van,morning 06-11
+TR-02218,0,0.09235,0.03778,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02219,0,0.12076,0.04594,False,Southwest,Clear,Medium Rigid,afternoon 12-17
+TR-02220,1,0.99256,0.99367,True,West Coast,missing,Articulated,evening 18-22
+TR-02221,0,0.15579,0.04557,False,West Coast,Severe Storm,Light Van,afternoon 12-17
+TR-02222,1,0.94397,0.90105,True,Southeast,Severe Storm,Heavy Rigid,missing
+TR-02223,0,0.03424,0.04159,False,Southwest,Clear,Light Van,morning 06-11
+TR-02224,0,0.36002,0.04549,False,Southwest,Clear,Medium Rigid,afternoon 12-17
+TR-02225,1,0.85674,0.80977,True,Southeast,Light Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02226,0,0.06369,0.02186,False,Midwest,Clear,Light Van,evening 18-22
+TR-02227,0,0.24322,0.04743,False,West Coast,Clear,Light Van,morning 06-11
+TR-02228,1,0.94884,0.95699,True,Midwest,Snow,Articulated,23:00 (clipped/capped hour)
+TR-02229,0,0.31252,0.04258,False,Northeast,Clear,Light Van,morning 06-11
+TR-02230,0,0.77566,0.56357,True,Midwest,Clear,Light Van,afternoon 12-17
+TR-02231,1,0.98268,0.9784,True,Northeast,Snow,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02232,0,0.14781,0.04184,False,Southeast,Clear,Light Van,morning 06-11
+TR-02233,0,0.15676,0.04252,False,Southwest,Clear,Light Van,night 00-05
+TR-02234,0,0.3076,0.04192,False,Northeast,Clear,Refrigerated,evening 18-22
+TR-02235,0,0.51545,0.16647,False,Southeast,Clear,Light Van,missing
+TR-02236,0,0.13721,0.04594,False,Midwest,Clear,Light Van,morning 06-11
+TR-02237,1,0.90434,0.93035,True,Northeast,Severe Storm,Articulated,23:00 (clipped/capped hour)
+TR-02238,0,0.2583,0.04227,False,West Coast,Heavy Rain,Heavy Rigid,evening 18-22
+TR-02239,0,0.1247,0.04252,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02240,0,0.43569,0.08258,False,Northeast,Fog,Light Van,missing
+TR-02241,0,0.28866,0.07704,True,Southwest,Clear,Light Van,night 00-05
+TR-02242,0,0.1365,0.04179,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02243,0,0.14013,0.03964,False,Southwest,Clear,Light Van,morning 06-11
+TR-02244,0,0.14605,0.04312,False,Southeast,Clear,Light Van,morning 06-11
+TR-02245,0,0.15073,0.04078,False,West Coast,Heavy Rain,Light Van,night 00-05
+TR-02246,0,0.16179,0.04434,False,Southwest,Clear,Light Van,morning 06-11
+TR-02247,0,0.13202,0.04594,False,Northeast,missing,Light Van,morning 06-11
+TR-02248,0,0.11398,0.04252,False,West Coast,Clear,Light Van,night 00-05
+TR-02249,0,0.08007,0.02941,False,Northeast,missing,Light Van,morning 06-11
+TR-02250,0,0.10681,0.03964,False,Northeast,Clear,missing,afternoon 12-17
+TR-02251,0,0.14172,0.04179,False,Southwest,Clear,Light Van,morning 06-11
+TR-02252,0,0.78715,0.72143,False,West Coast,Fog,missing,evening 18-22
+TR-02253,0,0.11399,0.04179,False,West Coast,Heavy Rain,Light Van,missing
+TR-02254,1,0.09826,0.04507,False,Midwest,missing,Light Van,morning 06-11
+TR-02255,1,0.91065,0.93283,True,Midwest,Heavy Rain,Light Van,afternoon 12-17
+TR-02256,0,0.14369,0.04401,True,Mountain,Clear,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02257,0,0.11832,0.04321,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02258,0,0.06608,0.02941,False,Midwest,Clear,Light Van,evening 18-22
+TR-02259,1,0.88066,0.79221,True,Northeast,missing,Refrigerated,23:00 (clipped/capped hour)
+TR-02260,0,0.3656,0.09244,False,Southeast,Clear,Articulated,night 00-05
+TR-02261,0,0.2675,0.04252,True,Northeast,Severe Storm,Light Van,morning 06-11
+TR-02262,0,0.5501,0.31624,False,Mountain,Clear,Articulated,afternoon 12-17
+TR-02263,0,0.14691,0.03964,False,Southwest,Clear,Heavy Rigid,morning 06-11
+TR-02264,0,0.10217,0.04461,False,Southeast,Clear,Medium Rigid,evening 18-22
+TR-02265,0,0.15997,0.04401,False,West Coast,Clear,Light Van,evening 18-22
+TR-02266,0,0.07731,0.03667,False,Northeast,Clear,Light Van,evening 18-22
+TR-02267,0,0.06817,0.04278,False,West Coast,Severe Storm,Light Van,morning 06-11
+TR-02268,0,0.25321,0.04159,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02269,0,0.14429,0.04339,False,West Coast,Clear,Light Van,night 00-05
+TR-02270,0,0.12456,0.04385,False,Northeast,Clear,Articulated,evening 18-22
+TR-02271,0,0.14327,0.04401,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02272,0,0.5191,0.16127,False,West Coast,Clear,Heavy Rigid,evening 18-22
+TR-02273,0,0.16676,0.04434,False,West Coast,Clear,Refrigerated,morning 06-11
+TR-02274,0,0.07401,0.03858,False,Midwest,Light Rain,Light Van,night 00-05
+TR-02275,0,0.12384,0.03964,False,Northeast,Clear,missing,afternoon 12-17
+TR-02276,0,0.07692,0.04265,False,West Coast,Clear,Light Van,evening 18-22
+TR-02277,0,0.15566,0.04252,False,West Coast,Clear,Light Van,night 00-05
+TR-02278,1,0.81673,0.69091,True,Southeast,Clear,Refrigerated,afternoon 12-17
+TR-02279,0,0.03904,0.02066,False,West Coast,missing,missing,morning 06-11
+TR-02280,0,0.13647,0.04339,False,Northeast,missing,Medium Rigid,afternoon 12-17
+TR-02281,0,0.15078,0.04379,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02282,0,0.12998,0.04427,False,Northeast,Heavy Rain,Articulated,night 00-05
+TR-02283,0,0.11475,0.04471,False,Midwest,Clear,Light Van,evening 18-22
+TR-02284,0,0.25495,0.04953,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02285,0,0.17523,0.04213,False,Southwest,Clear,Light Van,morning 06-11
+TR-02286,0,0.15852,0.04352,False,West Coast,Clear,Light Van,morning 06-11
+TR-02287,0,0.14646,0.04621,False,Midwest,Clear,Light Van,evening 18-22
+TR-02288,0,0.15265,0.04594,False,West Coast,Clear,Light Van,missing
+TR-02289,0,0.05352,0.03667,False,West Coast,Clear,Light Van,evening 18-22
+TR-02290,0,0.14016,0.04385,False,Mountain,Snow,Refrigerated,morning 06-11
+TR-02291,0,0.14364,0.04159,False,Midwest,Heavy Rain,Light Van,morning 06-11
+TR-02292,0,0.13917,0.04321,False,Southeast,Clear,Articulated,night 00-05
+TR-02293,0,0.18548,0.04637,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02294,0,0.10812,0.03964,False,Midwest,Heavy Rain,Light Van,night 00-05
+TR-02295,0,0.12374,0.04179,False,Mountain,Clear,Light Van,night 00-05
+TR-02296,0,0.1322,0.04339,False,Southwest,Clear,Light Van,night 00-05
+TR-02297,0,0.11583,0.04265,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02298,1,0.0737,0.04159,False,West Coast,Clear,Light Van,afternoon 12-17
+TR-02299,0,0.34278,0.05669,False,West Coast,missing,Refrigerated,evening 18-22
+TR-02300,0,0.24572,0.04533,False,Midwest,Snow,Light Van,night 00-05
+TR-02301,1,0.65261,0.22968,True,Northeast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-02302,0,0.03402,0.02079,False,Southeast,Clear,Light Van,evening 18-22
+TR-02303,0,0.07337,0.03858,False,Southwest,Clear,Light Van,missing
+TR-02304,0,0.05613,0.03667,False,Midwest,Clear,Light Van,evening 18-22
+TR-02305,0,0.12569,0.04594,False,Southeast,Clear,Light Van,morning 06-11
+TR-02306,0,0.7825,0.63102,True,Northeast,Clear,Light Van,missing
+TR-02307,0,0.08241,0.04265,False,West Coast,Clear,Light Van,morning 06-11
+TR-02308,0,0.09984,0.04066,False,Southwest,Clear,Light Van,evening 18-22
+TR-02309,0,0.10982,0.04078,False,Northeast,Snow,missing,afternoon 12-17
+TR-02310,0,0.2508,0.0483,False,Mountain,Clear,Light Van,morning 06-11
+TR-02311,1,0.86713,0.86869,True,Northeast,Snow,Light Van,23:00 (clipped/capped hour)
+TR-02312,0,0.12537,0.04051,False,West Coast,Clear,Light Van,morning 06-11
+TR-02313,0,0.13452,0.04179,False,Midwest,Fog,Light Van,evening 18-22
+TR-02314,1,0.90945,0.89753,True,Southeast,Fog,Medium Rigid,morning 06-11
+TR-02315,0,0.07877,0.03964,False,Southeast,Clear,Articulated,morning 06-11
+TR-02316,0,0.1096,0.04352,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02317,0,0.13829,0.03964,False,West Coast,Clear,Medium Rigid,afternoon 12-17
+TR-02318,0,0.23168,0.04434,False,Midwest,Clear,Light Van,morning 06-11
+TR-02319,1,0.93828,0.94708,True,Northeast,Snow,Light Van,afternoon 12-17
+TR-02320,0,0.25219,0.04857,False,Northeast,Clear,Light Van,afternoon 12-17
+TR-02321,1,0.97151,0.97712,True,West Coast,Snow,missing,missing
+TR-02322,0,0.23507,0.04179,False,Southwest,Clear,Light Van,missing
+TR-02323,1,0.79948,0.82809,True,West Coast,Snow,Light Van,afternoon 12-17
+TR-02324,1,0.79718,0.75778,False,Southeast,Fog,Heavy Rigid,missing
+TR-02325,0,0.03283,0.01333,False,Southwest,Clear,missing,afternoon 12-17
+TR-02326,0,0.07286,0.04079,False,Northeast,Clear,Light Van,night 00-05
+TR-02327,1,0.97558,0.95507,True,Southeast,Severe Storm,missing,afternoon 12-17
+TR-02328,0,0.09766,0.04507,False,Northeast,Clear,Light Van,evening 18-22
+TR-02329,0,0.07812,0.04192,False,Southwest,Snow,Articulated,afternoon 12-17
+TR-02330,0,0.17043,0.04594,False,West Coast,Clear,Light Van,morning 06-11
+TR-02331,0,0.13225,0.04192,False,Northeast,Clear,Refrigerated,afternoon 12-17
+TR-02332,0,0.13438,0.03606,False,West Coast,Clear,Light Van,morning 06-11
+TR-02333,0,0.32699,0.09379,False,Southeast,missing,Light Van,evening 18-22
+TR-02334,1,0.64432,0.21615,False,Southwest,Fog,Light Van,morning 06-11
+TR-02335,0,0.16103,0.04066,False,Northeast,Severe Storm,Light Van,night 00-05
+TR-02336,0,0.10447,0.031,False,Northeast,Clear,Light Van,night 00-05
+TR-02337,1,0.98342,0.98387,True,Midwest,Severe Storm,Articulated,23:00 (clipped/capped hour)
+TR-02338,0,0.09292,0.04179,False,Mountain,Fog,Light Van,night 00-05
+TR-02339,0,0.14668,0.04321,False,Midwest,Clear,Light Van,afternoon 12-17
+TR-02340,0,0.08739,0.02186,False,Southwest,Clear,Heavy Rigid,evening 18-22
+TR-02341,0,0.08073,0.04199,False,Southwest,Clear,missing,afternoon 12-17
+TR-02342,0,0.13543,0.04321,False,Southeast,Clear,Light Van,evening 18-22
+TR-02343,1,0.16444,0.04427,False,Southeast,Clear,Medium Rigid,afternoon 12-17
+TR-02344,1,0.78613,0.5625,True,Northeast,Snow,Articulated,afternoon 12-17
+TR-02345,0,0.06864,0.04066,False,Southeast,Clear,missing,morning 06-11
+TR-02346,0,0.1537,0.04159,False,West Coast,Clear,missing,morning 06-11
+TR-02347,0,0.27926,0.04533,False,West Coast,Fog,Light Van,afternoon 12-17
+TR-02348,0,0.15511,0.04366,False,West Coast,Severe Storm,Light Van,evening 18-22
+TR-02349,0,0.12723,0.04434,False,Southeast,Clear,Light Van,evening 18-22
+TR-02350,0,0.08799,0.04066,False,Northeast,Clear,Light Van,night 00-05
+TR-02351,1,0.17359,0.04146,False,West Coast,Clear,Refrigerated,evening 18-22
+TR-02352,0,0.34911,0.06467,False,Northeast,Clear,Medium Rigid,evening 18-22
+TR-02353,1,0.11824,0.04401,False,Midwest,Clear,Light Van,morning 06-11
+TR-02354,0,0.1272,0.04507,False,Southwest,Clear,Light Van,night 00-05
+TR-02355,0,0.14359,0.04366,False,Southeast,Clear,Light Van,night 00-05
+TR-02356,0,0.19792,0.04647,False,Southwest,Clear,Medium Rigid,missing
+TR-02357,1,0.94251,0.94589,True,Southeast,Severe Storm,Refrigerated,evening 18-22
+TR-02358,0,0.30596,0.06439,False,Northeast,Clear,Light Van,missing
+TR-02359,0,0.31988,0.06548,False,Northeast,Clear,Refrigerated,afternoon 12-17
+TR-02360,1,0.95127,0.95354,True,Midwest,Heavy Rain,Heavy Rigid,23:00 (clipped/capped hour)
+TR-02361,0,0.51071,0.14809,False,Northeast,Clear,Light Van,morning 06-11
+TR-02362,1,0.93703,0.90998,True,Midwest,Light Rain,Medium Rigid,23:00 (clipped/capped hour)
+TR-02363,0,0.12731,0.04594,False,Southeast,Clear,Refrigerated,afternoon 12-17
+TR-02364,0,0.20915,0.048,False,Southwest,missing,Light Van,afternoon 12-17
+TR-02365,0,0.21269,0.04621,False,Mountain,Fog,Light Van,morning 06-11
+TR-02366,0,0.08394,0.02079,False,West Coast,Clear,missing,morning 06-11
+TR-02367,0,0.08016,0.04051,False,Midwest,Fog,Light Van,night 00-05
+TR-02368,0,0.17835,0.04594,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02369,0,0.19352,0.04159,False,Southeast,Clear,Light Van,missing
+TR-02370,0,0.33431,0.07856,False,Midwest,Clear,Articulated,morning 06-11
+TR-02371,0,0.15738,0.04051,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02372,0,0.21962,0.04252,True,Midwest,Light Rain,Light Van,afternoon 12-17
+TR-02373,0,0.41342,0.04281,False,Southwest,Snow,Light Van,afternoon 12-17
+TR-02374,0,0.21531,0.0462,False,Southeast,Clear,Light Van,afternoon 12-17
+TR-02375,1,0.99058,1.0,True,West Coast,Snow,Heavy Rigid,afternoon 12-17
+TR-02376,0,0.06494,0.03892,False,West Coast,Clear,Light Van,missing
+TR-02377,0,0.09891,0.04312,False,West Coast,Fog,Light Van,morning 06-11
+TR-02378,0,0.08002,0.04401,False,Southwest,Clear,Light Van,afternoon 12-17
+TR-02379,0,0.19053,0.04401,False,Mountain,missing,missing,afternoon 12-17
+TR-02380,0,0.10995,0.04379,False,Mountain,Clear,Medium Rigid,afternoon 12-17
+TR-02381,0,0.15025,0.04051,False,West Coast,Clear,Light Van,night 00-05
+TR-02382,0,0.10407,0.04079,False,Southwest,Clear,Light Van,morning 06-11
+TR-02383,0,0.12211,0.03964,False,Midwest,Clear,Light Van,morning 06-11
+TR-02384,1,0.96384,0.95087,True,Southwest,Severe Storm,Articulated,23:00 (clipped/capped hour)
+TR-02385,1,0.14877,0.03964,False,Midwest,Clear,Light Van,missing
+TR-02386,0,0.6628,0.37289,False,Southwest,Clear,missing,morning 06-11
+TR-02387,1,0.82676,0.62857,True,West Coast,Heavy Rain,Light Van,evening 18-22
+TR-02388,0,0.09234,0.04146,False,Midwest,missing,Light Van,night 00-05
+TR-02389,0,0.28438,0.04743,False,Midwest,Clear,Medium Rigid,morning 06-11
+TR-02390,0,0.19743,0.05344,True,Southeast,Clear,Light Van,23:00 (clipped/capped hour)
+TR-02391,0,0.06521,0.04401,False,West Coast,Severe Storm,Refrigerated,morning 06-11
+TR-02392,1,0.36049,0.04281,False,Southwest,Heavy Rain,Light Van,morning 06-11
+TR-02393,0,0.10808,0.04199,False,Northeast,Fog,Refrigerated,afternoon 12-17
+TR-02394,0,0.16201,0.04321,False,Midwest,Clear,Light Van,night 00-05
+TR-02395,0,0.2199,0.04439,False,Southwest,Clear,Light Van,evening 18-22
+TR-02396,0,0.06502,0.03667,False,Midwest,Fog,Refrigerated,evening 18-22
+TR-02397,0,0.1641,0.04594,False,Southeast,Clear,Light Van,evening 18-22
+TR-02398,1,0.94386,0.94922,True,Southwest,Clear,Refrigerated,23:00 (clipped/capped hour)
+TR-02399,0,0.20287,0.04159,False,West Coast,Clear,Articulated,morning 06-11
+TR-02400,0,0.10053,0.04434,False,Northeast,missing,Light Van,night 00-05

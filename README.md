@@ -34,6 +34,8 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 7 | **Final test evaluation** (single use) & overfitting risk assessment | [docs/week7/final_test_scorecard.md](docs/week7/final_test_scorecard.md) · [declaration](docs/week7/test_evaluation_declaration.json) · `python scripts/final_test_eval.py` |
 | 8 | Uncertainty quantification method selection | [docs/week8/uq_method_selection.md](docs/week8/uq_method_selection.md) · `python scripts/uq_diagnostics.py` |
 | 8 | Calibrated model, prediction sets & coverage | [docs/week8/calibration_report.md](docs/week8/calibration_report.md) · `python scripts/calibrate_model.py` · inference: `python scripts/predict.py --input legs.csv --output pred.csv` |
+| 8 | Dispatcher confidence display: spec, mockup, usability risks & guardrails | [docs/week8/dispatcher_display_spec.md](docs/week8/dispatcher_display_spec.md) · [mockup](docs/week8/mockup/dispatcher_board.png) · `python scripts/build_dispatcher_mockup.py` |
+| 9 | Slice-based failure-mode mapping | [docs/week9/slice_failure_modes.md](docs/week9/slice_failure_modes.md) · [slice table](docs/week9/slice_metrics.csv) · `python scripts/slice_analysis.py` |
 
 ## Structure
 
