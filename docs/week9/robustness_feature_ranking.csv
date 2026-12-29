@@ -1,0 +1,9 @@
+feature,d_pr_auc_noise_0.1sd,d_pr_auc_missing_10pct,d_pr_auc_swap_10pct,alert_flip_rate_moderate_max,worst_d_pr_auc_any_level,worst_setting,d_precision_worst,d_recall_worst,extra_false_alerts_worst,max_flip,moderate_worst
+leg_distance_km,-0.016,-0.0034,,0.0068,-0.0291,gaussian noise (x column sd) @ 0.5,-0.1395,-0.0231,16.6,0.0335,-0.016
+departure_hour,-0.0055,-0.0025,,0.0035,-0.014,gaussian noise (x column sd) @ 0.5,-0.0393,-0.0183,4.0,0.0118,-0.0055
+scheduled_window_minutes,-0.0044,0.0005,,0.0052,-0.0109,gaussian noise (x column sd) @ 0.5,-0.0479,-0.025,4.7,0.016,-0.0044
+avg_speed_kmh,-0.0041,-0.0029,,0.0048,-0.0179,speed sensor bias (relative) @ 0.1,-0.18,-0.0769,23.0,0.0383,-0.0041
+weather_condition,,0.0006,-0.0017,0.0025,-0.0109,category swap (share of legs) @ 0.5,-0.0411,-0.0346,4.4,0.0113,-0.0017
+stop_sequence_position,-0.0015,-0.0007,,0.0025,-0.0032,gaussian noise (x column sd) @ 0.5,-0.0121,-0.026,1.2,0.0093,-0.0015
+vehicle_class,,-0.0014,0.0021,0.0008,-0.0037,category swap (share of legs) @ 0.5,-0.009,-0.0154,0.9,0.0052,-0.0014
+region,,0.0,0.0,0.0,0.0,category swap (share of legs) @ 0.05,0.0,0.0,0.0,0.0,0.0

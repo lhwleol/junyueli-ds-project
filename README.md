@@ -36,6 +36,7 @@ Predicting late delivery legs so dispatchers can reassign work or notify custome
 | 8 | Calibrated model, prediction sets & coverage | [docs/week8/calibration_report.md](docs/week8/calibration_report.md) · `python scripts/calibrate_model.py` · inference: `python scripts/predict.py --input legs.csv --output pred.csv` |
 | 8 | Dispatcher confidence display: spec, mockup, usability risks & guardrails | [docs/week8/dispatcher_display_spec.md](docs/week8/dispatcher_display_spec.md) · [mockup](docs/week8/mockup/dispatcher_board.png) · `python scripts/build_dispatcher_mockup.py` |
 | 9 | Slice-based failure-mode mapping | [docs/week9/slice_failure_modes.md](docs/week9/slice_failure_modes.md) · [slice table](docs/week9/slice_metrics.csv) · `python scripts/slice_analysis.py` |
+| 9 | Robustness: temporal & distribution shift, input sensitivity | [docs/week9/robustness_report.md](docs/week9/robustness_report.md) · `python scripts/robustness.py` |
 
 ## Structure
 
